@@ -1,0 +1,94 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D07",
+  "date": "2026-11-27",
+  "parent": "2e2fe18d505dc646f3d16d8a4d01a4221f092628",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent species-wide regular Haunter level-up Sludge addition only",
+  "species": "Haunter",
+  "learnsetAdditions": [
+    {
+      "move": "Sludge",
+      "level": 26,
+      "method": "level_up",
+      "playerAccessible": true,
+      "bossExclusive": false
+    }
+  ],
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sGastlyLevelUpLearnset",
+      "sHaunterLevelUpLearnset",
+      "sGengarLevelUpLearnset"
+    ],
+    "finding": "Sludge absent from checked arrays; Haunter has Hex at 24 and Night Shade at 30. New owner-approved access, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Haunter",
+      "level": 27,
+      "item": null,
+      "moves": [
+        "Shadow Ball",
+        "Sludge",
+        "Confuse Ray",
+        "Night Shade"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r5D05": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+    "r5D06": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "gastlyUnchanged": true,
+    "gengarUnchanged": true,
+    "megaGengarUnchanged": true,
+    "allExistingMovesAbilitiesStatsArtworkUnchanged": true,
+    "allFantinaEncountersUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 784,
+    "newOwnerSupportedAssignments": 1,
+    "totalSupportedAssignments": 785,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 31,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native regular Haunter and Sludge symbols without copying historical GBA numeric IDs",
+      "Verify level-up learning at 26 and standard reminder behavior without replacing existing entries or introducing duplicates; preserve all other family learnsets and ordinary inheritance rules",
+      "Verify Fantina Trainer slot 2 and every other encounter unchanged, including moves, level, item, abilities, training, AI and fields",
+      "Verify legal alternative acquisition for Shadow Ball and Night Shade at level 27; historical level-up entries are above that level; do not silently change those routes",
+      "Verify existing Sludge damage, poison chance, status interactions, immunity and protection; no global move changes",
+      "Test balance for player and boss including innate toggle and Spirit Realm interactions; no unauthorized nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
