@@ -1,0 +1,103 @@
+{
+  "schema": "mercury-owner-approved-field-duration-amendment-v1",
+  "decisionId": "R3-D06",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "53495d0c8333ee425ec55c727516b35869b95560",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "a648fa87c826f23cdeeb2db9cccc2e13b94a4f49",
+    "OWNER_DECISION_REVIEW_R3_D05.json": "469b355dd5970a40805d4518383ec770e6d2c5dd",
+    "FIELD_CONTRACTS_R2.json": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182"
+  },
+  "ownerAuthority": "Owner selected 2, 6, infinite in response to the shared Elite Four and Champion duration proposal. Infinite interpreted as no time-based expiry, retaining existing Fallen Guardians.",
+  "resolution": {
+    "scope": "Every approved Elite Four protected advantage and every enabled Champion advantage; Gym Leader duration rules unchanged",
+    "eliteFourDuration": {
+      "Trainer": {
+        "mode": "FINITE",
+        "turns": 2
+      },
+      "Ace Trainer": {
+        "mode": "FINITE",
+        "turns": 6
+      },
+      "Pro Trainer": {
+        "mode": "NO_TIME_EXPIRATION",
+        "turns": null
+      }
+    },
+    "championDuration": {
+      "Trainer": {
+        "mode": "FINITE",
+        "turns": 2
+      },
+      "Ace Trainer": {
+        "mode": "FINITE",
+        "turns": 6
+      },
+      "Pro Trainer": {
+        "mode": "NO_TIME_EXPIRATION",
+        "turns": null
+      }
+    },
+    "eliteFour": {
+      "activation": "Preserve each approved opening and signature Mega-triggered activation",
+      "termination": "Finite timer expiry or battle end; Pro Trainer has no time-based expiry and persists until battle end, subject to any already-approved explicit termination conditions",
+      "independent": true
+    },
+    "champion": {
+      "fallenGuardians": true,
+      "activation": "once on first deployment; successful Mega Evolution for Milotic",
+      "termination": "Associated Cynthia member faints (Fallen Guardians), finite timer expires, or battle ends; Pro Trainer has no time-based expiry but Fallen Guardians still applies",
+      "switchRefresh": false,
+      "reactivation": false,
+      "tiers": {
+        "Trainer": [
+          "Cursed Souls",
+          "Sacred Sanctuary"
+        ],
+        "Ace Trainer": [
+          "Cursed Souls",
+          "Aura Mastery",
+          "Sacred Sanctuary",
+          "Relentless Assault"
+        ],
+        "Pro Trainer": [
+          "Cursed Souls",
+          "Garden of Thorns",
+          "Heavenly Blessing",
+          "Aura Mastery",
+          "Sacred Sanctuary",
+          "Relentless Assault"
+        ]
+      },
+      "independent": true
+    },
+    "preserveExistingMechanics": true,
+    "preserveOrdinaryFieldAndSecondaryEffectDurations": true,
+    "protectedFromOrdinaryClearing": true,
+    "noSwitchRefresh": true,
+    "noReactivation": true
+  },
+  "applicationContract": {
+    "precedence": "Replace only unresolved duration tables in R1/R2/R3 field contracts. All previously approved field mechanics, eligibility, activation and termination conditions remain in force. Null turns in NO_TIME_EXPIRATION mode is explicitly not an unresolved value.",
+    "nativeQA": [
+      "Verify 2 and 6 active turn lifetimes, activation and final-turn expiry ordering with opening and mid-battle triggers; do not silently resolve ambiguous native decrement ordering.",
+      "Verify Pro Trainer explicit non-expiring state, no finite countdown, overflow or collision with inactive state; clear at battle end.",
+      "Verify independent coexistence, no switch refresh, no reactivation, ordinary field clearing protection, and preserved individual activation and termination conditions.",
+      "Verify Fallen Guardians removes only the associated field on fainting, including Pro Trainer and switched-out sources, and preserves other active fields.",
+      "Verify unchanged Gym rules, ordinary weather/terrain and induced effects such as binding, combined field balance, counterplay and AI across all difficulties. Molten Floor opening deployment remains R3-D07."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
