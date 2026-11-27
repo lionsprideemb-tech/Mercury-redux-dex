@@ -11,7 +11,7 @@ Shared player level cap 75 for Trainer, Ace Trainer and Pro Trainer. Preserve th
 | Spiritomb | 71 | Bold | Leftovers | Pressure | Dark Pulse; Shadow Ball; Pain Split; Confuse Ray | Cursed Body; Unnerve; Magic Guard |
 | Roserade | 72 | Timid | Black Sludge | Natural Cure | Giga Drain; Sludge Bomb; Shadow Ball; Toxic Spikes | Chlorophyll; Toxic Chain; Flower Veil |
 | Togekiss | 72 | Modest | Sitrus Berry | Serene Grace | Air Slash; Moonblast; Aura Sphere; Roost | Healer; Aroma Veil; Inner Focus |
-| Lucario | 73 | Naive | Expert Belt | Adaptability | Aura Sphere; Meteor Mash; Extreme Speed; Dragon Pulse | Justified; Scrappy; Striker |
+| Lucario | 73 | Naive | Expert Belt | Adaptability | Aura Sphere; Meteor Mash; Extreme Speed; Dragon Pulse | Justified; Scrappy; Combat Specialist |
 | Mega Milotic | 74 | Bold | Miloticite | Divine Elegance | Scald; Moonblast; Calm Mind; Recover | Marvel Scale; Competitive; Serene Grace |
 | Garchomp | 75 | Jolly | Yache Berry | Rough Skin | Draconic Fangs; Tectonic Fangs; Stone Edge; Crunch | Battle Armor; Strong Jaw; Inner Focus |
 
@@ -23,4 +23,4 @@ Spiritomb opening lead; intelligent type matchups and ordinary adaptive switchin
 ## Native QA
 Validate exact move/ability/item/species binding and legal access (including Roserade's four moves, imported fangs and Mega Milotic's four moves), ordinary damage and secondary effect behavior, held items, innate toggle, regular-to-Mega transformation, player cap enforcement, level progression, adaptive AI, all approved field triggers and termination including faint-before-Mega and same-species identity, exact timing and meaningful counterplay. Preserve prior artwork, existing sprite decisions, species and all historical mechanics. No GitHub Actions, main changes, production IDs, purchases, runtime edits or playable ROM modifications.
 
-Permanent regular Lucario innate revision: see docs/LUCARIO_STRIKER_GAMEPLAY_AUTHORITY_2026-11-27.md (23741876183ccb45ee78f405911924320b0c61b2). No moveset or other species changes.
+Permanent regular Lucario innate revision: see docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md (d6f018632af4c64d8d0b9c7ffc981e379b9ebe42). No moveset or other species changes.
