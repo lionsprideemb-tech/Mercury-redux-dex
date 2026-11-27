@@ -1,0 +1,217 @@
+{
+  "schema": "mercury-r5-historical-form-move-evidence-v1",
+  "parent": "fb90fe8735a93147f74f2154e3463e7b49f5c151",
+  "status": "HISTORICAL_FORM_ACQUISITION_VERIFIED_NATIVE_QA_PENDING",
+  "sources": [
+    {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/data/party_menu.h",
+      "blob": "eb48f56d3504cdb739049b9dce84b3438b516d38",
+      "excerpts": [
+        {
+          "first": 1197,
+          "last": 1211,
+          "lines": [
+            "#define ROTOM_BASE_MOVE  MOVE_THUNDER_SHOCK",
+            "#define ROTOM_HEAT_MOVE  MOVE_OVERHEAT",
+            "#define ROTOM_WASH_MOVE  MOVE_HYDRO_PUMP",
+            "#define ROTOM_FROST_MOVE MOVE_BLIZZARD",
+            "#define ROTOM_FAN_MOVE   MOVE_AIR_SLASH",
+            "#define ROTOM_MOW_MOVE   MOVE_LEAF_STORM",
+            "",
+            "static const u16 sRotomFormChangeMoves[5] =",
+            "{",
+            "    ROTOM_HEAT_MOVE,",
+            "    ROTOM_WASH_MOVE,",
+            "    ROTOM_FROST_MOVE,",
+            "    ROTOM_FAN_MOVE,",
+            "    ROTOM_MOW_MOVE,",
+            "};"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/party_menu.c",
+      "blob": "831230dd4dbdddf1cf3c3d5c772be34e5861dc3b",
+      "excerpts": [
+        {
+          "first": 6818,
+          "last": 6836,
+          "lines": [
+            "    case 4:",
+            "        if (!IsPartyMenuTextPrinterActive())",
+            "        {",
+            "            if (gSpecialVar_ItemId == ITEM_ROTOM_CATALOG) //only for Rotom currently",
+            "            {",
+            "                u32 i;",
+            "                for (i = 0; i < ARRAY_COUNT(sRotomFormChangeMoves); i++)",
+            "                    DeleteMove(mon, sRotomFormChangeMoves[i]);",
+            "",
+            "                if (I_ROTOM_CATALOG_THUNDER_SHOCK < GEN_9 && gSpecialVar_0x8000 == ROTOM_BASE_MOVE)",
+            "                {",
+            "                    if (!DoesMonHaveAnyMoves(mon))",
+            "                        FormChangeTeachMove(taskId, gSpecialVar_0x8000, gPartyMenu.slotId);",
+            "                }",
+            "                else",
+            "                    FormChangeTeachMove(taskId, gSpecialVar_0x8000, gPartyMenu.slotId);",
+            "            }",
+            "",
+            "            gTasks[taskId].tState++;"
+          ]
+        },
+        {
+          "first": 6927,
+          "last": 6940,
+          "lines": [
+            "static void CursorCb_CatalogOven(u8 taskId)",
+            "{",
+            "    gSpecialVar_Result = 1;",
+            "    gSpecialVar_0x8000 = ROTOM_HEAT_MOVE;",
+            "    TryMultichoiceFormChange(taskId);",
+            "}",
+            "",
+            "static void CursorCb_CatalogWashing(u8 taskId)",
+            "{",
+            "    gSpecialVar_Result = 2;",
+            "    gSpecialVar_0x8000 = ROTOM_WASH_MOVE;",
+            "    TryMultichoiceFormChange(taskId);",
+            "}",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/data/pokemon/form_change_tables.h",
+      "blob": "aa14e610cc9cbba49ea45a0d51edf0f293b1e525",
+      "excerpts": [
+        {
+          "first": 914,
+          "last": 925,
+          "lines": [
+            "#if P_FAMILY_ROTOM",
+            "static const struct FormChange sRotomFormChangeTable[] =",
+            "{",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM,       ITEM_ROTOM_CATALOG, 0},",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM_HEAT,  ITEM_ROTOM_CATALOG, 1},",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM_WASH,  ITEM_ROTOM_CATALOG, 2},",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM_FROST, ITEM_ROTOM_CATALOG, 3},",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM_FAN,   ITEM_ROTOM_CATALOG, 4},",
+            "    {FORM_CHANGE_ITEM_USE_MULTICHOICE, SPECIES_ROTOM_MOW,   ITEM_ROTOM_CATALOG, 5},",
+            "    {FORM_CHANGE_TERMINATOR},",
+            "};",
+            "#endif //P_FAMILY_ROTOM"
+          ]
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_HYDRO_PUMP",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_HYDRO_PUMP",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_HYDRO_PUMP",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_OVERHEAT",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_OVERHEAT",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HISTORICAL_EXACT_FORM_CHANGE_MOVE_GRANT",
+      "evidence": [],
+      "acquisition": "Rotom Catalog form selection",
+      "historicalMoveToken": "MOVE_OVERHEAT",
+      "nativeRoute": null,
+      "nativeLegality": "NOT_RUN"
+    }
+  ],
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 788,
+    "newHistoricalFormRouteMatches": 6,
+    "totalSupportedAssignments": 794,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 22,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D09": "5f43a2a6f4118a75cecd2b15db29345438539649",
+    "allPriorDecisionsAndEncountersUnchanged": true
+  },
+  "nativeQA": [
+    "Verify exact native form change item or appliance route, availability and teaching behavior including full move slots",
+    "Verify form-specific moves removed/replaced appropriately upon changing forms and reversion, preserve existing non-appliance moves and save behavior",
+    "Verify all six Volkner and Flint encounters unchanged",
+    "No new learnset additions or global mechanics changes authorized; preserve other appliance forms"
+  ],
+  "productionAllowed": false
+}
