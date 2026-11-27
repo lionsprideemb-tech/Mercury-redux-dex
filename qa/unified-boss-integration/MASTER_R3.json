@@ -1,0 +1,127 @@
+{
+  "schema": "mercury-unified-boss-integration-master-v3",
+  "release": 3,
+  "status": "SOURCE_IDENTITY_AND_RESOURCE_EVIDENCE_RECOVERED_NATIVE_BLOCKED",
+  "parentR2": "04226a363337684b21868e953efdece029cfb590",
+  "sourceBlobs": {
+    "MASTER_R2.json": "9ef00ca3355cbf3417a0fe7c2dc96281362ac883",
+    "FORM_RESOURCE_EVIDENCE_R3.json": "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+    "GBA_MIGRATION_EVIDENCE_R3.json": "6f27c0297aec5a540f317ec0ff9ae272fcb2ee5d",
+    "ARTWORK_BINARY_EVIDENCE_R3_A.json": "ae0b612e9c38272eb23e676042e7116c6637580e",
+    "ARTWORK_BINARY_EVIDENCE_R3_B.json": "99bf884eb29bb5eb1326c8f612288224672228b8",
+    "CUSTOM_LEARNSET_EVIDENCE_R3.json": "9b1584d30d78122d03f45189f0250e3a9418b617",
+    "SUPPLEMENTAL_EVIDENCE_R2.json": "d670837ba1dab17e367b88a95bf5c7ee09ca13b2",
+    "FIELD_CONTRACTS_R2.json": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d"
+  },
+  "totals": {
+    "bosses": 13,
+    "encounters": 39,
+    "slots": 204,
+    "moveAssignments": 816,
+    "sourceGbaSymbols": 203,
+    "unresolvedGbaSymbolSlots": 1,
+    "generatedLearnableMatches": 742,
+    "extraExactArrayMatches": 10,
+    "totalHistoricalMoveEvidence": 752,
+    "withoutHistoricalListOrArrayMatch": 64,
+    "megaStoneUsages": 33,
+    "historicalDirectRoutes": 12,
+    "historicalReviewRoutes": 12,
+    "megaConflictUsages": 6,
+    "megaNoHistoricalRoute": 3,
+    "pngFilesIndependentlyHashAndCrcVerified": 16,
+    "artQuartets": 4,
+    "customMoveDefinitions": 5,
+    "ownerDecisions": 9,
+    "nativeBindings": 0
+  },
+  "sourceRecovery": {
+    "spriteRegistry": {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "blob": "6715f35fc91e7d524ac39d8fbb05499640ff09f0"
+    },
+    "gba": {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "learnablesBlob": "16f5e9cea345ba56f3a49476d08c3dc581e315ee",
+      "sources": [
+        {
+          "path": "game/include/constants/species.h",
+          "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698"
+        },
+        {
+          "path": "game/include/constants/items.h",
+          "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d"
+        },
+        {
+          "path": "game/src/data/pokemon/form_change_tables.h",
+          "blob": "aa14e610cc9cbba49ea45a0d51edf0f293b1e525"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_er_standard_base_form_tables.h",
+          "blob": "c67388a7c5652b06df09d91b1193d46fe5525a2d"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+          "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+          "blob": "6b640383cef11194dc90f51afcec478284f4ceb2"
+        },
+        {
+          "path": "game/src/data/items.h",
+          "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a"
+        }
+      ]
+    },
+    "artwork": {
+      "exactStage20R4": "HOLD_BINARY_ARCHIVE_NOT_FOUND",
+      "historicalArchiveSearchLead": [
+        "Pokemon_Mercury_Redux_STAGE20_YANMEGA_HIPPOWDON_TECHNICAL_GBA_CONVERSION_2026-09-13.zip",
+        "Pokemon_Mercury_Redux_CUSTOM_MEGA_GRAPHICS_MASTER_SOURCE_STAGE23_2026-09-13.zip"
+      ],
+      "stage23Reference": "Pokemon_Mercury_Redux_MEGA_INTEGRATION_MASTER_STAGE23_2026-09-13.xlsx (Library retrieval identifies Stage20 R4 authority and prior 74/74 technical validation; actual ZIP not retrieved or verified in R3)",
+      "gyro": "Old GBA species graphics pointer uses regular Gyarados. Exact accepted Gyarevelry artwork remains unlinked.",
+      "delta": "All three planned Delta Flygon family art records remain unapproved.",
+      "luxrayMilotic": "16 total PNG files verified across four quartets; Luxray and Milotic historical donor quartets held as candidates, not definitive boss resources."
+    }
+  },
+  "records": {
+    "forms": "FORM_RESOURCE_EVIDENCE_R3.json",
+    "gba": "GBA_MIGRATION_EVIDENCE_R3.json",
+    "artwork": [
+      "ARTWORK_BINARY_EVIDENCE_R3_A.json",
+      "ARTWORK_BINARY_EVIDENCE_R3_B.json"
+    ],
+    "customLearnsets": "CUSTOM_LEARNSET_EVIDENCE_R3.json",
+    "owner": "OWNER_DECISION_REVIEW_R3.json"
+  },
+  "nativeContract": {
+    "status": "BLOCKED_COMBINED_DS_SOURCE_RECONSTRUCTION",
+    "rules": [
+      "Use exact historical symbolic identities, no old numeric ID copying.",
+      "Require verified DS species/form/item route and resource package; no placeholders, donor variants or art approval by implication.",
+      "Native move legality and exact level/TM/tutor/egg route, custom fangs and launcher flags, field timers and independent event dispatch require combined native QA.",
+      "Do not treat PNG checks as pixel conversion, palette acceptance, animation acceptance or native compile."
+    ],
+    "fieldDurations": {
+      "eliteFour": null,
+      "champion": null,
+      "initialMoltenFloorBurn": null
+    }
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "githubActionsRequested": false,
+    "purchases": false,
+    "productionIdsAllocated": false,
+    "artworkApprovalsChanged": false,
+    "rosterChanges": false
+  }
+}

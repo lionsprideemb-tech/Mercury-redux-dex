@@ -1,0 +1,1004 @@
+{
+  "schema": "mercury-boss-owner-decision-register-v3",
+  "release": 3,
+  "status": "REVIEW_ONLY_NO_DECISIONS_APPROVED",
+  "base": "55ac45598307b60fe846859b4253596745ccea62",
+  "sourceBlobs": {
+    "MASTER_R2.json": "9ef00ca3355cbf3417a0fe7c2dc96281362ac883",
+    "FORM_RESOURCE_EVIDENCE_R3.json": "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+    "GBA_MIGRATION_EVIDENCE_R3.json": "6f27c0297aec5a540f317ec0ff9ae272fcb2ee5d",
+    "ARTWORK_BINARY_EVIDENCE_R3_A.json": "ae0b612e9c38272eb23e676042e7116c6637580e",
+    "ARTWORK_BINARY_EVIDENCE_R3_B.json": "99bf884eb29bb5eb1326c8f612288224672228b8",
+    "CUSTOM_LEARNSET_EVIDENCE_R3.json": "9b1584d30d78122d03f45189f0250e3a9418b617",
+    "SUPPLEMENTAL_EVIDENCE_R2.json": "d670837ba1dab17e367b88a95bf5c7ee09ca13b2",
+    "FIELD_CONTRACTS_R2.json": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d"
+  },
+  "decisions": [
+    {
+      "id": "R3-D01",
+      "topic": "Roserade species-wide innates",
+      "evidence": [
+        {
+          "boss": "Gardenia",
+          "tier": "Trainer",
+          "recordedInnates": null,
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_CONFLICT"
+        },
+        {
+          "boss": "Gardenia",
+          "tier": "Ace Trainer",
+          "recordedInnates": null,
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_CONFLICT"
+        },
+        {
+          "boss": "Gardenia",
+          "tier": "Pro Trainer",
+          "recordedInnates": null,
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_CONFLICT"
+        },
+        {
+          "boss": "Cynthia",
+          "tier": "Trainer",
+          "recordedInnates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_EXPLICIT_CONFLICT"
+        },
+        {
+          "boss": "Cynthia",
+          "tier": "Ace Trainer",
+          "recordedInnates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_EXPLICIT_CONFLICT"
+        },
+        {
+          "boss": "Cynthia",
+          "tier": "Pro Trainer",
+          "recordedInnates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "evidence": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "status": "HOLD_EXPLICIT_CONFLICT"
+        }
+      ],
+      "proposal": "Reaffirm the explicit species-wide Venomous Bloom/Merciless/Flower Veil revision for regular Roserade, including Cynthia, if owner confirms. Preserve historical Chlorophyll/Toxic Chain/Flower Veil records and all selected primaries and moves.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "No automatic precedence over Cynthia's later approved team."
+    },
+    {
+      "id": "R3-D02",
+      "topic": "Mimikyu innates",
+      "evidence": {
+        "species": "Mimikyu",
+        "status": "BASE_VS_BLANK_OVERLAY",
+        "detail": "Base shard Cursed Body/Friend Guard/Infiltrator; source overlay empty. Preserve both; no selection inferred.",
+        "source": {
+          "key": "SPECIES_MIMIKYU",
+          "displayName": "Mimikyu",
+          "sourceConstant": "SPECIES_MIMIKYU_DISGUISED",
+          "publicConstant": "SPECIES_MIMIKYU",
+          "types": [
+            "Ghost",
+            "Fairy"
+          ],
+          "stats": {
+            "hp": 55,
+            "atk": 90,
+            "def": 80,
+            "spe": 96,
+            "spa": 50,
+            "spd": 105
+          },
+          "primaryOptions": [
+            "Disguise"
+          ],
+          "innates": [],
+          "baseInnates": [
+            "Cursed Body",
+            "Friend Guard",
+            "Infiltrator"
+          ],
+          "spriteAtlas": {
+            "sheet": "assets/atlas_strips/s2_r3.webp",
+            "x": 896,
+            "y": 128
+          },
+          "spriteBindingState": null,
+          "spritePackageStatus": null,
+          "integrationState": "SOURCE_BOUND",
+          "sourceBlobs": [
+            "826df219fa7b15953ef59c6fa491fa17ffa3f26e",
+            "bc88ee755bafb16637803a63df885d5326e5923f"
+          ]
+        }
+      },
+      "proposal": "Confirm whether Cursed Body/Friend Guard/Infiltrator is the final regular Mimikyu package; blank source overlay alone is not a removal decision.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "Keep both layers; no new slot assignment."
+    },
+    {
+      "id": "R3-D03",
+      "topic": "Basculegion Male primary",
+      "evidence": {
+        "species": "Basculegion Male",
+        "status": "PRIMARY_OPTION_CONFLICT",
+        "detail": "Crasher Wake approved Reckless versus historical candidates Swift Swim/Adaptability/Mold Breaker; do not change choice or species without authority."
+      },
+      "proposal": "Preserve approved Reckless encounter choice pending owner confirmation of its availability in regular male Basculegion's species package, or explicitly revise the encounter. Male identity itself recovered as SPECIES_BASCULEGION_M in historical source.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "Do not add Reckless to a species globally or replace it automatically."
+    },
+    {
+      "id": "R3-D04",
+      "topic": "Gardenia Hisuian form roster",
+      "evidence": {
+        "finalTeams": [
+          {
+            "tier": "Trainer",
+            "roster": [
+              "Turtwig",
+              "Cherrim",
+              "Roserade"
+            ]
+          },
+          {
+            "tier": "Ace Trainer",
+            "roster": [
+              "Turtwig",
+              "Lombre",
+              "Cherrim",
+              "Roserade"
+            ]
+          },
+          {
+            "tier": "Pro Trainer",
+            "roster": [
+              "Grotle",
+              "Lombre",
+              "Hisuian Voltorb",
+              "Cherrim",
+              "Roserade"
+            ]
+          }
+        ],
+        "earlierReference": {
+          "species": "Gardenia/Volkner",
+          "status": "ROSTER_REFERENCE_CONFLICT",
+          "detail": "Final Gardenia approved team names Hisuian Voltorb; earlier Volkner review-only substitution preservation text names Hisuian Electrode. Preserve final approved roster, no substitution inferred.",
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/VOLKNER_KILOWATTREL_SUBSTITUTION_APPROVED_20261125.json",
+            "blob": "bf023e1ace15c9047851163765011a0ab47ab638",
+            "record": {
+              "schema": "mercury-gym-roster-amendment-v1",
+              "date": "2026-11-25",
+              "leader": "Volkner",
+              "status": "OWNER_APPROVED_ROSTER_SUBSTITUTION_ONLY_NATIVE_PENDING",
+              "authority": "Owner accepted replacing Galvantula with Kilowattrel; keep Hisuian Electrode with Gardenia. Full team approval not implied.",
+              "substitution": {
+                "remove": "Galvantula",
+                "add": "Kilowattrel",
+                "difficulty": [
+                  "Ace Trainer",
+                  "Pro Trainer"
+                ],
+                "Trainer": "unchanged",
+                "scope": "Volkner gym team design only; no species deletion or global exclusivity rules"
+              },
+              "historical_dex": {
+                "repository": "lionsprideemb-tech/Mercury-redux-dex",
+                "base_shard_blob": "85e47d9350478ff339734c7d7f40b4156236571e",
+                "source_overlay_blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+                "key": "SPECIES_KILOWATTREL",
+                "type": [
+                  "Electric",
+                  "Flying"
+                ],
+                "stats": {
+                  "hp": 70,
+                  "atk": 70,
+                  "def": 60,
+                  "spa": 105,
+                  "spd": 60,
+                  "spe": 125
+                },
+                "primary": [
+                  "Wind Power",
+                  "Volt Absorb",
+                  "Competitive"
+                ],
+                "base_shard_innates": [
+                  "Striker",
+                  "Keen Eye",
+                  "Motor Drive"
+                ],
+                "source_overlay_innates": [],
+                "innate_status": "Historical conflict; preserve both layers and reconcile exact authority before assigning native slots. No new innate approval inferred.",
+                "verified_learnset": [
+                  "Electro Ball (evolution)",
+                  "Roost (24)",
+                  "Agility (36)",
+                  "Volt Switch (43)",
+                  "Discharge (48)",
+                  "Hurricane (55)"
+                ]
+              },
+              "review_only": {
+                "player_level_cap": 60,
+                "teams": {
+                  "Ace Trainer": {
+                    "level": 58,
+                    "primary": "Competitive",
+                    "item": "Sitrus Berry",
+                    "moves": [
+                      "Discharge",
+                      "Hurricane",
+                      "Volt Switch",
+                      "Roost"
+                    ]
+                  },
+                  "Pro Trainer": {
+                    "level": 59,
+                    "primary": "Competitive",
+                    "item": "Focus Sash",
+                    "moves": [
+                      "Electro Ball",
+                      "Hurricane",
+                      "Volt Switch",
+                      "Roost"
+                    ]
+                  }
+                },
+                "note": "All moves supported by historical Dex level-up records, but native legality and implementation pending. Levels, items, primary and exact moves still need owner review."
+              },
+              "preserve": {
+                "gardenia_hisuian_electrode": true,
+                "field_authority_blob": "71b74d98eab74e8af1a19d32178fe72a57be7e3f",
+                "mega_luxray_authority_blob": "466d3394c172f84390b283103f42677b9842a245",
+                "historical_artwork": true,
+                "prior_species_decisions": true
+              },
+              "holds": [
+                "Resolve historical base-shard versus source-overlay innate discrepancy; verify Motor Drive routing and interaction with Volt Absorb if selected.",
+                "Verify native move flags, Electro Ball speed calculation, Grounding Failure and Volt Switch interaction, AI, species resource binding and compilation/emulation.",
+                "All three teams and shared player cap remain review-only."
+              ],
+              "safety": {
+                "main_changed": false,
+                "rom_changed": false,
+                "native_code_changed": false,
+                "production_ids_allocated": false,
+                "github_actions_requested": false
+              }
+            }
+          }
+        }
+      },
+      "proposal": "Explicitly confirm whether final Pro Trainer Hisuian Voltorb remains, or the earlier Hisuian Electrode reference reflects intended replacement.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "Final team remains unchanged; no substitution."
+    },
+    {
+      "id": "R3-D05",
+      "topic": "Volkner Mega Luxray fourth move and historical form",
+      "evidence": {
+        "finalTeams": [
+          {
+            "tier": "Trainer",
+            "slot": {
+              "slot": 4,
+              "species": "Mega Luxray",
+              "level": 60,
+              "nature": null,
+              "heldItem": "Luxray Mega Stone (symbolic)",
+              "selectedPrimary": null,
+              "innates": null,
+              "innateOverrideSource": null,
+              "mega": null,
+              "moves": [
+                "Thunder Fang",
+                "Crunch",
+                "Ice Fang",
+                "Fire Fang"
+              ],
+              "sourceRecord": {
+                "species": "Mega Luxray",
+                "level": 60,
+                "item": "Luxray Mega Stone (symbolic)",
+                "moves": [
+                  "Thunder Fang",
+                  "Crunch",
+                  "Ice Fang",
+                  "Fire Fang"
+                ]
+              },
+              "nativeBinding": null
+            }
+          },
+          {
+            "tier": "Ace Trainer",
+            "slot": {
+              "slot": 5,
+              "species": "Mega Luxray",
+              "level": 60,
+              "nature": null,
+              "heldItem": "Luxray Mega Stone (symbolic)",
+              "selectedPrimary": null,
+              "innates": null,
+              "innateOverrideSource": null,
+              "mega": null,
+              "moves": [
+                "Thunder Fang",
+                "Crunch",
+                "Ice Fang",
+                "Fire Fang"
+              ],
+              "sourceRecord": {
+                "species": "Mega Luxray",
+                "level": 60,
+                "item": "Luxray Mega Stone (symbolic)",
+                "moves": [
+                  "Thunder Fang",
+                  "Crunch",
+                  "Ice Fang",
+                  "Fire Fang"
+                ]
+              },
+              "nativeBinding": null
+            }
+          },
+          {
+            "tier": "Pro Trainer",
+            "slot": {
+              "slot": 6,
+              "species": "Mega Luxray",
+              "level": 60,
+              "nature": null,
+              "heldItem": "Luxray Mega Stone (symbolic)",
+              "selectedPrimary": null,
+              "innates": null,
+              "innateOverrideSource": null,
+              "mega": null,
+              "moves": [
+                "Thunder Fang",
+                "Crunch",
+                "Ice Fang",
+                "Fire Fang"
+              ],
+              "sourceRecord": {
+                "species": "Mega Luxray",
+                "level": 60,
+                "item": "Luxray Mega Stone (symbolic)",
+                "moves": [
+                  "Thunder Fang",
+                  "Crunch",
+                  "Ice Fang",
+                  "Fire Fang"
+                ]
+              },
+              "nativeBinding": null
+            }
+          }
+        ],
+        "earlier": {
+          "species": "Mega Luxray",
+          "earlierMoves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Psychic Fangs"
+          ],
+          "finalTeam": "706efcb5b73f5b369e71f228f7bc7f4eccac6533",
+          "decision": "Final sets retained; earlier move specification preserved; test exact learnset and owner precedence if needed."
+        },
+        "route": {
+          "name": "Mega Luxray",
+          "target": "SPECIES_LUXRAY_MEGA",
+          "item": "ITEM_LUXRAYNITE",
+          "base": "SPECIES_LUXRAY",
+          "status": "HOLD_ER_ROUTE_VS_MERCURY_ELECTRIC_DARK_CUSTOM",
+          "alternates": [
+            {
+              "target": "SPECIES_LUXRAY_REDUX_MEGA",
+              "item": "ITEM_LUXRAYNITE_R"
+            }
+          ],
+          "evidence": [
+            {
+              "target": "SPECIES_LUXRAY_MEGA",
+              "item": "ITEM_LUXRAYNITE",
+              "routeLines": [
+                {
+                  "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+                  "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+                  "line": 42,
+                  "text": "{ SPECIES_LUXRAY, SPECIES_LUXRAY_MEGA, ITEM_LUXRAYNITE }, // R0593 Luxray Mega"
+                }
+              ],
+              "itemDefinition": {
+                "path": "game/src/data/items.h",
+                "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                "line": 18440,
+                "text": "    [ITEM_LUXRAYNITE] =\n    {\n        .name = ITEM_NAME(\"Luxraynite\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+              },
+              "speciesDefinition": [
+                {
+                  "path": "game/include/constants/species.h",
+                  "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                  "line": 2228,
+                  "text": "SPECIES_LUXRAY_MEGA = 2093,"
+                }
+              ],
+              "itemDeclaration": [
+                {
+                  "path": "game/include/constants/items.h",
+                  "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                  "line": 1250,
+                  "text": "ITEM_LUXRAYNITE,"
+                }
+              ]
+            },
+            {
+              "target": "SPECIES_LUXRAY_REDUX_MEGA",
+              "item": "ITEM_LUXRAYNITE_R",
+              "routeLines": [
+                {
+                  "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+                  "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+                  "line": 43,
+                  "text": "{ SPECIES_LUXRAY_REDUX, SPECIES_LUXRAY_REDUX_MEGA, ITEM_LUXRAYNITE_R }, // R0594 Luxray Redux Mega"
+                }
+              ],
+              "itemDefinition": {
+                "path": "game/src/data/items.h",
+                "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                "line": 18459,
+                "text": "    [ITEM_LUXRAYNITE_R] =\n    {\n        .name = ITEM_NAME(\"Luxraynite R\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+              },
+              "speciesDefinition": [
+                {
+                  "path": "game/include/constants/species.h",
+                  "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                  "line": 2229,
+                  "text": "SPECIES_LUXRAY_REDUX_MEGA = 2094,"
+                }
+              ],
+              "itemDeclaration": [
+                {
+                  "path": "game/include/constants/items.h",
+                  "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                  "line": 1251,
+                  "text": "ITEM_LUXRAYNITE_R,"
+                }
+              ]
+            }
+          ],
+          "dsBinding": null,
+          "productionAllowed": false
+        }
+      },
+      "proposal": "Confirm Fire Fang in all final sets versus earlier Psychic Fangs. Keep Voltage Hunter, Shocking Jaws/Intimidate/Lightning Rod and Electric/Dark Mercury target. Decide resource route separately from moveset; historical Elite Redux Electric donor stats do not supersede Mercury.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "No art, species or stone migration by name alone."
+    },
+    {
+      "id": "R3-D06",
+      "topic": "Elite Four and Champion independent protected-field durations",
+      "evidence": {
+        "league": {
+          "hierarchy": {
+            "gymLeaders": {
+              "protectedFieldCount": 1
+            },
+            "eliteFour": {
+              "protectedFieldCount": 2,
+              "roles": [
+                "team-wide field",
+                "signature Mega-specific field"
+              ]
+            },
+            "championCynthia": {
+              "protectedFieldCount": "one unique field per Pokémon",
+              "appliesTo": "each member of her selected roster"
+            },
+            "difficulty": {
+              "names": [
+                "Trainer",
+                "Ace Trainer",
+                "Pro Trainer"
+              ],
+              "identicalPlayerLevelCapPerMilestone": true
+            },
+            "preserveHistoricalMechanics": true
+          },
+          "eliteFourDuration": null,
+          "championDuration": null,
+          "champion": {
+            "fallenGuardians": true,
+            "activation": "once on first deployment; successful Mega Evolution for Milotic",
+            "termination": "associated Cynthia member faints or independent timer expires",
+            "switchRefresh": false,
+            "reactivation": false,
+            "tiers": {
+              "Trainer": [
+                "Cursed Souls",
+                "Sacred Sanctuary"
+              ],
+              "Ace Trainer": [
+                "Cursed Souls",
+                "Aura Mastery",
+                "Sacred Sanctuary",
+                "Relentless Assault"
+              ],
+              "Pro Trainer": [
+                "Cursed Souls",
+                "Garden of Thorns",
+                "Heavenly Blessing",
+                "Aura Mastery",
+                "Sacred Sanctuary",
+                "Relentless Assault"
+              ]
+            }
+          }
+        },
+        "individualSources": {
+          "FLINT_MOLTEN_FLOOR": {
+            "blob": "c7a314dd650c6196232d5bb2f16ddd1f173feec0",
+            "durationExcerpts": [
+              "- Activate at the start of Flint's battle, with established difficulty-based protected-field duration framework; exact historical timer values remain unresolved.",
+              "- One field state, no additional layers, no direct entry HP damage. Protected from Rapid Spin and Defog removal; expires on its own timer. Do not automatically inherit Toxic Spikes poison absorption or other poison-specific behavior.",
+              "- Whether initial deployed Pokémon receive burn at battle opening was explicitly left unanswered in the prior design review. Do not infer approval; implementation gate pending owner clarification. Verify grounding, boots, status prevention, ability interactions, field ordering, independent duration and expiration, and both-side behavior in native QA."
+            ]
+          },
+          "FLINT_THERMAL_TURBULENCE": {
+            "blob": "895498f274b621b870a3d2497953c4bf801b366c",
+            "durationExcerpts": [
+              "- Activate once when Flint Mega Evolves. Apply both sides symmetrically. Independent protected-field timer using the established difficulty-based duration framework, exact historical duration values still unresolved. Coexist with Molten Floor and ordinary weather; do not refresh or alter their timers. Ordinary field clearing cannot remove this protected advantage.",
+              "- Reflect, Light Screen and Aurora Veil provide half their ordinary damage reduction while active. For a standard singles 50% reduction, damage received becomes 75% instead of 50%; apply same half-reduction rule to normal doubles reduction. Preserve screen duration, applicability, existing overlap rules, critical hits and screen-breaking/bypassing moves and abilities. Do not stack previously nonstacking screens. Protect, Substitute, stat stages and other damage-reducing abilities remain unchanged.",
+              "- Native QA: activation only once; independent timer expiry, weather coexistence, symmetric damage; test pure and dual types, Levitate, other independent immunity sources, existing grounding conditions, hazards and Boots, screen applicability in singles/doubles, rounding and overlapping screens, critical hits, ability interactions, field clear attempts, preservation of standard recharge and fair player counterplay. Exact historical timers and native combined source reconstruction pending."
+            ]
+          },
+          "LUCIAN_PREMONITION": {
+            "blob": "8aaf8f80d5fc5268e75fa3e30f152b64ecfd7365",
+            "durationExcerpts": [
+              "- Activate once at the opening of Lucian's battle. Apply symmetrically to both sides for standard difficulty-based protected-field durations; exact historical duration table remains unresolved. Protected from ordinary field clearing; expires on its own timer.",
+              "- Status moves use ordinary accuracy and evasion stage mechanics. Preserve actual stat stages and their normal accumulation and changes; when Premonition expires, those stages apply normally again. No modification to other stat stages.",
+              "- Coexist with other ordinary fields and Lucian's separately reviewed Mega-triggered protected advantage; no shared timer, inferred terrain, Trick Room activation or further effects.",
+              "- Native QA: both sides and all difficulty modes; positive and negative accuracy/evasion stage combinations; accuracy roll and rounding; ordinary damaging vs status moves and exceptional OHKO rules; multi-hit and multi-target routing; ability/item/weather modifiers and existing bypasses; Protect, immunities and semi-invulnerability; accumulated stages and expiry; field clearing and independent timing; legitimate AI information and counterplay. Preserve effective move classification and avoid changing unrelated accuracy mechanics."
+            ]
+          },
+          "LUCIAN_DIMENSIONAL_COLLAPSE": {
+            "blob": "0eae244fd1b35b9b016bced26ea4af6e566a7403",
+            "durationExcerpts": [
+              "- Activate once when Lucian Mega Evolves Bronzong. Apply symmetrically to both sides for standard difficulty-based protected-field durations. Exact historical duration values remain unresolved. Independent protected timer; coexist with Premonition, weather, terrain, and ordinary field effects. Ordinary field-clearing moves cannot remove this protected advantage; it expires on its own timer.",
+              "- Native QA: one-time activation and independent expiry; all difficulty modes and both sides; mono, dual and supported additional types; Psychic effective move typing; immunity bypass and ability precedence; Soundproof, Substitute, Protect, screens and damage rounding; ordinary Dark attacks; Premonition coexistence and stat-stage preservation; legitimate AI information and counterplay. No new Psychic Terrain, Trick Room, extra damage multiplier or additional status effect implied."
+            ]
+          },
+          "CYNTHIA_CURSED_SOULS": {
+            "blob": "78d6081e7e721c46dd25eb508b082aaeadaec016",
+            "durationExcerpts": [
+              "- Activate once on Cynthia's Spiritomb first deployment, including opening deployment. Available on all three difficulty modes. Apply symmetrically to both sides, with independent standard difficulty-based protected duration; exact duration table remains unresolved.",
+              "- Protected from ordinary field clearing, cannot be refreshed by Spiritomb switching out and returning, expires independently of other Champion advantages. No implied change to weather, terrain, other field timers or other species mechanics.",
+              "Preserve the direction of six Pokémon-linked advantages on Pro Trainer and proposed two/four/six difficulty distribution (Trainer/Ace Trainer/Pro Trainer). Cursed Souls is approved in every difficulty; other five advantages, their final distribution and exact durations remain separate review. Preserve Cynthia's Mega Milotic Divine Elegance authority b4854107617b8027e8b2c1bde9f11490e3f75dc2 and Garchomp's highest-level signature ace distinction. No additional field approved by this record.",
+              "Test opening and later first deployment, one-time activation, no reactivation after switching, independent expiry and protection from clearing, symmetric eligibility, successful/failed status actions including Protect/Recover/setup and multi-target actions, damaging moves with secondary status, generated/called moves and repeat triggers, fainting/switching and per-battler identity tracking, end-turn ordering, final-turn expiry, max-HP rounding, indirect-damage immunity and suppression, interaction with other protected fields and legitimate AI. These edge-case tests do not allocate IDs or authorize additional mechanics. Preserve all prior artwork and gameplay decisions. No GitHub Actions, main changes, purchases, production IDs, runtime changes or playable ROM modifications."
+            ]
+          },
+          "CYNTHIA_GARDEN_OF_THORNS": {
+            "blob": "dc7f2e99d84a90d9ce68989b9228ed2f4ae7d548",
+            "durationExcerpts": [
+              "- Pro Trainer difficulty only. Activate once on Cynthia's Roserade first deployment. Apply symmetrically to both sides, independent protected difficulty-based field timer; exact field duration remains unresolved. Ordinary field-clearing cannot remove the protected advantage; Roserade switching cannot refresh it.",
+              "- Use effective move category and actual successful damaging hit, not a status move, physical attack, miss, immunity or protected hit. Preserve ordinary move effects, trapping eligibility and existing binding effects; no refreshing an active binding with repeat hits, no duplicate residual ticks or stacking a separate field bind over an existing bind. This approval does not globally change native binding move damage or durations.",
+              "- Field lifetime and inflicted binding duration are distinct; native QA must reconcile standard binding source departure, switching, fainting, target identity, expiry ordering and field-generated binding ownership without silently inventing behavior. No guaranteed damage or guaranteed hit.",
+              "Preserve Spiritomb Cursed Souls commit 33a56746ecfb1776f548842ea282ef81529def72: symmetric 1/16 max HP end-turn penalty after successful status moves, once per turn, independent timer, all difficulties. Preserve Mega Milotic Divine Elegance b4854107617b8027e8b2c1bde9f11490e3f75dc2, Garchomp highest-level signature ace, all species/artwork approvals and historical status mechanics. Six Pokémon-linked advantages on Pro Trainer; proposed two/four/six tier distribution with remaining four advantages separate review. No other Champion field is approved here.",
+              "Test first deployment and one-time activation, independent timers and expiry, symmetry, special vs physical/status category and dynamic classification, successful damage and Substitute behavior, multi-hit/multi-target and generated attacks, existing bind no refresh/stacking, three-tick timing and rounding, source/target switch and faint, field expiry vs existing binding, Ghost trapping immunity, Rapid Spin/Shed Shell/other escape, Magic Guard and suppression, interaction with normal binds and other Champion fields, legitimate AI and counterplay. Resolve exact duration table and any outstanding edge-case ownership policy before native acceptance. No GitHub Actions, main changes, purchases, production IDs, runtime edits, artwork changes or playable ROM modifications."
+            ]
+          },
+          "CYNTHIA_HEAVENLY_BLESSING": {
+            "blob": "baca3b07ab60a2c3e90ae5cbae50a0593ed81d8f",
+            "durationExcerpts": [
+              "- Pro Trainer difficulty only. Activate once on Cynthia's Togekiss first deployment. Apply symmetrically to both sides with an independent protected difficulty-based duration; exact duration table remains unresolved. Ordinary field-clearing cannot remove it. Switching Togekiss out and back cannot reactivate or refresh it.",
+              "Verify first deployment, no reactivation, symmetric scope, independent field timing and protected clearing, neutral/resisted/immune and single/double/additional type weakness matchups, explicit reversal regression against the original field, effective type and type-changing moves, unusual effectiveness rules, critical hits, fixed-damage exclusions, multihit/multitarget damage without duplicate application, multiplicative defensive stacking, integer rounding, damage protection, ability suppression, residual exclusions, coexistence with prior fields and legitimate AI. Native runtime integration and exact duration table remain pending. No GitHub Actions, main changes, purchases, production IDs, native runtime edits, artwork changes or playable ROM modifications."
+            ]
+          },
+          "CYNTHIA_AURA_MASTERY": {
+            "blob": "2ea0d9d523b4efd5bbe58e9c2aba530e6861fe80",
+            "durationExcerpts": [
+              "- Ace Trainer and Pro Trainer only. Activate once on Cynthia's Lucario first deployment. Symmetric application to both sides, independent protected difficulty-based duration; exact duration table remains unresolved. Protected from ordinary clearing. Switching Lucario cannot reactivate or refresh the timer.",
+              "- Successfully landing a super-effective damaging attack raises the attacker's Speed by one stage, at most once per successful move, not per hit or per target. Use actual effective type matchup and successful damage. No boost for misses, immunity, protected or failed attacks, or non-super-effective attacks. Normal stat caps, stat-change restrictions, ability interactions and counterplay remain applicable. Actual Speed boosts persist after the field expires under ordinary stat-stage rules. Priority, Trick Room, Haze and switching retain their usual mechanics.",
+              "Preserve Cursed Souls 33a56746ecfb1776f548842ea282ef81529def72 and Garden of Thorns 1a45eab94cfdabd23d8f09240ba223da507c40c2. Preserve revised Heavenly Blessing authority in docs/CYNTHIA_HEAVENLY_BLESSING_GAMEPLAY_AUTHORITY_2026-11-27.md: neutral/resisted damaging attacks 0.8x, super-effective unchanged, ordinary immunities and counterplay maintained. When overlapping, super-effective attacks retain full field-relative damage and may grant Aura Mastery Speed; non-super-effective attacks remain reduced but can ignore positive defensive stages. Other fields' residual damage and binding unchanged. Separate activation and timers.",
+              "Verify both tiers and symmetric activation, protected independent timing and no refresh, positive/zero/negative defensive stages and preserved stored stages, unusual damage stat selection, fixed-damage and critical-hit behavior, existing defense bypass, screens and ability/item modifiers; super-effective classification, actual successful damage, Substitute, multi-hit/multi-target aggregation and generated actions, fainting, stat caps and ability interactions, Speed update timing, ordinary priority/Trick Room/Haze, field expiry and legitimate AI. Preserve ordinary immunity and counterplay. Exact native edge cases and combined engine integration require QA. No GitHub Actions, main changes, purchases, production IDs, runtime edits, artwork changes or playable ROM modifications."
+            ]
+          },
+          "CYNTHIA_RELENTLESS_ASSAULT": {
+            "blob": "a78ac0192694545baeaf39234fcd54afef0668c5",
+            "durationExcerpts": [
+              "- Ace Trainer and Pro Trainer only. Activate once upon Cynthia's Garchomp first deployment. Apply symmetrically to both sides, with an independent protected difficulty-based timer. Exact duration remains unresolved. Ordinary field clearing and switching Garchomp cannot remove, refresh or reactivate it.",
+              "- Preserve all five other approved advantages: Cursed Souls, Garden of Thorns, revised Heavenly Blessing, Aura Mastery and Sacred Sanctuary. Curse and binding damage can move a target into range, Sacred Sanctuary can restore HP above threshold, and Aura Mastery's Speed reward/defensive-stage bypass remains independent. No effect on their timers, residual ticks or healing.",
+              "Test exact half and odd maximum HP boundaries, pre-hit timing, multihit and multi-target damage, damage modifiers and rounding, dynamic type interactions, fixed damage and residual exclusions, critical hits, Substitute, immunity/protection, field activation and expiry, no refresh, symmetry, healing/threshold crossings, binding and curse ordering, Aura Mastery and Heavenly Blessing stacking and legitimate AI. Preserve existing engine rules and require combined six-field balance QA. No GitHub Actions, main changes, production IDs, purchases, runtime edits or playable ROM modifications."
+            ]
+          },
+          "CYNTHIA_SACRED_SANCTUARY": {
+            "blob": "cc9538247d1603676b485627fb61bcdb5e76c59b",
+            "durationExcerpts": [
+              "- Trainer, Ace Trainer and Pro Trainer. Activate once on Cynthia's successful Milotic Mega Evolution, not regular Milotic's deployment. Symmetric application to all eligible active Pokémon on both sides, independent protected difficulty-based duration; exact duration table remains unresolved. Ordinary field clearing cannot remove it; switching or redeploying Mega Milotic cannot refresh or reactivate it. Weather and terrain remain unchanged.",
+              "- Resolve recovery and residual damage as separate events, not automatic cancellation. Exact end-turn ordering, rounding, final-turn expiry and fainting interactions remain native QA gates; recovery cannot revive a Pokémon that has already fainted.",
+              "Verify successful Mega Evolution trigger, failed/blocked transitions, no premature trigger or refresh, symmetric active-battler healing, independent timers and protected clearing, rounding, missing HP cap, fainted/reserve exclusions, additive item/ability/move healing, healing blockers and bleeding, Divine Elegance classification and no recursion, interactions with curse/binding/weather/status, exact end-turn ordering and final turn, multiple battlers and legitimate AI. Native runtime reconstruction and actual integration remain pending. No GitHub Actions, main changes, purchases, production IDs, runtime edits, artwork changes or playable ROM modifications."
+            ]
+          }
+        }
+      },
+      "proposal": "Owner explicitly set duration table for each difficulty and whether each specific field uses it. Keep independent timers, activation triggers, no switch refresh and Fallen Guardians termination. Do not extrapolate Gym rules.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "Exact duration table remains null."
+    },
+    {
+      "id": "R3-D07",
+      "topic": "Flint Molten Floor opening deployment",
+      "evidence": {
+        "source": {
+          "repository": "lionsprideemb-tech/Mercury-redux-dex",
+          "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+          "path": "docs/FLINT_MOLTEN_FLOOR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+          "blob": "c7a314dd650c6196232d5bb2f16ddd1f173feec0",
+          "record": "# Flint — Molten Floor protected opening field (2026-11-27)\n\nUser approved Molten Floor as the burn equivalent of Toxic Spikes and requested progression to the Mega Evolution advantage. Design authority only.\n\n- Activate at the start of Flint's battle, with established difficulty-based protected-field duration framework; exact historical timer values remain unresolved.\n- Grounded Pokémon switching into battle on either side while active receive guaranteed burn if eligible. Preserve Fire-type immunity, applicable burn prevention/immunity abilities, existing major status, and airborne immunity. Heavy-Duty Boots protect against this entry-triggered effect, consistent with the proposed counterplay.\n- One field state, no additional layers, no direct entry HP damage. Protected from Rapid Spin and Defog removal; expires on its own timer. Do not automatically inherit Toxic Spikes poison absorption or other poison-specific behavior.\n- Whether initial deployed Pokémon receive burn at battle opening was explicitly left unanswered in the prior design review. Do not infer approval; implementation gate pending owner clarification. Verify grounding, boots, status prevention, ability interactions, field ordering, independent duration and expiration, and both-side behavior in native QA.\n- Preserve Mega Magmortar gameplay authority 4086f763661c52175cb6b4db31653e64ce611806, Plasma Pulse full damage synergy, Thermal Overload, Bertha consolidated 9d1b071f107f3e9d692f5e7aeaa2d76b57d350ef, historical artwork decisions, and all prior approvals. Mega-triggered home-field advantage remains unapproved and separate.\n- No GitHub Actions, main modifications, production IDs, native implementation, artwork changes or playable ROM changes.\n",
+          "durationExcerpts": [
+            "- Activate at the start of Flint's battle, with established difficulty-based protected-field duration framework; exact historical timer values remain unresolved.",
+            "- One field state, no additional layers, no direct entry HP damage. Protected from Rapid Spin and Defog removal; expires on its own timer. Do not automatically inherit Toxic Spikes poison absorption or other poison-specific behavior.",
+            "- Whether initial deployed Pokémon receive burn at battle opening was explicitly left unanswered in the prior design review. Do not infer approval; implementation gate pending owner clarification. Verify grounding, boots, status prevention, ability interactions, field ordering, independent duration and expiration, and both-side behavior in native QA."
+          ]
+        }
+      },
+      "proposal": "Recommend entry switching only, no automatic burn of initial active Pokémon; keep both sides, grounding, Heavy-Duty Boots and status immunity. Owner must confirm.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "Opening-deployment behavior remains null."
+    },
+    {
+      "id": "R3-D08",
+      "topic": "Mega Milotic exact original versus donor Mega routing",
+      "evidence": {
+        "historical": {
+          "name": "Mega Milotic",
+          "target": "SPECIES_MILOTIC_MEGA_BANISHED",
+          "item": "ITEM_MILOTICITE_B",
+          "base": "SPECIES_MILOTIC",
+          "status": "HOLD_CONFLICT_R0517_VS_R0518_ITEM_MILOTICITE",
+          "alternates": [
+            {
+              "target": "SPECIES_MILOTIC_MEGA",
+              "item": "ITEM_MILOTICITE"
+            }
+          ],
+          "evidence": [
+            {
+              "target": "SPECIES_MILOTIC_MEGA_BANISHED",
+              "item": "ITEM_MILOTICITE_B",
+              "routeLines": [
+                {
+                  "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                  "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                  "line": 30,
+                  "text": "{ SPECIES_MILOTIC, SPECIES_MILOTIC_MEGA_BANISHED, ITEM_MILOTICITE_B },"
+                }
+              ],
+              "itemDefinition": {
+                "path": "game/src/data/items.h",
+                "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                "line": 19410,
+                "text": "    [ITEM_MILOTICITE_B] =\n    {\n        .name = ITEM_NAME(\"Miloticite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+              },
+              "speciesDefinition": [
+                {
+                  "path": "game/include/constants/species.h",
+                  "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                  "line": 2142,
+                  "text": "SPECIES_MILOTIC_MEGA_BANISHED = 2010,"
+                }
+              ],
+              "itemDeclaration": [
+                {
+                  "path": "game/include/constants/items.h",
+                  "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                  "line": 1304,
+                  "text": "ITEM_MILOTICITE_B,"
+                }
+              ]
+            },
+            {
+              "target": "SPECIES_MILOTIC_MEGA",
+              "item": "ITEM_MILOTICITE",
+              "routeLines": [
+                {
+                  "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+                  "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+                  "line": 38,
+                  "text": "{ SPECIES_MILOTIC, SPECIES_MILOTIC_MEGA, ITEM_MILOTICITE }, // R0518 Milotic Mega"
+                }
+              ],
+              "itemDefinition": {
+                "path": "game/src/data/items.h",
+                "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                "line": 18364,
+                "text": "    [ITEM_MILOTICITE] =\n    {\n        .name = ITEM_NAME(\"Miloticite\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+              },
+              "speciesDefinition": [
+                {
+                  "path": "game/include/constants/species.h",
+                  "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                  "line": 2222,
+                  "text": "SPECIES_MILOTIC_MEGA = 2087,"
+                }
+              ],
+              "itemDeclaration": [
+                {
+                  "path": "game/include/constants/items.h",
+                  "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                  "line": 1246,
+                  "text": "ITEM_MILOTICITE,"
+                }
+              ]
+            }
+          ],
+          "dsBinding": null,
+          "productionAllowed": false
+        },
+        "design": {
+          "repository": "lionsprideemb-tech/Mercury-redux-dex",
+          "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+          "path": "docs/CYNTHIA_MEGA_MILOTIC_GAMEPLAY_AUTHORITY_2026-11-27.md",
+          "blob": "e4f1ac4a03d1203fd51c8c7aa37ef17df4dce250",
+          "record": "# Cynthia — Mega Milotic approved gameplay authority (2026-11-27)\n\nExplicit owner approval. Design authority only; native implementation and QA pending.\n\n## Species and Champion identity\n- Water/Fairy, 640 BST: HP 95, Attack 60, Defense 109, Special Attack 135, Special Defense 155, Speed 86. Preserve recovered September 15 R8 design record R0517; do not substitute R0518 Elite Redux donor stats.\n- Cynthia's Champion Mega. Garchomp remains her highest-level signature ace in all three difficulty tiers. Exact levels, cap, teams, field effects and AI remain separate design review.\n- Miloticite historical stone name; verify final symbolic item/form route (REV6 ITEM_MILOTICITE; R8 text also uses Milotite). No new production IDs.\n- Divine Elegance is the exclusive Mega primary, replacing historical Multiscale. Innates remain Marvel Scale, Competitive, Serene Grace. Do not add Multiscale as an extra innate or change regular Milotic. Historical source differences for regular Milotic are not resolved by this approval.\n\n## Divine Elegance\n- Successful damaging Water- or Fairy-type moves restore HP equal to 25% of actual HP damage inflicted; effective move type governs eligibility. No bonus for theoretical overkill, failed/missed/protected/immune attacks or damage not actually inflicted on target HP. No direct damage modifier. Preserve original move effects and normal recovery restrictions.\n- Direct HP-restoring moves gain 1.3x their normal healing amount (e.g. ordinary half-max-HP Recover becomes 65% before rounding/caps). Preserve move-specific recovery conditions and missing-HP caps. Exclude passive recovery, held items and Divine Elegance's own damage-based recovery from the multiplier. Do not recursively trigger recovery; no additional healing source on a failed recovery event.\n- Ordinary healing prevention, Psychic Noise, Heal Block and bleeding remain applicable; preserve standard immunity, protection and counterplay. Native drain interactions, multi-hit/multi-target aggregation and rounding, Substitute, Liquid Ooze and ability suppression require QA; do not imply new global rules or an immunity override. Native effects and actual damage accounting must not be double counted.\n- No field advantage is implicitly activated by this signature. Preserve ordinary innate toggle and applicable suppression.\n\n## Cynthia battle set\nBold nature; Miloticite; Scald / Moonblast / Calm Mind / Recover. Final level pending Champion roster review. Scald and Moonblast ordinary secondary effects benefit from Serene Grace under existing rules, not hard-coded new rates. Recover confirmed in R8 inherited Mercury level-up data at level 28. Scald appears in distinct donor row R0518; exact final Mercury access and parameters for all four require native reconciliation. No unapproved learnset overhaul.\n\n## Historical recovery and preservation\nMercury-redux-dex data/pokedex/completion_overlay_r8.json.gz.b64 blob e68f6dedd897406f3368d17c17241335a966d11a and design_completion_118.json.gz.b64 blob a8647c5b01d5296e2904df1206865db6d4ce7b32: R0517 completed design 95/60/109/135/155/86, 640, Multiscale and Marvel Scale/Competitive/Serene Grace, inherited Mercury level-up list. Earlier review_overlay_r7.json.gz.b64 blob 352966614352863a7f48c75fa32147ff6c4f5bc8 records 60 Attack/135 Sp. Atk recovered and other stats R7 proposal; R8 completion carried those into owner-authorized design package. This approval explicitly preserves the complete spread. Separate R0518 donor 95/69/110/129/156/81 is not Cynthia's authority.\nStage23 Mega master and Stage4 2026-09-12 graphics validation preserve Cynthia's owner-approved artwork; historical front/back bindings gMonFrontPic_MercuryER12_R0518_MiloticMega and gMonBackPic_MercuryER12_R0518_MiloticMega, indexed 64x128 animation and 64x64 back, normal/shiny 16-entry palettes; Stage4 shared 22/22 checks not full native compile. R8 sprite_completion_r8.json.gz.b64 blob 0cd36a0160fae30f78b0efa05130b65f1d1efb6c exact staged GBA atlas identity R0517. Preserve exact artwork; no replacement, new approval or DS acceptance inferred. Dedicated icon and native binding unresolved.\nPreserve historical Cynthia roster Spiritomb/Roserade/Togekiss/Lucario/Mega Milotic/Garchomp, Lucian consolidated d8c7d80a3cbd7eca84e8b4de584c25b988239e88 and all prior approved species, fields, artwork and decisions. No Champion fields approved here.\n\n## Native QA gates\nEffective type, actual target HP delta and overkill, immune/missed/protected hits, substitute and multi-target/multi-hit accounting, drain ordering and applicable restrictions, Heal Block/Psychic Noise/bleeding, missing-HP cap and rounding, direct move vs passive/item/ability recovery and recursion prevention, status and Marvel Scale, Competitive, Serene Grace, global innate toggle and ability suppression, Mega transition/stone, exact move access and effects, legitimate adaptive AI and ordinary counterplay. Native combined runtime reconstruction, DS graphics/icon and form/stone acceptance pending. No GitHub Actions, main changes, production IDs, purchases, runtime edits, artwork changes or playable ROM modifications.\n"
+        }
+      },
+      "proposal": "Retain approved Mercury Water/Fairy 640 BST and Divine Elegance package. Resolve whether approved art is exact ER donor, custom Stage package or other explicit approved asset; distinguish historical ITEM_MILOTICITE and ITEM_MILOTICITE_B before any native mapping.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "No artwork or stone substitution."
+    },
+    {
+      "id": "R3-D09",
+      "topic": "Custom Mega Stone names and Floatzel route",
+      "evidence": {
+        "routes": [
+          {
+            "name": "Mega Bastiodon",
+            "target": "SPECIES_BASTIODON_MEGA_BANISHED",
+            "item": "ITEM_BASTIODONITE_B",
+            "base": "SPECIES_BASTIODON",
+            "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+            "evidence": [
+              {
+                "target": "SPECIES_BASTIODON_MEGA_BANISHED",
+                "item": "ITEM_BASTIODONITE_B",
+                "routeLines": [
+                  {
+                    "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                    "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                    "line": 32,
+                    "text": "{ SPECIES_BASTIODON, SPECIES_BASTIODON_MEGA_BANISHED, ITEM_BASTIODONITE_B },"
+                  }
+                ],
+                "itemDefinition": {
+                  "path": "game/src/data/items.h",
+                  "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                  "line": 19448,
+                  "text": "    [ITEM_BASTIODONITE_B] =\n    {\n        .name = ITEM_NAME(\"Bastiodonite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+                },
+                "speciesDefinition": [
+                  {
+                    "path": "game/include/constants/species.h",
+                    "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                    "line": 2144,
+                    "text": "SPECIES_BASTIODON_MEGA_BANISHED = 2012,"
+                  }
+                ],
+                "itemDeclaration": [
+                  {
+                    "path": "game/include/constants/items.h",
+                    "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                    "line": 1306,
+                    "text": "ITEM_BASTIODONITE_B,"
+                  }
+                ]
+              }
+            ],
+            "dsBinding": null,
+            "productionAllowed": false
+          },
+          {
+            "name": "Mega Mamoswine",
+            "target": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+            "item": "ITEM_MAMOSWINITE_B",
+            "base": "SPECIES_MAMOSWINE",
+            "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+            "evidence": [
+              {
+                "target": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+                "item": "ITEM_MAMOSWINITE_B",
+                "routeLines": [
+                  {
+                    "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                    "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                    "line": 27,
+                    "text": "{ SPECIES_MAMOSWINE, SPECIES_MAMOSWINE_MEGA_BANISHED, ITEM_MAMOSWINITE_B },"
+                  }
+                ],
+                "itemDefinition": {
+                  "path": "game/src/data/items.h",
+                  "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                  "line": 19353,
+                  "text": "    [ITEM_MAMOSWINITE_B] =\n    {\n        .name = ITEM_NAME(\"Mamoswinite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+                },
+                "speciesDefinition": [
+                  {
+                    "path": "game/include/constants/species.h",
+                    "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                    "line": 2139,
+                    "text": "SPECIES_MAMOSWINE_MEGA_BANISHED = 2007,"
+                  }
+                ],
+                "itemDeclaration": [
+                  {
+                    "path": "game/include/constants/items.h",
+                    "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                    "line": 1301,
+                    "text": "ITEM_MAMOSWINITE_B,"
+                  }
+                ]
+              }
+            ],
+            "dsBinding": null,
+            "productionAllowed": false
+          },
+          {
+            "name": "Mega Yanmega",
+            "target": "SPECIES_YANMEGA_MEGA_BANISHED",
+            "item": "ITEM_YANMEGANITE_B",
+            "base": "SPECIES_YANMEGA",
+            "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+            "evidence": [
+              {
+                "target": "SPECIES_YANMEGA_MEGA_BANISHED",
+                "item": "ITEM_YANMEGANITE_B",
+                "routeLines": [
+                  {
+                    "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                    "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                    "line": 24,
+                    "text": "{ SPECIES_YANMEGA, SPECIES_YANMEGA_MEGA_BANISHED, ITEM_YANMEGANITE_B },"
+                  }
+                ],
+                "itemDefinition": {
+                  "path": "game/src/data/items.h",
+                  "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                  "line": 19296,
+                  "text": "    [ITEM_YANMEGANITE_B] =\n    {\n        .name = ITEM_NAME(\"Yanmeganite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+                },
+                "speciesDefinition": [
+                  {
+                    "path": "game/include/constants/species.h",
+                    "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                    "line": 2136,
+                    "text": "SPECIES_YANMEGA_MEGA_BANISHED = 2004,"
+                  }
+                ],
+                "itemDeclaration": [
+                  {
+                    "path": "game/include/constants/items.h",
+                    "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                    "line": 1298,
+                    "text": "ITEM_YANMEGANITE_B,"
+                  }
+                ]
+              }
+            ],
+            "dsBinding": null,
+            "productionAllowed": false
+          },
+          {
+            "name": "Mega Magmortar",
+            "target": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+            "item": "ITEM_MAGMORTARITE_B",
+            "base": "SPECIES_MAGMORTAR",
+            "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+            "evidence": [
+              {
+                "target": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+                "item": "ITEM_MAGMORTARITE_B",
+                "routeLines": [
+                  {
+                    "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                    "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                    "line": 22,
+                    "text": "{ SPECIES_MAGMORTAR, SPECIES_MAGMORTAR_MEGA_BANISHED, ITEM_MAGMORTARITE_B },"
+                  }
+                ],
+                "itemDefinition": {
+                  "path": "game/src/data/items.h",
+                  "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+                  "line": 19258,
+                  "text": "    [ITEM_MAGMORTARITE_B] =\n    {\n        .name = ITEM_NAME(\"Magmortarite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+                },
+                "speciesDefinition": [
+                  {
+                    "path": "game/include/constants/species.h",
+                    "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                    "line": 2134,
+                    "text": "SPECIES_MAGMORTAR_MEGA_BANISHED = 2002,"
+                  }
+                ],
+                "itemDeclaration": [
+                  {
+                    "path": "game/include/constants/items.h",
+                    "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                    "line": 1296,
+                    "text": "ITEM_MAGMORTARITE_B,"
+                  }
+                ]
+              }
+            ],
+            "dsBinding": null,
+            "productionAllowed": false
+          },
+          {
+            "name": "Mega Floatzel",
+            "target": null,
+            "item": null,
+            "base": "SPECIES_FLOATZEL",
+            "status": "HOLD_NO_EXACT_HISTORICAL_FORM_OR_STONE_SYMBOL",
+            "evidence": [],
+            "dsBinding": null,
+            "productionAllowed": false
+          }
+        ]
+      },
+      "proposal": "Review historical B stone aliases for Bastiodon, Mamoswine, Yanmega and Magmortar, and recover actual Floatzel source/stone identity. Retain all 33 approved held-item labels unless explicitly amended.",
+      "approvalStatus": "NOT_APPROVED_REVIEW_REQUIRED",
+      "hold": "No production IDs or native binding; exact Floatzel stone not found."
+    }
+  ],
+  "additionalHolds": [
+    "21 unspecified primary selections and 102 unspecified natures remain unapproved.",
+    "Historical candidate and provisional innate packages require exact authority; native QA required.",
+    "Gyarevelry Clanging Scales and Moonlight lack matching pinned source arrays, preserve approved proposed battle set until exact access is recovered."
+  ],
+  "protected": "All R1 encounter records remain untouched."
+}
