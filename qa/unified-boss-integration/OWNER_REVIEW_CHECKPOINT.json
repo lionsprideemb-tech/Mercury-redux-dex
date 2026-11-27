@@ -1,29 +1,24 @@
 {
   "schema": "mercury-boss-owner-review-checkpoint-v1",
-  "parent": "3fc5572e7443caf6c0ee60a4b5a0292c4220d282",
+  "parent": "f096e6e30b2bc315047ec97415408ae9178db474",
   "baseMaster": "MASTER_R3.json",
   "baseMasterBlob": "0dfb467c7107171959335a27c75c81072b8bf046",
-  "review": "OWNER_DECISION_REVIEW_R3_D01.json",
+  "review": "OWNER_DECISION_REVIEW_R3_D02.json",
   "approvedAmendments": [
-    "ROSERADE_OWNER_APPROVED_R3_D01.json"
+    "ROSERADE_OWNER_APPROVED_R3_D01.json",
+    "MIMIKYU_OWNER_APPROVED_R3_D02.json"
   ],
   "progress": {
-    "resolved": 1,
+    "resolved": 2,
     "total": 9,
-    "next": "R3-D02"
+    "next": "R3-D03"
   },
   "encounters": 39,
   "slots": 204,
   "applicationContract": {
-    "precedence": "Explicit owner amendment supersedes conflicting innate assignments only; effective consumers apply this overlay to immutable R1 encounter records by boss/tier/slot/species; historical sourceRecord retained.",
+    "precedence": "Apply all approved amendments in order to immutable R1 authority by exact boss/tier/slot/species; species-wide amendments apply to corresponding regular species, without changing unrelated fields.",
     "otherFieldsUnchanged": true,
-    "nativeQA": [
-      "damage and crit order",
-      "status eligibility and immunity",
-      "Substitute and multi-hit timing",
-      "innate toggle and suppression",
-      "AI and balance"
-    ],
+    "nativeQA": "Use amendment-specific native QA contracts",
     "productionAllowed": false
   },
   "nativeStatus": "BLOCKED",

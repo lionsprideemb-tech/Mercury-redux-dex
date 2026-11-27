@@ -1,0 +1,222 @@
+{
+  "schema": "mercury-owner-approved-species-amendment-v1",
+  "decisionId": "R3-D02",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "f096e6e30b2bc315047ec97415408ae9178db474",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "8d9580f58f371cb17b7ae09f6e7eaad8c76c88a5",
+    "OWNER_DECISION_REVIEW_R3_D01.json": "6e9cfdeb07f37639f964e334473ac95727130ea9",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+    "COMPATIBILITY_EVIDENCE_R2.json": "576ee0abef24036bd7fd03e9b58c1973b8e46954"
+  },
+  "historicalIdentity": {
+    "key": "SPECIES_MIMIKYU",
+    "displayName": "Mimikyu",
+    "sourceConstant": "SPECIES_MIMIKYU_DISGUISED",
+    "publicConstant": "SPECIES_MIMIKYU",
+    "types": [
+      "Ghost",
+      "Fairy"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 90,
+      "def": 80,
+      "spe": 96,
+      "spa": 50,
+      "spd": 105
+    },
+    "primaryOptions": [
+      "Disguise"
+    ],
+    "innates": [],
+    "baseInnates": [
+      "Cursed Body",
+      "Friend Guard",
+      "Infiltrator"
+    ],
+    "spriteAtlas": {
+      "sheet": "assets/atlas_strips/s2_r3.webp",
+      "x": 896,
+      "y": 128
+    },
+    "spriteBindingState": null,
+    "spritePackageStatus": null,
+    "integrationState": "SOURCE_BOUND",
+    "sourceBlobs": [
+      "826df219fa7b15953ef59c6fa491fa17ffa3f26e",
+      "bc88ee755bafb16637803a63df885d5326e5923f"
+    ]
+  },
+  "historicalAbilityContract": {
+    "repository": "lionsprideemb-tech/platinum-modern-ds",
+    "blob": "47fd8a3c6fa1225293d1ede5bb61318b072d0581",
+    "abilities": [
+      {
+        "source_name": "Cursed Body",
+        "runtime_kind": "canonical_alias",
+        "token": "ABILITY_CURSED_BODY",
+        "display_name": "Cursed Body",
+        "implementation_class": "existing_hook",
+        "review_blocked": false,
+        "exact_effect": "When the user is hit by a move, there is a 30% chance to Disable that move.",
+        "mechanic_family": "on_hit_disable_30"
+      },
+      {
+        "source_name": "Friend Guard",
+        "runtime_kind": "canonical_alias",
+        "token": "ABILITY_FRIEND_GUARD",
+        "display_name": "Friend Guard",
+        "implementation_class": "existing_hook",
+        "review_blocked": false,
+        "exact_effect": "Damage taken by the user's active ally from attacks is reduced by 50%.",
+        "mechanic_family": "ally_damage_reduction_50"
+      },
+      {
+        "source_name": "Infiltrator",
+        "runtime_kind": "canonical_alias",
+        "token": "ABILITY_INFILTRATOR",
+        "display_name": "Infiltrator",
+        "implementation_class": "existing_hook",
+        "review_blocked": false,
+        "exact_effect": "The user's moves bypass opposing substitutes and protective side barriers such as Reflect, Light Screen, and Aurora Veil.",
+        "mechanic_family": "substitute_screen_bypass"
+      },
+      {
+        "source_name": "Prankster",
+        "runtime_kind": "canonical_alias",
+        "token": "ABILITY_PRANKSTER",
+        "display_name": "Prankster",
+        "implementation_class": "existing_hook",
+        "review_blocked": false,
+        "exact_effect": "Status moves used by the user gain +1 priority.",
+        "mechanic_family": "status_move_priority_plus1"
+      },
+      {
+        "source_name": "Disguise",
+        "runtime_kind": "canonical_alias",
+        "token": "ABILITY_DISGUISE",
+        "display_name": "Disguise",
+        "implementation_class": "existing_hook",
+        "review_blocked": false,
+        "exact_effect": "Once per battle, the user's disguise blocks one damaging attack; when it breaks, the user loses 1/8 max HP. Indirect damage does not break it, while confusion damage can.",
+        "mechanic_family": "once_per_battle_damage_disguise"
+      }
+    ]
+  },
+  "species": {
+    "name": "Mimikyu",
+    "scope": "regular Mimikyu species-wide; preserve existing form identities and lifecycle, artwork, stats, typing and learnsets",
+    "primaryOptions": [
+      "Disguise"
+    ],
+    "innates": [
+      "Cursed Body",
+      "Prankster",
+      "Infiltrator"
+    ],
+    "replacedInnate": "Friend Guard",
+    "prankster": {
+      "effect": "Status moves used by the user gain +1 priority.",
+      "preserveExistingGlobalMechanics": true,
+      "nativeId": null
+    }
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "previous": {
+        "slot": 4,
+        "species": "Mimikyu",
+        "level": 29,
+        "nature": null,
+        "heldItem": "Lum Berry",
+        "selectedPrimary": "Disguise",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Play Rough",
+          "Shadow Sneak",
+          "Swords Dance",
+          "Shadow Claw"
+        ],
+        "sourceRecord": {
+          "species": "Mimikyu",
+          "level": 29,
+          "primary": "Disguise",
+          "item": "Lum Berry",
+          "moves": [
+            "Play Rough",
+            "Shadow Sneak",
+            "Swords Dance",
+            "Shadow Claw"
+          ],
+          "innates": null
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 4,
+        "species": "Mimikyu",
+        "level": 29,
+        "nature": null,
+        "heldItem": "Lum Berry",
+        "selectedPrimary": "Disguise",
+        "innates": [
+          "Cursed Body",
+          "Prankster",
+          "Infiltrator"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Play Rough",
+          "Shadow Sneak",
+          "Swords Dance",
+          "Shadow Claw"
+        ],
+        "sourceRecord": {
+          "species": "Mimikyu",
+          "level": 29,
+          "primary": "Disguise",
+          "item": "Lum Berry",
+          "moves": [
+            "Play Rough",
+            "Shadow Sneak",
+            "Swords Dance",
+            "Shadow Claw"
+          ],
+          "innates": null
+        },
+        "nativeBinding": null
+      }
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Explicit owner amendment supersedes historical or blank regular Mimikyu innate records only; apply by boss/tier/slot/species to immutable R1 authority. Preserve all other fields including sourceRecord.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "status move priority +1 including Swords Dance; no extra priority to Shadow Sneak",
+      "Dark-type immunity for eligible targeted status moves and self-targeting exceptions",
+      "innate enable/disable, suppression and action ordering",
+      "Disguise once-per-battle and form lifecycle interactions",
+      "Spirit Realm field and status interactions",
+      "AI and balance"
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
