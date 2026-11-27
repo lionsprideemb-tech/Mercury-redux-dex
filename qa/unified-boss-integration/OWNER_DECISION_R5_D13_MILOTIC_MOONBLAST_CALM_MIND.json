@@ -1,0 +1,203 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D13",
+  "date": "2026-11-27",
+  "parent": "6c515c63e4d39bf8e271871332e45cf80be57ceb",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent regular Milotic level-56 Moonblast and Calm Mind TM compatibility; ordinary move retention through Mega evolution",
+  "species": "Milotic",
+  "learnsetAdditions": [
+    {
+      "move": "Moonblast",
+      "method": "level_up",
+      "level": 56,
+      "playerAccessible": true,
+      "bossExclusive": false
+    },
+    {
+      "move": "Calm Mind",
+      "method": "TM",
+      "playerAccessible": true,
+      "bossExclusive": false,
+      "nativeTMId": null,
+      "acquisition": "HOLD_VERIFY_EXISTING_MERCURY_ROUTE"
+    }
+  ],
+  "megaAccess": {
+    "scope": "Both existing Mega Milotic designs",
+    "method": "retain moves learned by base Milotic through normal Mega evolution and reversion",
+    "nativeRoute": null,
+    "status": "HOLD_VERIFY_FORM_SPECIFIC_MEGA_TRANSFORMATION"
+  },
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sFeebasLevelUpLearnset",
+      "sMiloticLevelUpLearnset"
+    ],
+    "finding": "Both moves absent from checked arrays; Milotic has Disarming Voice at 4 and Hydro Pump at 52. New owner-approved access, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Moonblast",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Calm Mind",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Moonblast",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Calm Mind",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Moonblast",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "level": 74,
+      "item": "Miloticite X",
+      "nature": "Bold",
+      "move": "Calm Mind",
+      "moves": [
+        "Scald",
+        "Moonblast",
+        "Calm Mind",
+        "Recover"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r5D05": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+    "r5D06": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+    "r5D07": "f9476e5c925727bd535a2dd3590419fabb84d947",
+    "r5D08": "cfb3390882a90216f9cc242a052ffb53442e24d3",
+    "r5D09": "5f43a2a6f4118a75cecd2b15db29345438539649",
+    "rotomEvidence": "927bcf183d325a0fe58ab488d79cc397ec0fba27",
+    "r5D10": "3cfe74a02d2ce5c5efd20d8ffb83d5b90afe2120",
+    "r5D11": "afa05abb587f2b94ed048de9daa8127299081cef",
+    "r5D12": "5e743d7fd3a9050a4da28f9f652202225eeab30b",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "feebasUnchanged": true,
+    "allOtherExistingLearnsetEntriesUnchanged": true,
+    "bothMegaMiloticDesignsUnchanged": true,
+    "statsAbilitiesArtworkApprovalStatusUnchanged": true,
+    "allCynthiaEncountersUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 804,
+    "newOwnerSupportedAssignments": 6,
+    "totalSupportedAssignments": 810,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 6,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "historicalFormRouteMatches": 6,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native regular Milotic, Moonblast, Calm Mind and TM symbols without copying GBA numeric IDs",
+      "Verify level-56 Moonblast learning and standard reminder behavior; preserve every prior learnset entry and Feebas",
+      "Verify player-accessible Calm Mind TM compatibility, acquisition and timing; do not add or relocate TM items without approval",
+      "Verify normal move retention through both existing Mega Milotic forms and reversion; exact form, stone and resource bindings and artwork approval status remain unchanged or on hold as previously recorded",
+      "Verify both Mega designs, stats, abilities and existing artwork approval states unchanged",
+      "Verify all three Cynthia encounters unchanged including ordered moves, levels, held items, abilities, training, AI and field mechanics",
+      "Test existing Moonblast damage, secondary effect, immunities, Calm Mind stage changes, Divine Elegance and other approved abilities, innate toggle and balance; no global move changes or unapproved nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
