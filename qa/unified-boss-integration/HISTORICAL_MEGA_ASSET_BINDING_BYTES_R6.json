@@ -1,0 +1,219 @@
+{
+  "schema": "mercury-r6-historical-mega-asset-binding-byte-evidence-v1",
+  "parent": "1b02739f01ceddf0a3150e7f5bb255cfb1da1278",
+  "source": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb"
+  },
+  "bindings": [
+    {
+      "id": "R0517",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/binding.json",
+      "blob": "80f4e0dae880fc06653b9f426ac7d97e1978cd14",
+      "provenance": {
+        "review_id": "R0517",
+        "source": "Banished Platinum / Original Megas",
+        "entry_id": "BP-MEGA-011",
+        "shiny_source": "NORMAL_REUSED_NO_SOURCE_SHINY",
+        "icon_source": "GENERATED_FROM_APPROVED_FRONT",
+        "type1": "Water",
+        "type2": "Fairy",
+        "credits": "King_Waluigi; Zygoat"
+      }
+    },
+    {
+      "id": "R0518",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/binding.json",
+      "blob": "85ab51d574a8af91b3658afa4b75c97db2954448",
+      "provenance": {
+        "review_id": "R0518",
+        "source": "Elite Redux NextDex v2.65 beta",
+        "entry_id": null,
+        "shiny_source": null,
+        "icon_source": null,
+        "type1": null,
+        "type2": null,
+        "credits": null
+      }
+    },
+    {
+      "id": "R0210",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/binding.json",
+      "blob": "c05d6f40467ae76a51da665f1e29c13c5f97216e",
+      "provenance": {
+        "review_id": "R0210",
+        "source": "Banished Platinum / Original Megas",
+        "entry_id": "BP-MEGA-008",
+        "shiny_source": "NORMAL_REUSED_NO_SOURCE_SHINY",
+        "icon_source": "GENERATED_FROM_APPROVED_FRONT",
+        "type1": "Fire",
+        "type2": "Steel",
+        "credits": "King_Waluigi; Zygoat"
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "R0517",
+      "name": "anim_front.png",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/anim_front.png",
+      "blob": "5436ff6d4dc389d59c2d5fdfb3fc31721cc7c1b6",
+      "bytes": 1770,
+      "sha256": "0a7a0d47c1785da00e8a2fc992b02f85b476d45afec6939c2eb72ac209fb2d6c",
+      "declaredSha256": "0a7a0d47c1785da00e8a2fc992b02f85b476d45afec6939c2eb72ac209fb2d6c",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0517",
+      "name": "back.png",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/back.png",
+      "blob": "ea8b1e7ca415220b581995c289eaae65bfe1ab9e",
+      "bytes": 1260,
+      "sha256": "5c9e8b76b73e42c818b758aed49f4cb58db610891c754f97c6a0fb1871acb634",
+      "declaredSha256": "5c9e8b76b73e42c818b758aed49f4cb58db610891c754f97c6a0fb1871acb634",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0517",
+      "name": "icon.png",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/icon.png",
+      "blob": "4f401ebbada46713ae9124165ede403ffacd0544",
+      "bytes": 1170,
+      "sha256": "0e3824d35be1891443cba6a3d6c8c8b9aaa42c27e912efdf447b5b82b1249288",
+      "declaredSha256": "0e3824d35be1891443cba6a3d6c8c8b9aaa42c27e912efdf447b5b82b1249288",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0517",
+      "name": "normal.pal",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/normal.pal",
+      "blob": "5e2f599b87e24271a9d57f6a4ed2bf1acc11f680",
+      "bytes": 180,
+      "sha256": "ff45e4677d6b07c4f761b00d711bd0ea994e7f2e0094f7ada9e22801734b093b",
+      "declaredSha256": "ff45e4677d6b07c4f761b00d711bd0ea994e7f2e0094f7ada9e22801734b093b",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0517",
+      "name": "shiny.pal",
+      "path": "game/graphics/pokemon_mercury_staging/banished_megas_approved/r0517__mega_milotic/shiny.pal",
+      "blob": "5e2f599b87e24271a9d57f6a4ed2bf1acc11f680",
+      "bytes": 180,
+      "sha256": "ff45e4677d6b07c4f761b00d711bd0ea994e7f2e0094f7ada9e22801734b093b",
+      "declaredSha256": "ff45e4677d6b07c4f761b00d711bd0ea994e7f2e0094f7ada9e22801734b093b",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0518",
+      "name": "anim_front.png",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/anim_front.png",
+      "blob": "229b100b25576aa3810da0590d1c75a12943841c",
+      "bytes": 1996,
+      "sha256": "cade38550a86904811ee0fd2cf86b32d8ae0485e4772c3784129ab0a44f60545",
+      "declaredSha256": null,
+      "declaredHashMatch": null
+    },
+    {
+      "id": "R0518",
+      "name": "back.png",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/back.png",
+      "blob": "1c57c68ff1d489f764b09027b682801a6e50b386",
+      "bytes": 1579,
+      "sha256": "fd6c6ad6715dcbfa5bf03bf089901d5e089bb7b25372f384bed6c8d51bff2491",
+      "declaredSha256": null,
+      "declaredHashMatch": null
+    },
+    {
+      "id": "R0518",
+      "name": "icon.png",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/icon.png",
+      "blob": "832ffb93be7ac550f835e6e22d2847b49e844d2a",
+      "bytes": 1211,
+      "sha256": "81d9f83603b20067300ab310fa272de2ae181edca972b2718a0f288cf5ebc51e",
+      "declaredSha256": null,
+      "declaredHashMatch": null
+    },
+    {
+      "id": "R0518",
+      "name": "normal.pal",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/normal.pal",
+      "blob": "a1346cd67030b1a7393d74a74018335c67a1643b",
+      "bytes": 180,
+      "sha256": "e6e6db13819bf285768bd09b3d8b4274752a279f21b5ba11e09807c2add4237b",
+      "declaredSha256": null,
+      "declaredHashMatch": null
+    },
+    {
+      "id": "R0518",
+      "name": "shiny.pal",
+      "path": "game/graphics/pokemon_mercury_staging/er_reaudit_approved/r0518__milotic_mega/shiny.pal",
+      "blob": "fd39106e405cfd10586cf7ab295f068d54aa2fa4",
+      "bytes": 178,
+      "sha256": "86c654a81b52bee079c7bf364fcdb8e52830fe3d5c26f7a2c6b5d7ac6906c211",
+      "declaredSha256": null,
+      "declaredHashMatch": null
+    },
+    {
+      "id": "R0210",
+      "name": "anim_front.png",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/anim_front.png",
+      "blob": "4d70b777c81a541631e8bc5ede42ba80a40a8bc4",
+      "bytes": 1694,
+      "sha256": "e2e72f18ec923ce7452b6ba15dc492c26575a61439e4736beb7ffa8a8e1fd69f",
+      "declaredSha256": "e2e72f18ec923ce7452b6ba15dc492c26575a61439e4736beb7ffa8a8e1fd69f",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0210",
+      "name": "back.png",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/back.png",
+      "blob": "c4853e8bc0d92e212aa3d2cced0cb03e526c8638",
+      "bytes": 1348,
+      "sha256": "ab92ca17d19b85dbd3c32d746c942d5f4441f37326719b32cb76dd2a3e449b13",
+      "declaredSha256": "ab92ca17d19b85dbd3c32d746c942d5f4441f37326719b32cb76dd2a3e449b13",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0210",
+      "name": "icon.png",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/icon.png",
+      "blob": "55b1ad156250cbbf91799a63046c2e3a04367a3c",
+      "bytes": 1143,
+      "sha256": "fb7347cf3f608b568cf3569c0a76f8803778c3f84a0c853e3d67d4ff69f3d51e",
+      "declaredSha256": "fb7347cf3f608b568cf3569c0a76f8803778c3f84a0c853e3d67d4ff69f3d51e",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0210",
+      "name": "normal.pal",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/normal.pal",
+      "blob": "d87a8a6f31fbfb156b281cc2260ddbf6f23a42a0",
+      "bytes": 176,
+      "sha256": "ffbc901fa4f3f2972a93b21f1c0fa551192bb0c555d855dd1ebee9c1dc83ec40",
+      "declaredSha256": "ffbc901fa4f3f2972a93b21f1c0fa551192bb0c555d855dd1ebee9c1dc83ec40",
+      "declaredHashMatch": true
+    },
+    {
+      "id": "R0210",
+      "name": "shiny.pal",
+      "path": "game/reconstruction_evidence/late_graphics_packages/Mega_Magmortar_STAGE21/shiny.pal",
+      "blob": "aa5e94ec6d6a05c90422c7d677782a7470c3cf8e",
+      "bytes": 184,
+      "sha256": "1ff5e2e519393f93bdac1d2f15db7232ec77a06f068f9b0d7d602d8bdbe8d11d",
+      "declaredSha256": "ffbc901fa4f3f2972a93b21f1c0fa551192bb0c555d855dd1ebee9c1dc83ec40",
+      "declaredHashMatch": false
+    }
+  ],
+  "findings": [
+    "R0517 Banished Platinum Water/Fairy historical asset folder and R0518 Elite Redux historical asset folder are distinct actual resource bytes; do not conflate their historical cross-referenced runtime bindings with the approved X/Y design labels.",
+    "R0517 explicitly reuses normal artwork for shiny; the two palette files are identical. Preserve existing artwork; no generated replacement.",
+    "Stage21 R0210 Magmortar candidate handoff blob 9faf70838cf979c1f6d0889c12cfe275827ed568 expressly retains candidate status pending owner approval. Later palette bytes must not be judged solely by older binding hash; mismatches retained explicitly."
+  ],
+  "limitations": [
+    "Not decoded pixel or native package QA for these 15 files.",
+    "Binding hash matches verify staged source provenance, not final owner-to-runtime artwork association.",
+    "No new art approval, form association or native bindings inferred."
+  ],
+  "nativeBindings": 0,
+  "productionAllowed": false
+}
