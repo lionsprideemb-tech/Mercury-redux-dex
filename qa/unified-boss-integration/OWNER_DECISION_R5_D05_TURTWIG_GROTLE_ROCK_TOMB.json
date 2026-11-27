@@ -1,0 +1,117 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D05",
+  "date": "2026-11-27",
+  "parent": "ae2611cec8505ec758e00a27ca609214289f44ef",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent species-wide Rock Tomb TM compatibility for regular Turtwig and Grotle only",
+  "learnsetAdditions": [
+    {
+      "species": "Turtwig",
+      "move": "Rock Tomb",
+      "method": "TM",
+      "playerAccessible": true,
+      "bossExclusive": false,
+      "nativeTMId": null,
+      "acquisition": "HOLD_VERIFY_EXISTING_MERCURY_ROUTE"
+    },
+    {
+      "species": "Grotle",
+      "move": "Rock Tomb",
+      "method": "TM",
+      "playerAccessible": true,
+      "bossExclusive": false,
+      "nativeTMId": null,
+      "acquisition": "HOLD_VERIFY_EXISTING_MERCURY_ROUTE"
+    }
+  ],
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sTurtwigLevelUpLearnset",
+      "sGrotleLevelUpLearnset",
+      "sTorterraLevelUpLearnset"
+    ],
+    "finding": "Rock Tomb absent from checked historical level-up arrays; prior R3 migration evidence has no exact historical learnable token for either affected assignment. Owner authorizes TM compatibility, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Turtwig",
+      "level": 20,
+      "item": "Oran Berry",
+      "moves": [
+        "Razor Leaf",
+        "Rock Tomb",
+        "Leech Seed",
+        "Stealth Rock"
+      ],
+      "status": "EXPLICIT_OWNER_TM_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Grotle",
+      "level": 21,
+      "item": "Eviolite",
+      "moves": [
+        "Seed Bomb",
+        "Rock Tomb",
+        "Stealth Rock",
+        "Leech Seed"
+      ],
+      "status": "EXPLICIT_OWNER_TM_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "naturalLevelUpLearnsetsUnchanged": true,
+    "torterraUnchanged": true,
+    "megaTorterraUnchanged": true,
+    "allOtherSpeciesMechanicsUnchanged": true,
+    "artworkApprovalsUnchanged": true,
+    "allGardeniaEncountersUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 781,
+    "newOwnerSupportedAssignments": 2,
+    "totalSupportedAssignments": 783,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 33,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native species, move and TM symbols without copying historical GBA numeric IDs",
+      "Verify TM compatibility for Turtwig and Grotle; preserve existing acquisition rules and confirm player-accessible route, timing and inventory behavior; do not silently relocate or add TM items",
+      "Verify level-up tables, Torterra and Mega Torterra data remain unchanged; preserve existing move inheritance rules",
+      "Verify all three Gardenia encounters, moves, items, levels, abilities, training, AI and field effects unchanged",
+      "Test native Rock Tomb damage, accuracy, Speed reduction, immunities, existing secondary effect rules and early-game balance; no global move changes or unapproved nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
