@@ -1,0 +1,323 @@
+{
+  "schema": "mercury-unified-boss-integration-master-v2",
+  "release": 2,
+  "status": "HISTORICAL_EVIDENCE_AUDITED_NATIVE_BLOCKED",
+  "parentR1": "f7c3d5561d548770778ef8693c0f1b14de19e5f4",
+  "totals": {
+    "bosses": 13,
+    "encounters": 39,
+    "slots": 204,
+    "moveSlots": 816,
+    "baseShards": 17,
+    "overlays": 12,
+    "individualFieldContractsRecovered": 10
+  },
+  "registryUnchanged": true,
+  "artworkApprovalsUnchanged": true,
+  "records": {
+    "gym": "GYM_AUTHORITY_R1.json",
+    "league": "LEAGUE_AUTHORITY_R1.json",
+    "ability": "ABILITY_RECONCILIATION_R2.json",
+    "compatibility": "COMPATIBILITY_EVIDENCE_R2.json",
+    "fields": "FIELD_CONTRACTS_R2.json",
+    "supplemental": "SUPPLEMENTAL_EVIDENCE_R2.json",
+    "base": [
+      "DEX_BASE_EVIDENCE_R2_A.json",
+      "DEX_BASE_EVIDENCE_R2_B.json"
+    ],
+    "alias": [
+      "DEX_ALIAS_EVIDENCE_R2_A.json",
+      "DEX_ALIAS_EVIDENCE_R2_B.json"
+    ],
+    "overlays": [
+      "DEX_OVERLAY_EVIDENCE_R2_A.json",
+      "DEX_OVERLAY_EVIDENCE_R2_B.json"
+    ]
+  },
+  "abilitySummary": {
+    "slots": 204,
+    "primary": {
+      "MATCHES_OPTIONS": 150,
+      "NO_OPTION_EVIDENCE": 17,
+      "UNSELECTED_NO_INFERENCE": 21,
+      "DIFFERS_FROM_HISTORICAL_OPTIONS": 13,
+      "RECOVERED_LOCKED_MEGA_PRIMARY": 3
+    },
+    "innates": {
+      "EXPLICIT_R1": 111,
+      "HISTORICAL_CANDIDATE_ONLY": 33,
+      "HOLD_CONFLICT": 3,
+      "UNRESOLVED": 1,
+      "RECOVERED_APPROVED_MAP": 48,
+      "PROVISIONAL_RECORDED": 5,
+      "HOLD_EXPLICIT_CONFLICT": 3
+    },
+    "natures": {
+      "EXPLICIT_R1": 102,
+      "UNSPECIFIED_NO_INFERENCE": 102
+    },
+    "missingInnateEvidence": [
+      [
+        "Fantina",
+        "Pro Trainer",
+        "Mimikyu"
+      ]
+    ],
+    "missingPrimaryOptions": []
+  },
+  "compatibilitySummary": {
+    "slots": 204,
+    "moveSlots": 816,
+    "moveStatus": {
+      "DONOR_SYMBOL_ONLY": 421,
+      "HISTORICAL_LEVELUP_ONLY": 21,
+      "MERGED_LEVELUP_EVIDENCE": 359,
+      "NO_EXACT_LEVELUP_OR_DONOR_SYMBOL": 15
+    },
+    "itemStatus": {
+      "NO_ITEM_RECORDED": 7,
+      "DONOR_SYMBOL_ONLY": 164,
+      "NO_EXACT_DONOR_SYMBOL": 33
+    },
+    "exactBaseIdentity": 184,
+    "baseUnresolved": [
+      [
+        "Gardenia",
+        "Pro Trainer",
+        "Hisuian Voltorb"
+      ],
+      [
+        "Fantina",
+        "Ace Trainer",
+        "Hisuian Zoroark"
+      ],
+      [
+        "Fantina",
+        "Pro Trainer",
+        "Hisuian Zoroark"
+      ],
+      [
+        "Crasher Wake",
+        "Pro Trainer",
+        "Basculegion Male"
+      ],
+      [
+        "Byron",
+        "Trainer",
+        "Hisuian Sliggoo"
+      ],
+      [
+        "Byron",
+        "Ace Trainer",
+        "Hisuian Sliggoo"
+      ],
+      [
+        "Byron",
+        "Pro Trainer",
+        "Hisuian Sliggoo"
+      ],
+      [
+        "Candice",
+        "Trainer",
+        "Alolan Ninetales"
+      ],
+      [
+        "Candice",
+        "Trainer",
+        "Hisuian Avalugg"
+      ],
+      [
+        "Candice",
+        "Ace Trainer",
+        "Alolan Ninetales"
+      ],
+      [
+        "Candice",
+        "Ace Trainer",
+        "Hisuian Avalugg"
+      ],
+      [
+        "Candice",
+        "Pro Trainer",
+        "Alolan Ninetales"
+      ],
+      [
+        "Candice",
+        "Pro Trainer",
+        "Hisuian Avalugg"
+      ],
+      [
+        "Volkner",
+        "Trainer",
+        "Rotom-Wash"
+      ],
+      [
+        "Volkner",
+        "Ace Trainer",
+        "Rotom-Wash"
+      ],
+      [
+        "Volkner",
+        "Pro Trainer",
+        "Rotom-Wash"
+      ],
+      [
+        "Bertha",
+        "Pro Trainer",
+        "Delta Flygon"
+      ],
+      [
+        "Flint",
+        "Trainer",
+        "Rotom-Heat"
+      ],
+      [
+        "Flint",
+        "Ace Trainer",
+        "Rotom-Heat"
+      ],
+      [
+        "Flint",
+        "Pro Trainer",
+        "Rotom-Heat"
+      ]
+    ],
+    "megaTargetExact": 21,
+    "megaTargetUnresolved": [
+      [
+        "Fantina",
+        "Trainer",
+        "Mismagius",
+        "Mega Mismagius"
+      ],
+      [
+        "Fantina",
+        "Ace Trainer",
+        "Mismagius",
+        "Mega Mismagius"
+      ],
+      [
+        "Fantina",
+        "Pro Trainer",
+        "Mismagius",
+        "Mega Mismagius"
+      ],
+      [
+        "Maylene",
+        "Trainer",
+        "Toxicroak",
+        "Mega Toxicroak"
+      ],
+      [
+        "Maylene",
+        "Ace Trainer",
+        "Toxicroak",
+        "Mega Toxicroak"
+      ],
+      [
+        "Maylene",
+        "Pro Trainer",
+        "Toxicroak",
+        "Mega Toxicroak"
+      ],
+      [
+        "Crasher Wake",
+        "Trainer",
+        "Floatzel",
+        "Mega Floatzel"
+      ],
+      [
+        "Crasher Wake",
+        "Ace Trainer",
+        "Floatzel",
+        "Mega Floatzel"
+      ],
+      [
+        "Crasher Wake",
+        "Pro Trainer",
+        "Floatzel",
+        "Mega Floatzel"
+      ],
+      [
+        "Volkner",
+        "Trainer",
+        "Mega Luxray",
+        "Mega Luxray"
+      ],
+      [
+        "Volkner",
+        "Ace Trainer",
+        "Mega Luxray",
+        "Mega Luxray"
+      ],
+      [
+        "Volkner",
+        "Pro Trainer",
+        "Mega Luxray",
+        "Mega Luxray"
+      ]
+    ],
+    "noNativePasses": true
+  },
+  "missingInnates": {
+    "original": 90,
+    "explicitOrHistoricalApprovedMap": 48,
+    "provisional": 5,
+    "conflictRoserade": 3,
+    "historicalCandidateOnly": 33,
+    "mimikyuBaseVsBlankOverlay": 1,
+    "stillRequireFinalResolution": "All provisional, candidate-only and conflicting records remain non-final."
+  },
+  "missingPrimary": {
+    "original": 24,
+    "lockedMegaLuxray": 3,
+    "stillUnselected": 21,
+    "allHaveOptionEvidence": true
+  },
+  "missingNatures": {
+    "original": 102,
+    "stillUnspecified": 102
+  },
+  "customMoveDefinitions": [
+    [
+      "Draconic Fangs",
+      "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    ],
+    [
+      "Jagged Fangs",
+      "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    ],
+    [
+      "Tectonic Fangs",
+      "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    ],
+    [
+      "Plasma Pulse",
+      "APPROVED_DESIGN_DEFINITION_NATIVE_NOT_CERTIFIED"
+    ],
+    [
+      "Scatter Blast",
+      "APPROVED_DESIGN_DEFINITION_NATIVE_NOT_CERTIFIED"
+    ]
+  ],
+  "durationHolds": {
+    "eliteFour": null,
+    "champion": null,
+    "flintInitialDeploymentBurn": null
+  },
+  "nextGates": [
+    "Resolve Roserade global vs Champion innate conflict, Basculegion Reckless and Gardenia Voltorb/Electrode reference conflict; preserve existing approved team until owner ruling.",
+    "Recover exact Mercury registry identity for 20 base/form slots and 12 Mega targets; donor form candidates not native IDs.",
+    "Recover 21 remaining selected primaries, 102 unspecified natures only from explicit authority; no automatic choice.",
+    "Verify custom move flags, all 816 moves' actual learnset routes and level access, all 33 unresolved Mega Stone usages; no legality inferred from donor symbols.",
+    "Resolve art holds via exact historical binaries, not web atlas or new art. Recover exact protected duration table if evidence exists; otherwise request explicit owner decision.",
+    "Native integration requires verified combined source reconstruction, independent compile/emulator and save/replay tests; source acquisition currently blocked."
+  ],
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "purchases": false
+  }
+}

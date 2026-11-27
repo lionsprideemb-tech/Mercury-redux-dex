@@ -1,0 +1,859 @@
+{
+  "schema": "mercury-boss-r2-supplemental-evidence-v1",
+  "customMoves": [
+    {
+      "name": "Draconic Fangs",
+      "source": {
+        "repository": "lionsprideemb-tech/platinum-modern-ds",
+        "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+        "path": "data/community_moves_cm01.json",
+        "blob": "943eea1eca921f3857b6f6dab77c61720881fcbe",
+        "record": {
+          "id": 1024,
+          "token": "MOVE_DRACONIC_FANGS",
+          "name": "Draconic Fangs",
+          "type": "TYPE_DRAGON",
+          "class": "CLASS_PHYSICAL",
+          "power": 85,
+          "accuracy": 100,
+          "pp": 15,
+          "effect": {
+            "type": "BATTLE_EFFECT_FLINCH_HIT",
+            "chance": 20
+          },
+          "range": "RANGE_SINGLE_TARGET",
+          "priority": 0,
+          "flags": [
+            "MOVE_FLAG_MAKES_CONTACT",
+            "MOVE_FLAG_CAN_PROTECT",
+            "MOVE_FLAG_CAN_MIRROR_MOVE"
+          ],
+          "contest": {
+            "effect": "CONTEST_EFFECT_BASIC",
+            "type": "CONTEST_TYPE_TOUGH"
+          },
+          "description": [
+            "The target is bitten with\n",
+            "draconic fangs. It may\n",
+            "make the target flinch."
+          ],
+          "animation": {
+            "mode": "copy_native_platinum",
+            "donor_move": "bite"
+          },
+          "traits": [
+            "strong-jaw"
+          ],
+          "provenance": "Pokemon Elite Redux / Elite-Redux/er-config @ e32616fea6ccf5245096d8d7eeb54f0f5ac0b2a7"
+        }
+      },
+      "status": "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    },
+    {
+      "name": "Jagged Fangs",
+      "source": {
+        "repository": "lionsprideemb-tech/platinum-modern-ds",
+        "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+        "path": "data/community_moves_cm04.json",
+        "blob": "3097c47f48af1420560b62d963611579c7ef752a",
+        "record": {
+          "id": 1040,
+          "token": "MOVE_JAGGED_FANGS",
+          "name": "Jagged Fangs",
+          "type": "TYPE_ROCK",
+          "class": "CLASS_PHYSICAL",
+          "power": 80,
+          "accuracy": 100,
+          "pp": 15,
+          "effect": {
+            "type": "BATTLE_EFFECT_RAISE_ATTACK_HIT",
+            "chance": 10
+          },
+          "range": "RANGE_SINGLE_TARGET",
+          "priority": 0,
+          "flags": [
+            "MOVE_FLAG_MAKES_CONTACT",
+            "MOVE_FLAG_CAN_PROTECT",
+            "MOVE_FLAG_CAN_MIRROR_MOVE"
+          ],
+          "contest": {
+            "effect": "CONTEST_EFFECT_BASIC",
+            "type": "CONTEST_TYPE_TOUGH"
+          },
+          "description": [
+            "Jagged fangs tear into the\n",
+            "target. The attack may\n",
+            "raise the user’s Attack."
+          ],
+          "animation": {
+            "mode": "copy_native_platinum",
+            "donor_move": "crunch"
+          },
+          "traits": [
+            "strong-jaw"
+          ],
+          "provenance": "Pokemon Elite Redux / Elite-Redux/er-config @ e32616fea6ccf5245096d8d7eeb54f0f5ac0b2a7"
+        }
+      },
+      "status": "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    },
+    {
+      "name": "Tectonic Fangs",
+      "source": {
+        "repository": "lionsprideemb-tech/platinum-modern-ds",
+        "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+        "path": "data/community_moves_cm04.json",
+        "blob": "3097c47f48af1420560b62d963611579c7ef752a",
+        "record": {
+          "id": 1041,
+          "token": "MOVE_TECTONIC_FANGS",
+          "name": "Tectonic Fangs",
+          "type": "TYPE_GROUND",
+          "class": "CLASS_PHYSICAL",
+          "power": 85,
+          "accuracy": 100,
+          "pp": 15,
+          "effect": {
+            "type": "BATTLE_EFFECT_FLINCH_HIT",
+            "chance": 10
+          },
+          "range": "RANGE_SINGLE_TARGET",
+          "priority": 0,
+          "flags": [
+            "MOVE_FLAG_MAKES_CONTACT",
+            "MOVE_FLAG_CAN_PROTECT",
+            "MOVE_FLAG_CAN_MIRROR_MOVE"
+          ],
+          "contest": {
+            "effect": "CONTEST_EFFECT_BASIC",
+            "type": "CONTEST_TYPE_TOUGH"
+          },
+          "description": [
+            "The user bites with fangs\n",
+            "charged by tectonic force.\n",
+            "It may make the target flinch."
+          ],
+          "animation": {
+            "mode": "copy_native_platinum",
+            "donor_move": "bite"
+          },
+          "traits": [
+            "strong-jaw"
+          ],
+          "provenance": "Pokemon Elite Redux / Elite-Redux/er-config @ e32616fea6ccf5245096d8d7eeb54f0f5ac0b2a7"
+        }
+      },
+      "status": "EXACT_PROJECT_MANIFEST_DEFINITION_NATIVE_NOT_CERTIFIED"
+    },
+    {
+      "name": "Plasma Pulse",
+      "source": {
+        "repository": "lionsprideemb-tech/Mercury-redux-dex",
+        "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+        "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+        "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3",
+        "record": "# Flint — Mega Magmortar gameplay authority (2026-11-27)\n\nExplicit user approval on 2026-11-27. Design authority only; no native implementation or completed QA implied.\n\n## Species and battle set\n- Flint's signature Mega Magmortar remains Fire/Steel.\n- Primary: Incendiary Artillery.\n- Innates: Mega Launcher, Flash Fire, Thermal Overload.\n- This supersedes the historical Mega-only primary/innate package Mega Launcher / Flame Body / Flash Fire / Bulletproof. Preserve regular Magmortar's existing species data and abilities.\n- Flint's approved moves: Flame Burst, Flash Cannon, Plasma Pulse, Scatter Blast. Authorize intended access for this Mega subject to exact learnset route reconciliation and native QA; do not silently alter unrelated species learnsets.\n- Preserve historical stats and Mega Stone route pending final reconciliation. Older conversation-recovered candidate 75/105/82/165/105/108 (640 BST) and Magmortarite are historical references, not independently verified latest production authority. Batch025 corroborates Attack 105 and Special Attack 165; Stage23 explicitly leaves full stat row and final stone/route unresolved. No production IDs assigned. Nature, level, and EV/IV spread not newly approved here.\n- Stage21 graphics package remains historical technical candidate with final owner visual approval pending; no artwork promotion.\n\n## Incendiary Artillery\nAll damaging attacks classified as launcher moves have a 30% chance to inflict burn on eligible targets, and deal 1.5x damage against targets already burned before damage. Use shared effective launcher classification, including approved imported/future moves; no automatic classification by name. Preserve native secondary effects, resolve before extra burn attempt; for existing natural burn chance use the higher of the native chance or 30%, not independent stacked rolls. Once per successful move per target, not per hit. Preserve burn immunity (including Fire typing and applicable abilities), existing major status, Substitute protection and ordinary prevention rules. Newly inflicted burn does not retroactively boost triggering damage. No bypass of Protect, type/ability immunities or missed attacks.\n\n## Thermal Overload\nMega Magmortar superheats internal flames into plasma; metallic cannons require cooling. A successful Electric-type damaging launcher attack requires one standard recharge turn, including a successful knockout. No recharge on missed, blocked or immune attack. Non-Electric launcher moves unaffected. Use effective move type and launcher classification; integrate with native Hyper Beam-style recharge rather than duplicate or extend an existing recharge. Verify global innate toggle, ability suppression and lifecycle behavior: if innates disabled, both Mega Launcher bonus and Thermal Overload drawback are disabled; Incendiary Artillery remains subject to ordinary primary ability routing. Exact edge cases require native QA. No global changes to Electric moves or other species.\n\n## Move preservation and QA\n- Mega Launcher retains historical Mercury 1.3x launcher multiplier and existing Heal Pulse semantics; no global ability rewrite. Flash Fire unchanged.\n- Plasma Pulse source: Electric/Special, 65 BP, 100 accuracy, 10 PP, normal priority, single target, no contact, launcher; double damage against qualifying status and 10% paralysis chance. Preserve full synergy (2x status, 1.3x Mega Launcher, 1.5x already burned-target bonus, nominal 3.9x before other modifiers). Native secondary effect precedence, status eligibility and integer damage routing require QA. No additional nerf authorized.\n- Scatter Blast source: Ground/Special, 65 BP, 100 accuracy, 5 PP, normal priority, single target, no contact, launcher; damaging hit establishes Stealth Rock. Preserve exact source mechanics.\n- Source: Pokemon-moves pinned commit 4250c4bfbb2e8dddd117160cec9e1e8395dfe9f7, manifests/community_moves.csv (blob 37c6d2f9cd6bf22865c424a642f45a545605e2db) and manifests/FULL_MOVE_APPROVAL_DETAILS.csv. Historical Flame Burst and Flash Cannon launcher evidence is not final DS flag proof.\n- All four native move flags, exact powers, availability, species-specific access, effect handlers, animation resources and actual combined runtime remain unverified. DS checkpoint 51463d08cca1f47e804761fd235898b7e8c7b0e4 documents unresolved combined source reconstruction. Test recharge including KO, immunity, miss, Protect, Substitute, multi-target/multi-hit, existing recharge, innate OFF, suppression, switching and AI; test native secondary effects, burn timing and immunity, hazard placement, damage stacking and counterplay. No claim of native implementation.\n\n## Preservation\nPreserve Bertha consolidated commit 9d1b071f107f3e9d692f5e7aeaa2d76b57d350ef and all prior historical decisions. No GitHub Actions, main changes, runtime edits, production IDs, art changes or playable ROM modifications. Flint protected home-field advantages and difficulty teams remain separate unapproved review items.\n"
+      },
+      "status": "APPROVED_DESIGN_DEFINITION_NATIVE_NOT_CERTIFIED"
+    },
+    {
+      "name": "Scatter Blast",
+      "source": {
+        "repository": "lionsprideemb-tech/Mercury-redux-dex",
+        "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+        "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+        "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3",
+        "record": "# Flint — Mega Magmortar gameplay authority (2026-11-27)\n\nExplicit user approval on 2026-11-27. Design authority only; no native implementation or completed QA implied.\n\n## Species and battle set\n- Flint's signature Mega Magmortar remains Fire/Steel.\n- Primary: Incendiary Artillery.\n- Innates: Mega Launcher, Flash Fire, Thermal Overload.\n- This supersedes the historical Mega-only primary/innate package Mega Launcher / Flame Body / Flash Fire / Bulletproof. Preserve regular Magmortar's existing species data and abilities.\n- Flint's approved moves: Flame Burst, Flash Cannon, Plasma Pulse, Scatter Blast. Authorize intended access for this Mega subject to exact learnset route reconciliation and native QA; do not silently alter unrelated species learnsets.\n- Preserve historical stats and Mega Stone route pending final reconciliation. Older conversation-recovered candidate 75/105/82/165/105/108 (640 BST) and Magmortarite are historical references, not independently verified latest production authority. Batch025 corroborates Attack 105 and Special Attack 165; Stage23 explicitly leaves full stat row and final stone/route unresolved. No production IDs assigned. Nature, level, and EV/IV spread not newly approved here.\n- Stage21 graphics package remains historical technical candidate with final owner visual approval pending; no artwork promotion.\n\n## Incendiary Artillery\nAll damaging attacks classified as launcher moves have a 30% chance to inflict burn on eligible targets, and deal 1.5x damage against targets already burned before damage. Use shared effective launcher classification, including approved imported/future moves; no automatic classification by name. Preserve native secondary effects, resolve before extra burn attempt; for existing natural burn chance use the higher of the native chance or 30%, not independent stacked rolls. Once per successful move per target, not per hit. Preserve burn immunity (including Fire typing and applicable abilities), existing major status, Substitute protection and ordinary prevention rules. Newly inflicted burn does not retroactively boost triggering damage. No bypass of Protect, type/ability immunities or missed attacks.\n\n## Thermal Overload\nMega Magmortar superheats internal flames into plasma; metallic cannons require cooling. A successful Electric-type damaging launcher attack requires one standard recharge turn, including a successful knockout. No recharge on missed, blocked or immune attack. Non-Electric launcher moves unaffected. Use effective move type and launcher classification; integrate with native Hyper Beam-style recharge rather than duplicate or extend an existing recharge. Verify global innate toggle, ability suppression and lifecycle behavior: if innates disabled, both Mega Launcher bonus and Thermal Overload drawback are disabled; Incendiary Artillery remains subject to ordinary primary ability routing. Exact edge cases require native QA. No global changes to Electric moves or other species.\n\n## Move preservation and QA\n- Mega Launcher retains historical Mercury 1.3x launcher multiplier and existing Heal Pulse semantics; no global ability rewrite. Flash Fire unchanged.\n- Plasma Pulse source: Electric/Special, 65 BP, 100 accuracy, 10 PP, normal priority, single target, no contact, launcher; double damage against qualifying status and 10% paralysis chance. Preserve full synergy (2x status, 1.3x Mega Launcher, 1.5x already burned-target bonus, nominal 3.9x before other modifiers). Native secondary effect precedence, status eligibility and integer damage routing require QA. No additional nerf authorized.\n- Scatter Blast source: Ground/Special, 65 BP, 100 accuracy, 5 PP, normal priority, single target, no contact, launcher; damaging hit establishes Stealth Rock. Preserve exact source mechanics.\n- Source: Pokemon-moves pinned commit 4250c4bfbb2e8dddd117160cec9e1e8395dfe9f7, manifests/community_moves.csv (blob 37c6d2f9cd6bf22865c424a642f45a545605e2db) and manifests/FULL_MOVE_APPROVAL_DETAILS.csv. Historical Flame Burst and Flash Cannon launcher evidence is not final DS flag proof.\n- All four native move flags, exact powers, availability, species-specific access, effect handlers, animation resources and actual combined runtime remain unverified. DS checkpoint 51463d08cca1f47e804761fd235898b7e8c7b0e4 documents unresolved combined source reconstruction. Test recharge including KO, immunity, miss, Protect, Substitute, multi-target/multi-hit, existing recharge, innate OFF, suppression, switching and AI; test native secondary effects, burn timing and immunity, hazard placement, damage stacking and counterplay. No claim of native implementation.\n\n## Preservation\nPreserve Bertha consolidated commit 9d1b071f107f3e9d692f5e7aeaa2d76b57d350ef and all prior historical decisions. No GitHub Actions, main changes, runtime edits, production IDs, art changes or playable ROM modifications. Flint protected home-field advantages and difficulty teams remain separate unapproved review items.\n"
+      },
+      "status": "APPROVED_DESIGN_DEFINITION_NATIVE_NOT_CERTIFIED"
+    }
+  ],
+  "formEvidence": [
+    {
+      "name": "Hisuian Voltorb",
+      "token": "SPECIES_VOLTORB_HISUIAN",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_VOLTORB_HISUIAN    (SPECIES_HISUIAN_REGIONAL_START + 2)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Hisuian Zoroark",
+      "token": "SPECIES_ZOROARK_HISUIAN",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_ZOROARK_HISUIAN    (SPECIES_HISUIAN_REGIONAL_START + 10)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Hisuian Sliggoo",
+      "token": "SPECIES_SLIGGOO_HISUIAN",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_SLIGGOO_HISUIAN    (SPECIES_HISUIAN_REGIONAL_START + 12)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Alolan Ninetales",
+      "token": "SPECIES_NINETALES_ALOLAN",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_NINETALES_ALOLAN (SPECIES_ALOLAN_REGIONAL_START + 6)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Hisuian Avalugg",
+      "token": "SPECIES_AVALUGG_HISUIAN",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_AVALUGG_HISUIAN    (SPECIES_HISUIAN_REGIONAL_START + 14)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Rotom-Wash",
+      "token": "SPECIES_ROTOM_WASH",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_ROTOM_WASH      (SPECIES_LEGACY_FORMS_START + 53)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Rotom-Heat",
+      "token": "SPECIES_ROTOM_HEAT",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_ROTOM_HEAT      (SPECIES_LEGACY_FORMS_START + 52)"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": null
+    },
+    {
+      "name": "Basculegion Male",
+      "token": "SPECIES_BASCULEGION",
+      "source": {
+        "repository": "BluRosie/hg-engine",
+        "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+        "path": "include/constants/species.h",
+        "blob": "4d732affea1f920d74bcc9d94b62ee06b5e73370",
+        "record": "#define SPECIES_BASCULEGION  952"
+      },
+      "status": "PINNED_DONOR_CANDIDATE_NOT_MERCURY_BINDING",
+      "note": "Base donor symbol; exact male/form relationship requires native verification"
+    }
+  ],
+  "unresolvedForms": [
+    [
+      "Gardenia",
+      "Pro Trainer",
+      "Hisuian Voltorb"
+    ],
+    [
+      "Fantina",
+      "Ace Trainer",
+      "Hisuian Zoroark"
+    ],
+    [
+      "Fantina",
+      "Pro Trainer",
+      "Hisuian Zoroark"
+    ],
+    [
+      "Crasher Wake",
+      "Pro Trainer",
+      "Basculegion Male"
+    ],
+    [
+      "Byron",
+      "Trainer",
+      "Hisuian Sliggoo"
+    ],
+    [
+      "Byron",
+      "Ace Trainer",
+      "Hisuian Sliggoo"
+    ],
+    [
+      "Byron",
+      "Pro Trainer",
+      "Hisuian Sliggoo"
+    ],
+    [
+      "Candice",
+      "Trainer",
+      "Alolan Ninetales"
+    ],
+    [
+      "Candice",
+      "Trainer",
+      "Hisuian Avalugg"
+    ],
+    [
+      "Candice",
+      "Ace Trainer",
+      "Alolan Ninetales"
+    ],
+    [
+      "Candice",
+      "Ace Trainer",
+      "Hisuian Avalugg"
+    ],
+    [
+      "Candice",
+      "Pro Trainer",
+      "Alolan Ninetales"
+    ],
+    [
+      "Candice",
+      "Pro Trainer",
+      "Hisuian Avalugg"
+    ],
+    [
+      "Volkner",
+      "Trainer",
+      "Rotom-Wash"
+    ],
+    [
+      "Volkner",
+      "Ace Trainer",
+      "Rotom-Wash"
+    ],
+    [
+      "Volkner",
+      "Pro Trainer",
+      "Rotom-Wash"
+    ],
+    [
+      "Bertha",
+      "Pro Trainer",
+      "Delta Flygon"
+    ],
+    [
+      "Flint",
+      "Trainer",
+      "Rotom-Heat"
+    ],
+    [
+      "Flint",
+      "Ace Trainer",
+      "Rotom-Heat"
+    ],
+    [
+      "Flint",
+      "Pro Trainer",
+      "Rotom-Heat"
+    ]
+  ],
+  "unresolvedMegaTargets": [
+    [
+      "Fantina",
+      "Trainer",
+      "Mismagius",
+      "Mega Mismagius"
+    ],
+    [
+      "Fantina",
+      "Ace Trainer",
+      "Mismagius",
+      "Mega Mismagius"
+    ],
+    [
+      "Fantina",
+      "Pro Trainer",
+      "Mismagius",
+      "Mega Mismagius"
+    ],
+    [
+      "Maylene",
+      "Trainer",
+      "Toxicroak",
+      "Mega Toxicroak"
+    ],
+    [
+      "Maylene",
+      "Ace Trainer",
+      "Toxicroak",
+      "Mega Toxicroak"
+    ],
+    [
+      "Maylene",
+      "Pro Trainer",
+      "Toxicroak",
+      "Mega Toxicroak"
+    ],
+    [
+      "Crasher Wake",
+      "Trainer",
+      "Floatzel",
+      "Mega Floatzel"
+    ],
+    [
+      "Crasher Wake",
+      "Ace Trainer",
+      "Floatzel",
+      "Mega Floatzel"
+    ],
+    [
+      "Crasher Wake",
+      "Pro Trainer",
+      "Floatzel",
+      "Mega Floatzel"
+    ],
+    [
+      "Volkner",
+      "Trainer",
+      "Mega Luxray",
+      "Mega Luxray"
+    ],
+    [
+      "Volkner",
+      "Ace Trainer",
+      "Mega Luxray",
+      "Mega Luxray"
+    ],
+    [
+      "Volkner",
+      "Pro Trainer",
+      "Mega Luxray",
+      "Mega Luxray"
+    ]
+  ],
+  "artworkHolds": [
+    {
+      "species": "Gyarevelry",
+      "source": {
+        "repository": "lionsprideemb-tech/Mercury-redux-dex",
+        "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+        "path": "docs/GYAREVELRY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+        "blob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c",
+        "record": "# Gyarevelry — approved Mercury gameplay authority (2026-11-27)\n\nExplicit owner approval. Design authority only; native implementation and QA pending.\n\n## Species\n- Independent Merrykarp evolutionary family, not Delta or Platinum Magikarp/Gyarados. Preserve historical Fire/Fairy Merrykarp -> Fire/Dragon Gyarevelry at level 20, historical roster approval and spelling Gyarevelry. Do not assign production IDs.\n- Gyarevelry base typing Fire/Dragon; HP 110, Attack 60, Defense 70, Special Attack 112, Special Defense 118, Speed 70, BST 540.\n- Primary: **Festivities**. Player-facing name exactly Festivities, not Enhanced Festivities. Innates: Fey Flight, Two Step, Dancer. This supersedes the donor slot arrangement for Gyarevelry. No additional selectable primary choices approved in this review.\n- Preserve ordinary Festivities sound/dance bidirectional classification. For the Merrykarp evolutionary family only, when Festivities is effective, successful eligible sound or dance moves restore 1/16 maximum HP once per move, not per hit or target. Includes eligible damaging and status moves. Automatically generated attacks do not independently grant recovery (including Two Step and automatic Dancer copies). No additional stat boosts. Other species retain original Festivities mechanics and name. Family scope does not independently authorize Merrykarp's ability assignments, stats or learnset; those remain for review.\n- Preserve historical Fey Flight (additional Fairy typing, Misty Terrain, Levitate effect), Two Step, Dancer and ordinary Festivities global definitions. Two Step donor reference: eligible dance move followed by a 50 BP Revelation Dance; exact Mercury native implementation pending. Do not import Grand Choreography's distinct Revelation Dance type-selection mechanic. Verify native flags, effective ability routing, innate toggle, suppression, recursion prevention, move success, sound immunity, healing prevention, rounding, maximum HP cap and generated move attribution. No new global ability edits.\n\n## Flint Pro Trainer candidate\nLevel 69, Modest, Throat Spray, Festivities primary; Fiery Dance / Clanging Scales / Alluring Voice / Moonlight. Approved individual battle set, not final six-member roster approval. Moveset donor access established in review; exact Mercury move parameters and learnset binding remain pending. Verify classification, Throat Spray consumption and timing, Two Step follow-up and nonrecursive Dancer, Clanging Scales Defense drop, Moonlight weather healing. Moonlight does not independently qualify for Festivities recovery or Two Step under ordinary move tags.\n\nPreserve Molten Floor and Thermal Turbulence mechanics without exemptions. Misty Terrain prevents new eligible grounded status but does not cure prior burns; prefer tactical deployment after Molten Floor expires when appropriate. Verify effective Fey Flight Levitate routing with Thermal Turbulence; no change to grounding, Fairy typing or terrain merely from Ground immunity bypass. Preserve normal terrain/weather rules and counterplay.\n\n## Evidence and release gates\nHistorical roster source: Authoritative Pokedex REAUDIT REV6 2026-09-06, Gyarevelry R0983 KEEP, SPECIES_GYAREVELRY approved; FULL_COMPLETE_SYSTEM_HANDOFF 2026-09-08 Merrykarp/Gyarevelry Fire/Fairy -> Fire/Dragon level 20. Historical Fey Flight KEEP AS WRITTEN in mercury-mr10-93-mechanics-decisions.json; Batch025 Stage3 ability audit preserves Fey Flight, Festivities and Two Step records. Sprite branch qa/final-sprite-usability-20261124, qa/definitive-roster-lock/HISTORICAL_574_ROSTER_RECONCILED.tsv blob 61d36e9bdbadc762088a6be3a6aae6cd3401a094 records R0983 HOLD_ACCEPTED_ART_UNLINKED. Preserve historical approval, do not promote artwork or claim DS acceptance. Require actual sprite linkage and native QA before integration.\n\nPreserve Flint Ace Trainer 17c2e823e0e54202d907014743fdae6fb22d7156, Trainer 575d5c22b18754de34a35f59a6dd96669aa640d3, Mega Magmortar 4086f763661c52175cb6b4db31653e64ce611806, Molten Floor 51936a209efd0d32610468216bede5521b6e7a79, Thermal Turbulence 6e257a5696a57f8233a6bf06c66aec9395e08a37 and all prior decisions. No GitHub Actions, main changes, production IDs, native implementation, artwork changes or playable ROM modifications. Merrykarp gameplay and remaining Flint Pro Trainer roster remain unapproved review items.\n"
+      },
+      "status": "ACCEPTED_ART_UNLINKED_NATIVE; DEX_ATLAS_LINK_NOT_NATIVE_ACCEPTANCE"
+    },
+    {
+      "species": "Mega Yanmega",
+      "source": {
+        "repository": "lionsprideemb-tech/Sprites",
+        "commit": "2fcacd650b7edcbf394ca2bbb3610a304520dd09",
+        "path": "design/boss-teams/MEGA_YANMEGA_APPROVED_2026-11-27.json",
+        "blob": "f39dd59652733f1da50d69f7c69c458118507027",
+        "record": {
+          "schema": "mercury-boss-design-authority-v1",
+          "status": "OWNER_APPROVED_DESIGN_PENDING_NATIVE_QA",
+          "authority": "Explicit approval in current conversation; new gameplay design, not a claim that the historical Stage20 R4 gameplay package was finalized.",
+          "baseCheckpoint": "ee8156400ef2d6de1e6ff999529b2759e53d5035",
+          "species": {
+            "name": "Mega Yanmega",
+            "base": "Yanmega",
+            "historicalRosterId": "R0310",
+            "publicSymbolicConstant": "SPECIES_YANMEGA_MEGA",
+            "productionId": null,
+            "types": [
+              "Bug",
+              "Dragon"
+            ],
+            "baseStats": {
+              "hp": 86,
+              "attack": 76,
+              "defense": 101,
+              "specialAttack": 151,
+              "specialDefense": 81,
+              "speed": 120,
+              "total": 615
+            },
+            "primary": {
+              "name": "Sonic Predator",
+              "damageMultiplier": 1.5,
+              "condition": "Damaging sound-based moves or the explicit Dragon Pulse exception; apply once per qualifying move. Dragon Pulse is not reclassified as sound-based."
+            },
+            "innates": [
+              "Speed Boost",
+              "Tinted Lens",
+              "Infiltrator"
+            ],
+            "learnsetAdditions": {
+              "moves": [
+                "Dragon Pulse",
+                "Boomburst",
+                "Snarl"
+              ],
+              "status": "OWNER_APPROVED_SUBJECT_TO_NATIVE_COMPATIBILITY_AND_ACCESSIBILITY",
+              "acquisitionMethods": null,
+              "policy": "Do not alter regular Yanmega's locked data or silently expand its learnset. Resolve legal form/family access before implementation; seek explicit reconciliation if base-family additions are required."
+            },
+            "megaStone": {
+              "name": "Yanmega Mega Stone",
+              "symbolicOnly": true,
+              "productionId": null
+            }
+          },
+          "historicalProtection": {
+            "artwork": "Stage20 R4 owner-approved visual is authoritative; R1-R3 superseded; exact R4 binaries still to recover. No new artwork or substitutions.",
+            "source": "Banished Platinum / Original Megas",
+            "regularYanmega": {
+              "preserve": true,
+              "types": [
+                "Bug",
+                "Flying"
+              ],
+              "baseStats": {
+                "hp": 86,
+                "attack": 76,
+                "defense": 86,
+                "specialAttack": 116,
+                "specialDefense": 56,
+                "speed": 95,
+                "total": 515
+              },
+              "primaryOptions": [
+                "Speed Boost",
+                "Tinted Lens",
+                "Frisk"
+              ],
+              "innates": [
+                "Compound Eyes",
+                "Infiltrator",
+                "Swarm"
+              ]
+            },
+            "references": [
+              "Stage23 integration master 2026-09-13, Mega Yanmega row (Stage20 R4 artwork authority; historical gameplay open)",
+              "MasterPokedex BATCH005 30Families 2026-09-04, locked Yanmega row",
+              "Sprites qa/final-pokedex-roster-reconciliation/DEX_OVERLAYS_06_11.json, R0310"
+            ]
+          },
+          "boss": {
+            "trainer": "Aaron",
+            "assignment": "Historically locked",
+            "approvedMegaMoves": [
+              "Bug Buzz",
+              "Dragon Pulse",
+              "Boomburst",
+              "Protect"
+            ],
+            "movesSubjectToNativeCompatibility": true,
+            "level": 65,
+            "levelStatus": "PROPOSED_NOT_APPROVED",
+            "remainingTeamsStatus": "PROPOSED_NOT_APPROVED",
+            "protectedFieldStatus": "PROPOSED_NOT_APPROVED"
+          },
+          "qa": {
+            "status": "NOT_RUN",
+            "requirements": [
+              "Resolve exact Stage20 R4 artwork binaries and native resource route; no older art fallback",
+              "Validate exact move data, sound flag and Dragon Pulse exception; no double multiplier",
+              "Test Soundproof blocks sound moves but not Dragon Pulse solely due to Sonic Predator",
+              "Test Tinted Lens stacking, immunity preservation, Infiltrator, Speed Boost, innate toggle and Mega activation",
+              "Verify Boomburst ally targeting, legal acquisition and persistence through Mega Evolution; preserve regular Yanmega's approved data",
+              "Test native damage rounding, battle AI, counterplay and all difficulties before implementation acceptance"
+            ]
+          },
+          "constraints": [
+            "Design authority only",
+            "No GitHub Actions",
+            "No main changes",
+            "No playable ROM modifications",
+            "No production IDs",
+            "No changes to historical files or artwork"
+          ]
+        }
+      },
+      "status": "EXACT_STAGE20_R4_BINARY_REQUIRED; DEX_STAGED_GBA_ART_NOT_DS_ACCEPTANCE"
+    },
+    {
+      "species": "Delta Flygon family",
+      "status": "ARTWORK_UNAPPROVED; preserve candidate and do not bind"
+    }
+  ],
+  "conflicts": [
+    {
+      "species": "Roserade",
+      "earlierSpeciesWide": "3188f2c871f387ee6095d859dd48f1f92abb9886",
+      "laterChampion": "d99b5769271365aa1a9425906bf9690f308f68ed",
+      "decision": "No precedence inferred; keep both records; require explicit reconciliation."
+    },
+    {
+      "species": "Mega Luxray",
+      "earlierMoves": [
+        "Thunder Fang",
+        "Crunch",
+        "Ice Fang",
+        "Psychic Fangs"
+      ],
+      "finalTeam": "706efcb5b73f5b369e71f228f7bc7f4eccac6533",
+      "decision": "Final sets retained; earlier move specification preserved; test exact learnset and owner precedence if needed."
+    },
+    {
+      "species": "Mimikyu",
+      "status": "BASE_VS_BLANK_OVERLAY",
+      "detail": "Base shard Cursed Body/Friend Guard/Infiltrator; source overlay empty. Preserve both; no selection inferred.",
+      "source": {
+        "key": "SPECIES_MIMIKYU",
+        "displayName": "Mimikyu",
+        "sourceConstant": "SPECIES_MIMIKYU_DISGUISED",
+        "publicConstant": "SPECIES_MIMIKYU",
+        "types": [
+          "Ghost",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 90,
+          "def": 80,
+          "spe": 96,
+          "spa": 50,
+          "spd": 105
+        },
+        "primaryOptions": [
+          "Disguise"
+        ],
+        "innates": [],
+        "baseInnates": [
+          "Cursed Body",
+          "Friend Guard",
+          "Infiltrator"
+        ],
+        "spriteAtlas": {
+          "sheet": "assets/atlas_strips/s2_r3.webp",
+          "x": 896,
+          "y": 128
+        },
+        "spriteBindingState": null,
+        "spritePackageStatus": null,
+        "integrationState": "SOURCE_BOUND",
+        "sourceBlobs": [
+          "826df219fa7b15953ef59c6fa491fa17ffa3f26e",
+          "bc88ee755bafb16637803a63df885d5326e5923f"
+        ]
+      }
+    },
+    {
+      "species": "Gardenia/Volkner",
+      "status": "ROSTER_REFERENCE_CONFLICT",
+      "detail": "Final Gardenia approved team names Hisuian Voltorb; earlier Volkner review-only substitution preservation text names Hisuian Electrode. Preserve final approved roster, no substitution inferred.",
+      "source": {
+        "repository": "lionsprideemb-tech/platinum-modern-ds",
+        "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+        "path": "qa/gym-design/VOLKNER_KILOWATTREL_SUBSTITUTION_APPROVED_20261125.json",
+        "blob": "bf023e1ace15c9047851163765011a0ab47ab638",
+        "record": {
+          "schema": "mercury-gym-roster-amendment-v1",
+          "date": "2026-11-25",
+          "leader": "Volkner",
+          "status": "OWNER_APPROVED_ROSTER_SUBSTITUTION_ONLY_NATIVE_PENDING",
+          "authority": "Owner accepted replacing Galvantula with Kilowattrel; keep Hisuian Electrode with Gardenia. Full team approval not implied.",
+          "substitution": {
+            "remove": "Galvantula",
+            "add": "Kilowattrel",
+            "difficulty": [
+              "Ace Trainer",
+              "Pro Trainer"
+            ],
+            "Trainer": "unchanged",
+            "scope": "Volkner gym team design only; no species deletion or global exclusivity rules"
+          },
+          "historical_dex": {
+            "repository": "lionsprideemb-tech/Mercury-redux-dex",
+            "base_shard_blob": "85e47d9350478ff339734c7d7f40b4156236571e",
+            "source_overlay_blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+            "key": "SPECIES_KILOWATTREL",
+            "type": [
+              "Electric",
+              "Flying"
+            ],
+            "stats": {
+              "hp": 70,
+              "atk": 70,
+              "def": 60,
+              "spa": 105,
+              "spd": 60,
+              "spe": 125
+            },
+            "primary": [
+              "Wind Power",
+              "Volt Absorb",
+              "Competitive"
+            ],
+            "base_shard_innates": [
+              "Striker",
+              "Keen Eye",
+              "Motor Drive"
+            ],
+            "source_overlay_innates": [],
+            "innate_status": "Historical conflict; preserve both layers and reconcile exact authority before assigning native slots. No new innate approval inferred.",
+            "verified_learnset": [
+              "Electro Ball (evolution)",
+              "Roost (24)",
+              "Agility (36)",
+              "Volt Switch (43)",
+              "Discharge (48)",
+              "Hurricane (55)"
+            ]
+          },
+          "review_only": {
+            "player_level_cap": 60,
+            "teams": {
+              "Ace Trainer": {
+                "level": 58,
+                "primary": "Competitive",
+                "item": "Sitrus Berry",
+                "moves": [
+                  "Discharge",
+                  "Hurricane",
+                  "Volt Switch",
+                  "Roost"
+                ]
+              },
+              "Pro Trainer": {
+                "level": 59,
+                "primary": "Competitive",
+                "item": "Focus Sash",
+                "moves": [
+                  "Electro Ball",
+                  "Hurricane",
+                  "Volt Switch",
+                  "Roost"
+                ]
+              }
+            },
+            "note": "All moves supported by historical Dex level-up records, but native legality and implementation pending. Levels, items, primary and exact moves still need owner review."
+          },
+          "preserve": {
+            "gardenia_hisuian_electrode": true,
+            "field_authority_blob": "71b74d98eab74e8af1a19d32178fe72a57be7e3f",
+            "mega_luxray_authority_blob": "466d3394c172f84390b283103f42677b9842a245",
+            "historical_artwork": true,
+            "prior_species_decisions": true
+          },
+          "holds": [
+            "Resolve historical base-shard versus source-overlay innate discrepancy; verify Motor Drive routing and interaction with Volt Absorb if selected.",
+            "Verify native move flags, Electro Ball speed calculation, Grounding Failure and Volt Switch interaction, AI, species resource binding and compilation/emulation.",
+            "All three teams and shared player cap remain review-only."
+          ],
+          "safety": {
+            "main_changed": false,
+            "rom_changed": false,
+            "native_code_changed": false,
+            "production_ids_allocated": false,
+            "github_actions_requested": false
+          }
+        }
+      }
+    },
+    {
+      "species": "Basculegion Male",
+      "status": "PRIMARY_OPTION_CONFLICT",
+      "detail": "Crasher Wake approved Reckless versus historical candidates Swift Swim/Adaptability/Mold Breaker; do not change choice or species without authority."
+    }
+  ],
+  "nativeBlocker": {
+    "repository": "lionsprideemb-tech/platinum-modern-ds",
+    "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+    "path": "qa/ability-innate/RESUME_RELEASE11.json",
+    "blob": "e34112f5079b10fd78e5defc0839d7d1c954e1cc",
+    "record": {
+      "schema": "mercury-release11-resume-v1",
+      "parent": "edaf8ef8a7c5f3079bee49f90e8c4742c579be1b",
+      "prior_checkpoint": "7fefff7b84f53064acfee85057cd588aab10d37e",
+      "source_tree_lock": "4f1a77335fa51d3aa247ce3c88fec91e945ca7a9",
+      "archive_intake": "6a02ab5b5b4f155a083cd30908b8b7091aca3f83",
+      "archive_replay": "88794d2c85fa3af68aa89799a29256ae5a62ea00",
+      "archive_replay_tests": "3c2c136bcc0cbbc98a5cc514651cea6b8077e688",
+      "reused": {
+        "plan": "a68c40c72b59d64bbb370504de505150137d944a",
+        "namespace": "d902d6ec26a43695a716f045dc880f5c1a3bd978",
+        "git_runner": "e2658cdb14887a0dedd0ea5979a2ac3bedb1fb95",
+        "context_adapter": "1f65f51cf1f375ca341962642c559d54af9b8c4a",
+        "generated_action_guard": "e3aa4fb75a105bb66e36fc746f4a732cf0dd2ed4"
+      },
+      "tests": {
+        "status": "PASS on real local Git-generated fixture and small shell/registry fixtures; not full project execution",
+        "checks": [
+          "independent extracted tree rehash with gitlink",
+          "tampered binary rejected",
+          "executable mode change rejected",
+          "symlink rejected",
+          "wrong blob rejected and correct blob accepted",
+          "failed stage stops subsequent stage and logs failure",
+          "valid registry accepted",
+          "missing required token rejected",
+          "duplicate declaration rejected",
+          "non-isolated network environment rejected"
+        ],
+        "limitations": "CLI end-to-end with all four actual archives not tested. Submodule contents not recovered. The loopback-only preflight is intentionally conservative and does not independently certify full sandbox isolation."
+      },
+      "acquisition": {
+        "new_route": "Separate container download service attempted official pinned Mercury ZIP. Service required successfully viewed URL; public web open failed DisabledError, service still rejected. No archive bytes. Local mounted folder has prior intake/test scripts only; no new ZIP/tar/bundle files. No repeated git clone/DNS or tar retrieval.",
+        "archives": 0
+      },
+      "environment": {
+        "tools": "node, git, rsync, jq, python3 present",
+        "network_interfaces": [
+          "eth0",
+          "lo"
+        ],
+        "unshare_network": "Operation not permitted",
+        "status": "BLOCKED: verified isolated execution environment needed"
+      },
+      "totals": {
+        "source_manifests": 4,
+        "blob_entries": 62257,
+        "full_archives": 0,
+        "replay_stages": 0,
+        "replay_total": 53,
+        "native_certified": false
+      },
+      "preserve": {
+        "slots": 1067,
+        "nonretired": 1062,
+        "retired": [
+          524,
+          1004
+        ],
+        "research_candidates": 620,
+        "approvals": "unchanged",
+        "gym_design": "paused",
+        "production_allowed": false
+      },
+      "next": [
+        "Acquire four exact archive bytes or clean pinned worktrees through attached files or genuinely new authorized routes. Do not reattempt exhausted acquisition methods.",
+        "Run the committed archive intake separately to verify actual ZIPs if attached; do not execute installers without isolated environment.",
+        "Obtain a permitted offline execution environment without spending; use archive replay or original Git replay only when prerequisites verified. Preserve failure logs, stop at first actual conflict.",
+        "Apply native guarded patches only to combined verified source; no standalone models. If no new evidence, report hard hold rather than producing another summary-only release."
+      ]
+    }
+  },
+  "policy": "Donor symbols, project move manifest definitions and Dex atlas references do not certify native compiled compatibility; no production IDs allocated."
+}
