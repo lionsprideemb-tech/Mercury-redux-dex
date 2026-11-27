@@ -1,6 +1,6 @@
 {
   "schema": "mercury-boss-r5-guarded-native-manifest-v1",
-  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "parent": "2bc3c246c40d8050231afe58b77f81ee179de243",
   "status": "BLOCKED_NO_NATIVE_BINDINGS",
   "baseMaster": {
     "repository": "lionsprideemb-tech/mercury-redux-dex",
@@ -21,8 +21,8 @@
     "priorList": 742,
     "priorArrays": 10,
     "newArrays": 0,
-    "designOnly": 5,
-    "remaining": 59,
+    "designOnly": 25,
+    "remaining": 39,
     "historicalListOrArrayMatches": 752,
     "withoutHistoricalListOrArrayMatch": 64,
     "megaUsages": 33,
@@ -63,7 +63,9 @@
     "nativeBindings": 0,
     "sourceArchives": 0,
     "replayStages": 0,
-    "replayTotal": 53
+    "replayTotal": 53,
+    "additionalDesignReferences": 20,
+    "aliasCandidateReferences": 3
   },
   "sourcePins": [
     {
@@ -125,6 +127,36 @@
       "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
       "path": "game/src/data/pokemon/species_info/gen_4_families.h",
       "blob": "90419d6bade9b48f4394efdcee38da689dcee0bf"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+      "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+      "path": "docs/GYAREVELRY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+      "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "b1018007bedd6e05666756ad201104c19f43b96f"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+      "path": "docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "20406887c121f413b39f25d3a5c53ce758c23c2a"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/gym-design/CANDICE_SPECIES_APPROVED_20261125.json",
+      "blob": "ad3c408b29990672eaa2b7653eab3d1b58b4b6a4"
     }
   ],
   "records": [
@@ -7456,7 +7488,9 @@
         {
           "name": "Dragon's Maw",
           "exactRegistryToken": null,
-          "nativeBinding": null
+          "nativeBinding": null,
+          "historicalAliasCandidate": "ABILITY_DRAGONS_MAW",
+          "aliasStatus": "PUNCTUATION_NORMALIZED_CANDIDATE_NOT_NATIVE_BOUND"
         }
       ],
       "megaAbilities": [],
@@ -7982,7 +8016,9 @@
         {
           "name": "Dragon's Maw",
           "exactRegistryToken": null,
-          "nativeBinding": null
+          "nativeBinding": null,
+          "historicalAliasCandidate": "ABILITY_DRAGONS_MAW",
+          "aliasStatus": "PUNCTUATION_NORMALIZED_CANDIDATE_NOT_NATIVE_BOUND"
         }
       ],
       "megaAbilities": [],
@@ -8609,7 +8645,9 @@
         {
           "name": "Dragon's Maw",
           "exactRegistryToken": null,
-          "nativeBinding": null
+          "nativeBinding": null,
+          "historicalAliasCandidate": "ABILITY_DRAGONS_MAW",
+          "aliasStatus": "PUNCTUATION_NORMALIZED_CANDIDATE_NOT_NATIVE_BOUND"
         }
       ],
       "megaAbilities": [],
@@ -9052,9 +9090,19 @@
         },
         {
           "move": "Jagged Fangs",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/platinum-modern-ds",
+                "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+                "path": "qa/gym-design/CANDICE_SPECIES_APPROVED_20261125.json",
+                "blob": "ad3c408b29990672eaa2b7653eab3d1b58b4b6a4"
+              },
+              "scope": "Batch025 Stage2 patch row128 recorded in approved authority; underlying CSV not independently recovered."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
@@ -9576,9 +9624,19 @@
         },
         {
           "move": "Jagged Fangs",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/platinum-modern-ds",
+                "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+                "path": "qa/gym-design/CANDICE_SPECIES_APPROVED_20261125.json",
+                "blob": "ad3c408b29990672eaa2b7653eab3d1b58b4b6a4"
+              },
+              "scope": "Batch025 Stage2 patch row128 recorded in approved authority; underlying CSV not independently recovered."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
@@ -10100,9 +10158,19 @@
         },
         {
           "move": "Jagged Fangs",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/platinum-modern-ds",
+                "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+                "path": "qa/gym-design/CANDICE_SPECIES_APPROVED_20261125.json",
+                "blob": "ad3c408b29990672eaa2b7653eab3d1b58b4b6a4"
+              },
+              "scope": "Batch025 Stage2 patch row128 recorded in approved authority; underlying CSV not independently recovered."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
@@ -15438,33 +15506,73 @@
       "moves": [
         {
           "move": "First Impression",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "b1018007bedd6e05666756ad201104c19f43b96f"
+              },
+              "scope": "Explicit approved encounter set and family inheritance reference; no exact native species ID or acquisition inferred."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Leech Life",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "b1018007bedd6e05666756ad201104c19f43b96f"
+              },
+              "scope": "Explicit approved encounter set and family inheritance reference; no exact native species ID or acquisition inferred."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Earthquake",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "b1018007bedd6e05666756ad201104c19f43b96f"
+              },
+              "scope": "Explicit approved encounter set and family inheritance reference; no exact native species ID or acquisition inferred."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Body Slam",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "b1018007bedd6e05666756ad201104c19f43b96f"
+              },
+              "scope": "Explicit approved encounter set and family inheritance reference; no exact native species ID or acquisition inferred."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         }
@@ -16145,25 +16253,55 @@
         },
         {
           "move": "Flash Cannon",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Plasma Pulse",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Scatter Blast",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         }
@@ -16743,25 +16881,55 @@
         },
         {
           "move": "Flash Cannon",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Plasma Pulse",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Scatter Blast",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         }
@@ -17189,9 +17357,19 @@
         },
         {
           "move": "Clanging Scales",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/GYAREVELRY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c"
+              },
+              "scope": "Approved encounter set and donor access review reference only; source array not recovered."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
@@ -17218,9 +17396,19 @@
         },
         {
           "move": "Moonlight",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/GYAREVELRY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c"
+              },
+              "scope": "Approved encounter set and donor access review reference only; source array not recovered."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         }
@@ -17398,25 +17586,55 @@
         },
         {
           "move": "Flash Cannon",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Plasma Pulse",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
         {
           "move": "Scatter Blast",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+              },
+              "scope": "Owner-approved intended Mega access; exact learnset acquisition and native flags pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         }
@@ -20240,9 +20458,19 @@
       "moves": [
         {
           "move": "High Jump Kick",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "20406887c121f413b39f25d3a5c53ce758c23c2a"
+              },
+              "scope": "Batch009 Hi Jump Kick historical access recorded explicitly in approved authority; underlying source array and native token pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },
@@ -20836,9 +21064,19 @@
       "moves": [
         {
           "move": "High Jump Kick",
-          "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+          "status": "EXPLICIT_DESIGN_OR_HISTORICAL_REFERENCE_ONLY",
           "oldTokens": [],
-          "evidence": [],
+          "evidence": [
+            {
+              "source": {
+                "repository": "lionsprideemb-tech/mercury-redux-dex",
+                "commit": "2bc3c246c40d8050231afe58b77f81ee179de243",
+                "path": "docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md",
+                "blob": "20406887c121f413b39f25d3a5c53ce758c23c2a"
+              },
+              "scope": "Batch009 Hi Jump Kick historical access recorded explicitly in approved authority; underlying source array and native token pending."
+            }
+          ],
           "nativeRoute": null,
           "nativeLegality": "NOT_RUN"
         },

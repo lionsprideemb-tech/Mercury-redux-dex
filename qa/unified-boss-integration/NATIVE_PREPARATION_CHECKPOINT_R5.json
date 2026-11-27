@@ -1,7 +1,7 @@
 {
   "schema": "mercury-boss-r5-checkpoint-v1",
   "release": 5,
-  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "parent": "2bc3c246c40d8050231afe58b77f81ee179de243",
   "status": "PREPARATION_PARTIAL_NATIVE_BLOCKED",
   "baseMaster": {
     "repository": "lionsprideemb-tech/mercury-redux-dex",
@@ -22,8 +22,8 @@
     "priorList": 742,
     "priorArrays": 10,
     "newArrays": 0,
-    "designOnly": 5,
-    "remaining": 59,
+    "designOnly": 25,
+    "remaining": 39,
     "historicalListOrArrayMatches": 752,
     "withoutHistoricalListOrArrayMatch": 64,
     "megaUsages": 33,
@@ -64,14 +64,17 @@
     "nativeBindings": 0,
     "sourceArchives": 0,
     "replayStages": 0,
-    "replayTotal": 53
+    "replayTotal": 53,
+    "additionalDesignReferences": 20,
+    "aliasCandidateReferences": 3
   },
   "records": [
     "NATIVE_INTEGRATION_MANIFEST_R5.json",
     "MOVE_EVIDENCE_RECOVERY_R5.json",
     "ARTWORK_RESOURCE_RECONCILIATION_R5.json",
     "NATIVE_ENGINE_HANDOFF_R5.json",
-    "OFFLINE_QA_CONTRACT_R5.json"
+    "OFFLINE_QA_CONTRACT_R5.json",
+    "HISTORICAL_AUTHORITY_SUPPLEMENT_R5.json"
   ],
   "ownerDecisionsPreserved": 15,
   "encounterChanges": false,
