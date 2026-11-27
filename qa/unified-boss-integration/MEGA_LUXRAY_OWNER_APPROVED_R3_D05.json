@@ -1,0 +1,621 @@
+{
+  "schema": "mercury-owner-approved-species-amendment-v1",
+  "decisionId": "R3-D05",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "a60b5091e032e3b0ec9cf03f7220963e77e505cb",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "68032b4d61ed7afdeaeb3ea5b52905f6fa7b5e6e",
+    "OWNER_DECISION_REVIEW_R3_D04.json": "81667708901bf13d398ab3b4cacad077fed6ec70",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d"
+  },
+  "historicalEvidence": {
+    "finalTeams": [
+      {
+        "tier": "Trainer",
+        "slot": {
+          "slot": 4,
+          "species": "Mega Luxray",
+          "level": 60,
+          "nature": null,
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": null,
+          "innates": null,
+          "innateOverrideSource": null,
+          "mega": null,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "sourceRecord": {
+            "species": "Mega Luxray",
+            "level": 60,
+            "item": "Luxray Mega Stone (symbolic)",
+            "moves": [
+              "Thunder Fang",
+              "Crunch",
+              "Ice Fang",
+              "Fire Fang"
+            ]
+          },
+          "nativeBinding": null
+        }
+      },
+      {
+        "tier": "Ace Trainer",
+        "slot": {
+          "slot": 5,
+          "species": "Mega Luxray",
+          "level": 60,
+          "nature": null,
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": null,
+          "innates": null,
+          "innateOverrideSource": null,
+          "mega": null,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "sourceRecord": {
+            "species": "Mega Luxray",
+            "level": 60,
+            "item": "Luxray Mega Stone (symbolic)",
+            "moves": [
+              "Thunder Fang",
+              "Crunch",
+              "Ice Fang",
+              "Fire Fang"
+            ]
+          },
+          "nativeBinding": null
+        }
+      },
+      {
+        "tier": "Pro Trainer",
+        "slot": {
+          "slot": 6,
+          "species": "Mega Luxray",
+          "level": 60,
+          "nature": null,
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": null,
+          "innates": null,
+          "innateOverrideSource": null,
+          "mega": null,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "sourceRecord": {
+            "species": "Mega Luxray",
+            "level": 60,
+            "item": "Luxray Mega Stone (symbolic)",
+            "moves": [
+              "Thunder Fang",
+              "Crunch",
+              "Ice Fang",
+              "Fire Fang"
+            ]
+          },
+          "nativeBinding": null
+        }
+      }
+    ],
+    "earlier": {
+      "species": "Mega Luxray",
+      "earlierMoves": [
+        "Thunder Fang",
+        "Crunch",
+        "Ice Fang",
+        "Psychic Fangs"
+      ],
+      "finalTeam": "706efcb5b73f5b369e71f228f7bc7f4eccac6533",
+      "decision": "Final sets retained; earlier move specification preserved; test exact learnset and owner precedence if needed."
+    },
+    "route": {
+      "name": "Mega Luxray",
+      "target": "SPECIES_LUXRAY_MEGA",
+      "item": "ITEM_LUXRAYNITE",
+      "base": "SPECIES_LUXRAY",
+      "status": "HOLD_ER_ROUTE_VS_MERCURY_ELECTRIC_DARK_CUSTOM",
+      "alternates": [
+        {
+          "target": "SPECIES_LUXRAY_REDUX_MEGA",
+          "item": "ITEM_LUXRAYNITE_R"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "SPECIES_LUXRAY_MEGA",
+          "item": "ITEM_LUXRAYNITE",
+          "routeLines": [
+            {
+              "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+              "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+              "line": 42,
+              "text": "{ SPECIES_LUXRAY, SPECIES_LUXRAY_MEGA, ITEM_LUXRAYNITE }, // R0593 Luxray Mega"
+            }
+          ],
+          "itemDefinition": {
+            "path": "game/src/data/items.h",
+            "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+            "line": 18440,
+            "text": "    [ITEM_LUXRAYNITE] =\n    {\n        .name = ITEM_NAME(\"Luxraynite\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+          },
+          "speciesDefinition": [
+            {
+              "path": "game/include/constants/species.h",
+              "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+              "line": 2228,
+              "text": "SPECIES_LUXRAY_MEGA = 2093,"
+            }
+          ],
+          "itemDeclaration": [
+            {
+              "path": "game/include/constants/items.h",
+              "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+              "line": 1250,
+              "text": "ITEM_LUXRAYNITE,"
+            }
+          ]
+        },
+        {
+          "target": "SPECIES_LUXRAY_REDUX_MEGA",
+          "item": "ITEM_LUXRAYNITE_R",
+          "routeLines": [
+            {
+              "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+              "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+              "line": 43,
+              "text": "{ SPECIES_LUXRAY_REDUX, SPECIES_LUXRAY_REDUX_MEGA, ITEM_LUXRAYNITE_R }, // R0594 Luxray Redux Mega"
+            }
+          ],
+          "itemDefinition": {
+            "path": "game/src/data/items.h",
+            "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+            "line": 18459,
+            "text": "    [ITEM_LUXRAYNITE_R] =\n    {\n        .name = ITEM_NAME(\"Luxraynite R\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+          },
+          "speciesDefinition": [
+            {
+              "path": "game/include/constants/species.h",
+              "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+              "line": 2229,
+              "text": "SPECIES_LUXRAY_REDUX_MEGA = 2094,"
+            }
+          ],
+          "itemDeclaration": [
+            {
+              "path": "game/include/constants/items.h",
+              "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+              "line": 1251,
+              "text": "ITEM_LUXRAYNITE_R,"
+            }
+          ]
+        }
+      ],
+      "dsBinding": null,
+      "productionAllowed": false
+    }
+  },
+  "abilityEvidence": [
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Mega Luxray",
+      "level": 60,
+      "recordedPrimary": null,
+      "primaryEvidence": "Voltage Hunter",
+      "primaryOptions": [
+        "Voltage Hunter"
+      ],
+      "primaryStatus": "RECOVERED_LOCKED_MEGA_PRIMARY",
+      "recordedInnates": null,
+      "innateEvidence": [
+        "Shocking Jaws",
+        "Intimidate",
+        "Lightning Rod"
+      ],
+      "innateStatus": "RECOVERED_APPROVED_MAP",
+      "recordedNature": null,
+      "natureStatus": "UNSPECIFIED_NO_INFERENCE",
+      "historicalCandidates": [],
+      "localAuthority": {
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "primaryOptions": [
+          "Voltage Hunter"
+        ],
+        "lockedPrimary": "Voltage Hunter",
+        "source": "466d3394c172f84390b283103f42677b9842a245",
+        "scope": "mega only",
+        "movesEarlier": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Psychic Fangs"
+        ]
+      },
+      "mega": null,
+      "heldItem": "Luxray Mega Stone (symbolic)",
+      "moves": [
+        "Thunder Fang",
+        "Crunch",
+        "Ice Fang",
+        "Fire Fang"
+      ],
+      "nativeCompatibility": "NOT_RUN"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Luxray",
+      "level": 60,
+      "recordedPrimary": null,
+      "primaryEvidence": "Voltage Hunter",
+      "primaryOptions": [
+        "Voltage Hunter"
+      ],
+      "primaryStatus": "RECOVERED_LOCKED_MEGA_PRIMARY",
+      "recordedInnates": null,
+      "innateEvidence": [
+        "Shocking Jaws",
+        "Intimidate",
+        "Lightning Rod"
+      ],
+      "innateStatus": "RECOVERED_APPROVED_MAP",
+      "recordedNature": null,
+      "natureStatus": "UNSPECIFIED_NO_INFERENCE",
+      "historicalCandidates": [],
+      "localAuthority": {
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "primaryOptions": [
+          "Voltage Hunter"
+        ],
+        "lockedPrimary": "Voltage Hunter",
+        "source": "466d3394c172f84390b283103f42677b9842a245",
+        "scope": "mega only",
+        "movesEarlier": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Psychic Fangs"
+        ]
+      },
+      "mega": null,
+      "heldItem": "Luxray Mega Stone (symbolic)",
+      "moves": [
+        "Thunder Fang",
+        "Crunch",
+        "Ice Fang",
+        "Fire Fang"
+      ],
+      "nativeCompatibility": "NOT_RUN"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mega Luxray",
+      "level": 60,
+      "recordedPrimary": null,
+      "primaryEvidence": "Voltage Hunter",
+      "primaryOptions": [
+        "Voltage Hunter"
+      ],
+      "primaryStatus": "RECOVERED_LOCKED_MEGA_PRIMARY",
+      "recordedInnates": null,
+      "innateEvidence": [
+        "Shocking Jaws",
+        "Intimidate",
+        "Lightning Rod"
+      ],
+      "innateStatus": "RECOVERED_APPROVED_MAP",
+      "recordedNature": null,
+      "natureStatus": "UNSPECIFIED_NO_INFERENCE",
+      "historicalCandidates": [],
+      "localAuthority": {
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "primaryOptions": [
+          "Voltage Hunter"
+        ],
+        "lockedPrimary": "Voltage Hunter",
+        "source": "466d3394c172f84390b283103f42677b9842a245",
+        "scope": "mega only",
+        "movesEarlier": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Psychic Fangs"
+        ]
+      },
+      "mega": null,
+      "heldItem": "Luxray Mega Stone (symbolic)",
+      "moves": [
+        "Thunder Fang",
+        "Crunch",
+        "Ice Fang",
+        "Fire Fang"
+      ],
+      "nativeCompatibility": "NOT_RUN"
+    }
+  ],
+  "species": {
+    "species": "Mega Luxray",
+    "scope": "Mercury custom Mega only; regular Luxray unchanged",
+    "types": [
+      "Electric",
+      "Dark"
+    ],
+    "primaryOptions": [
+      "Voltage Hunter"
+    ],
+    "innates": [
+      "Shocking Jaws",
+      "Intimidate",
+      "Lightning Rod"
+    ],
+    "moves": [
+      "Thunder Fang",
+      "Crunch",
+      "Ice Fang",
+      "Fire Fang"
+    ],
+    "level": 60,
+    "playerLevelCap": 60,
+    "heldItem": "Luxray Mega Stone (symbolic)",
+    "preserveHistoricalStats": true,
+    "preserveApprovedArtwork": true,
+    "preserveGroundingFailure": true,
+    "nativeResourceRoute": {
+      "status": "HOLD_PENDING_VERIFICATION",
+      "selected": null,
+      "productionAllowed": false
+    },
+    "earlierPsychicFangs": "Historical alternative retained as provenance, not active encounter move; no learnset removal."
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 4,
+      "previous": {
+        "slot": 4,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": null,
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 4,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": "Voltage Hunter",
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "previous": {
+        "slot": 5,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": null,
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 5,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": "Voltage Hunter",
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "previous": {
+        "slot": 6,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": null,
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 6,
+        "species": "Mega Luxray",
+        "level": 60,
+        "nature": null,
+        "heldItem": "Luxray Mega Stone (symbolic)",
+        "selectedPrimary": "Voltage Hunter",
+        "innates": [
+          "Shocking Jaws",
+          "Intimidate",
+          "Lightning Rod"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Thunder Fang",
+          "Crunch",
+          "Ice Fang",
+          "Fire Fang"
+        ],
+        "sourceRecord": {
+          "species": "Mega Luxray",
+          "level": 60,
+          "item": "Luxray Mega Stone (symbolic)",
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ]
+        },
+        "nativeBinding": null
+      }
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Retain final R1 movesets; apply recovered owner-confirmed Mega-only ability package at exact encounter slots. Preserve existing Mercury stats, art, regular Luxray, Grounding Failure and all other fields. No native route inferred.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "Verify exact historical Mercury stat and approved artwork bindings, distinct from donor Mega forms; no route selected by name alone.",
+      "Verify native base/form and stone route, successful Mega Evolution and reversion, and resource identity before production binding.",
+      "Verify Voltage Hunter and Shocking Jaws, Intimidate, Lightning Rod innate routing and interactions, all four biting-move flags and native learnset compatibility.",
+      "Verify Grounding Failure interactions, regular Luxray preservation, all three Volkner teams and identical level 60 cap; native battle and AI QA."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
