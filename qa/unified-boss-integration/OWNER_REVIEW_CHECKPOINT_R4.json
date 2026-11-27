@@ -1,0 +1,38 @@
+{
+  "schema": "mercury-boss-encounter-completion-checkpoint-v1",
+  "release": 4,
+  "parent": "76891df81d3b2acf4d74808cb7d68e1b37d5791d",
+  "baseMaster": "MASTER_R3_OWNER_APPROVED.json",
+  "baseMasterBlob": "8b3001a34989e6f49039feeeef010f56d0f6c070",
+  "baseEncounters": "ENCOUNTERS_R3_OWNER_APPROVED.json",
+  "baseEncountersBlob": "9f181979834c5332e9fa1f72cf4cb27d75a80d40",
+  "audit": "ENCOUNTER_COMPLETION_AUDIT_R4.json",
+  "review": "OWNER_DECISION_REVIEW_R4.json",
+  "progress": {
+    "resolved": 0,
+    "total": 6,
+    "next": "R4-D01"
+  },
+  "counts": {
+    "primary": 21,
+    "primarySpecies": 9,
+    "natures": 102,
+    "innates": 38,
+    "innateSpecies": 17,
+    "candidateInnateSlots": 33,
+    "provisionalInnateSlots": 5,
+    "trainingEncountersUnspecified": 36,
+    "trainingAllocationPending": 1
+  },
+  "approvedAmendments": [],
+  "nativeStatus": "BLOCKED",
+  "nativeQAStatus": "NOT_RUN",
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "encounterChanges": false
+  }
+}
