@@ -1,0 +1,232 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D14",
+  "date": "2026-11-27",
+  "parent": "6fb34652ef481bbefb6e575a3c7d4de049b14147",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent regular Garchomp level-55 Draconic Fangs and level-65 Tectonic Fangs",
+  "species": "Garchomp",
+  "learnsetAdditions": [
+    {
+      "move": "Draconic Fangs",
+      "level": 55,
+      "type": "Dragon",
+      "flinchChance": 20,
+      "historicalToken": "MOVE_DRACONIC_FANGS",
+      "animationReference": "MOVE_BITE",
+      "method": "level_up",
+      "category": "Physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "contact": true,
+      "strongJaw": true,
+      "effect": "EFFECT_FLINCH_HIT",
+      "playerAccessible": true,
+      "bossExclusive": false
+    },
+    {
+      "move": "Tectonic Fangs",
+      "level": 65,
+      "type": "Ground",
+      "flinchChance": 10,
+      "historicalToken": "MOVE_TECTONIC_FANGS",
+      "animationReference": null,
+      "method": "level_up",
+      "category": "Physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15,
+      "contact": true,
+      "strongJaw": true,
+      "effect": "EFFECT_FLINCH_HIT",
+      "playerAccessible": true,
+      "bossExclusive": false
+    }
+  ],
+  "historicalEvidence": {
+    "learnsets": {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+      "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+      "checkedArrays": [
+        "sGibleLevelUpLearnset",
+        "sGabiteLevelUpLearnset",
+        "sGarchompLevelUpLearnset"
+      ],
+      "finding": "Both moves absent from checked arrays; new owner-approved access."
+    },
+    "moveDefinitions": {
+      "repository": "lionsprideemb-tech/Pokemon-moves",
+      "commit": "4250c4bfbb2e8dddd117160cec9e1e8395dfe9f7",
+      "path": "manifests/community_moves.csv",
+      "blob": "37c6d2f9cd6bf22865c424a642f45a545605e2db",
+      "upstream": "Elite-Redux/er-config",
+      "upstreamCommit": "e32616fea6ccf5245096d8d7eeb54f0f5ac0b2a7",
+      "sourcePath": "MoveList.textproto",
+      "tags": "contact;mirror-move-affected;strong-jaw",
+      "sourcePermission": "HOLD_NO_REPOSITORY_LICENSE_DETECTED; no permission inferred"
+    }
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Draconic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Crunch"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Tectonic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Crunch"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Draconic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Swords Dance"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Tectonic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Swords Dance"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Draconic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Swords Dance"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "level": 75,
+      "item": "Yache Berry",
+      "nature": "Jolly",
+      "move": "Tectonic Fangs",
+      "moves": [
+        "Draconic Fangs",
+        "Tectonic Fangs",
+        "Stone Edge",
+        "Swords Dance"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r5D05": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+    "r5D06": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+    "r5D07": "f9476e5c925727bd535a2dd3590419fabb84d947",
+    "r5D08": "cfb3390882a90216f9cc242a052ffb53442e24d3",
+    "r5D09": "5f43a2a6f4118a75cecd2b15db29345438539649",
+    "rotomEvidence": "927bcf183d325a0fe58ab488d79cc397ec0fba27",
+    "r5D10": "3cfe74a02d2ce5c5efd20d8ffb83d5b90afe2120",
+    "r5D11": "afa05abb587f2b94ed048de9daa8127299081cef",
+    "r5D12": "5e743d7fd3a9050a4da28f9f652202225eeab30b",
+    "r5D13": "f5b90187e3f2224b8396d24737634a028b587b70",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "gibleGabiteMegaGarchompUnchanged": true,
+    "allPriorLearnsetEntriesUnchanged": true,
+    "statsAbilitiesArtworkUnchanged": true,
+    "allCynthiaEncountersUnchanged": true,
+    "signatureAce": "Garchomp uniquely highest level 75"
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 810,
+    "newOwnerSupportedAssignments": 6,
+    "totalSupportedAssignments": 816,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 0,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "historicalFormRouteMatches": 6,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native species and custom move identifiers; no production IDs",
+      "Verify learn at levels 55 and 65 and ordinary reminder access, no other learnset changes",
+      "Preserve exact historical move power, accuracy, PP, physical category, contact, mirror-move and Strong Jaw flags and respective 20%/10% flinch rates",
+      "Verify source reuse permission or separately authorized independent implementation before importing source or assets; Draconic Fangs Bite animation reference requires native verification; Tectonic Fangs animation unresolved",
+      "Verify Strong Jaw, innate toggle, damage, immunities, protection, flinch timing and balance; no global changes",
+      "Verify Garchomp remains unique highest level on each Cynthia team; all 39 encounters and exact training preserved"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
