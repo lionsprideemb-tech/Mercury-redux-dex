@@ -1,5 +1,7 @@
 # Lucario — permanent Striker innate revision (2026-11-27)
 
+**SUPERSEDED for regular Lucario:** see docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md (d6f018632af4c64d8d0b9c7ffc981e379b9ebe42). Retained below as historical authority only; do not integrate Striker on regular Lucario.
+
 Explicit owner direction: replace regular Lucario's Sharpness innate with Striker permanently. Design authority only; native implementation and QA pending.
 
 - Scope: regular Lucario, SPECIES_LUCARIO, across player-owned, wild, trainer and all other gameplay contexts, not Cynthia alone. Innates in order: Justified, Scrappy, Striker (ABILITY_STRIKER). Sharpness is removed from regular Lucario's innate package. Preserve global Sharpness and Striker mechanics and all other species/form packages, including Riolu, Mega Lucario and Mega Lucario Z; no implied change to their independent innate packages.
