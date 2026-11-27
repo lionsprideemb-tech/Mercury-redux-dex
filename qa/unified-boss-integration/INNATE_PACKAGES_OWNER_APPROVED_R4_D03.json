@@ -1,0 +1,1252 @@
+{
+  "schema": "mercury-boss-owner-approved-innate-packages-v1",
+  "decisionId": "R4-D03",
+  "date": "2026-11-27",
+  "parent": "e493198c6a8b46652e768d980b303298a03729c5",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "f0eb56b657d47de3574eea5899f12284a4d1d2a0",
+    "OWNER_DECISION_REVIEW_R4_D02.json": "1bac576ae1b60bf367577f22905e9997befa487b",
+    "ENCOUNTERS_R4_D02_OWNER_APPROVED.json": "780c10d74ab4a13515ee1f0650bbb1578ccb0d09"
+  },
+  "ownerAuthority": "Explicit owner approval of eight permanent species-wide innate packages for named regular Pokémon, applied to all 18 matching boss encounter slots.",
+  "selection": {
+    "Raichu": [
+      "Volt Absorb",
+      "Technician",
+      "Quick Feet"
+    ],
+    "Rotom-Wash": [
+      "Prankster",
+      "Infiltrator",
+      "Overcoat"
+    ],
+    "Electivire": [
+      "Static",
+      "Sheer Force",
+      "Quick Feet"
+    ],
+    "Magnezone": [
+      "Clear Body",
+      "Soundproof",
+      "Light Metal"
+    ],
+    "Eelektross": [
+      "Volt Absorb",
+      "Strong Jaw",
+      "Electromorphosis"
+    ],
+    "Whiscash": [
+      "Simple",
+      "Water Veil",
+      "Anticipation"
+    ],
+    "Gliscor": [
+      "Immunity",
+      "Keen Eye",
+      "Sand Rush"
+    ],
+    "Rhyperior": [
+      "Rock Head",
+      "Sturdy",
+      "Sand Force"
+    ]
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Raichu",
+      "previous": null,
+      "innates": [
+        "Volt Absorb",
+        "Technician",
+        "Quick Feet"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Competitive",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "innates": [
+        "Prankster",
+        "Infiltrator",
+        "Overcoat"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Levitate",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "innates": [
+        "Prankster",
+        "Infiltrator",
+        "Overcoat"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Levitate",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "innates": [
+        "Prankster",
+        "Infiltrator",
+        "Overcoat"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Levitate",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Electivire",
+      "previous": null,
+      "innates": [
+        "Static",
+        "Sheer Force",
+        "Quick Feet"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Precise Fist",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Electivire",
+      "previous": null,
+      "innates": [
+        "Static",
+        "Sheer Force",
+        "Quick Feet"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Precise Fist",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Electivire",
+      "previous": null,
+      "innates": [
+        "Static",
+        "Sheer Force",
+        "Quick Feet"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Precise Fist",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "previous": null,
+      "innates": [
+        "Clear Body",
+        "Soundproof",
+        "Light Metal"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Analytic",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "previous": null,
+      "innates": [
+        "Clear Body",
+        "Soundproof",
+        "Light Metal"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Analytic",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Eelektross",
+      "previous": null,
+      "innates": [
+        "Volt Absorb",
+        "Strong Jaw",
+        "Electromorphosis"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Levitate",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Whiscash",
+      "previous": null,
+      "innates": [
+        "Simple",
+        "Water Veil",
+        "Anticipation"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Unaware",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "previous": null,
+      "innates": [
+        "Simple",
+        "Water Veil",
+        "Anticipation"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Unaware",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "previous": null,
+      "innates": [
+        "Simple",
+        "Water Veil",
+        "Anticipation"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Unaware",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "previous": null,
+      "innates": [
+        "Immunity",
+        "Keen Eye",
+        "Sand Rush"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Sand Veil",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "previous": null,
+      "innates": [
+        "Immunity",
+        "Keen Eye",
+        "Sand Rush"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Sand Veil",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "previous": null,
+      "innates": [
+        "Immunity",
+        "Keen Eye",
+        "Sand Rush"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Sand Veil",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Rhyperior",
+      "previous": null,
+      "innates": [
+        "Rock Head",
+        "Sturdy",
+        "Sand Force"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Solid Rock",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Rhyperior",
+      "previous": null,
+      "innates": [
+        "Rock Head",
+        "Sturdy",
+        "Sand Force"
+      ],
+      "scope": "regular named species/form only; permanent species-wide authority",
+      "selectedPrimary": "Solid Rock",
+      "nativeAvailability": "UNVERIFIED"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "species": "Raichu",
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 1,
+          "primary": null,
+          "moves": [
+            "Thunderbolt",
+            "Grass Knot",
+            "Encore",
+            "Volt Switch"
+          ],
+          "item": "Magnet"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 36,
+          "display": "Raichu",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Static",
+            "Lightning Rod",
+            "Competitive"
+          ],
+          "innates": [
+            "Volt Absorb",
+            "Technician",
+            "Quick Feet"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Static",
+              "candidateCount": 1
+            },
+            {
+              "name": "Lightning Rod",
+              "candidateCount": 1
+            },
+            {
+              "name": "Competitive",
+              "candidateCount": 1
+            },
+            {
+              "name": "Volt Absorb",
+              "candidateCount": 1
+            },
+            {
+              "name": "Technician",
+              "candidateCount": 1
+            },
+            {
+              "name": "Quick Feet",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Volt Absorb",
+        "Technician",
+        "Quick Feet"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_RAICHU",
+          "name": "Raichu",
+          "blob": "62f6d503e9c27390532fcf8da10a2afd1b549207",
+          "path": "data/pokedex/shard_00.json.gz.b64",
+          "primaryOptions": [
+            "Static",
+            "Lightning Rod",
+            "Volt Absorb"
+          ],
+          "innates": [
+            "Striker",
+            "Motor Drive",
+            "Clear Body"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_00.json.gz.b64",
+              "blob": "fedc871d204c800e69e8f2aa2ec23afc226d9d2a",
+              "primaryOptions": [
+                "Static",
+                "Lightning Rod"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Rotom-Wash",
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 2,
+          "primary": null,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry"
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 2,
+          "primary": null,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry"
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 2,
+          "primary": null,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 654,
+          "display": "Rotom Wash",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Levitate",
+            "Water Absorb",
+            "Competitive"
+          ],
+          "innates": [
+            "Prankster",
+            "Infiltrator",
+            "Overcoat"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Levitate",
+              "candidateCount": 1
+            },
+            {
+              "name": "Water Absorb",
+              "candidateCount": 1
+            },
+            {
+              "name": "Competitive",
+              "candidateCount": 1
+            },
+            {
+              "name": "Prankster",
+              "candidateCount": 1
+            },
+            {
+              "name": "Infiltrator",
+              "candidateCount": 1
+            },
+            {
+              "name": "Overcoat",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Prankster",
+        "Infiltrator",
+        "Overcoat"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Electivire",
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 3,
+          "primary": null,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt"
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 4,
+          "primary": null,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt"
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 5,
+          "primary": null,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 203,
+          "display": "Electivire",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Motor Drive",
+            "Iron Fist",
+            "Precise Fist"
+          ],
+          "innates": [
+            "Static",
+            "Sheer Force",
+            "Quick Feet"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Motor Drive",
+              "candidateCount": 1
+            },
+            {
+              "name": "Iron Fist",
+              "candidateCount": 1
+            },
+            {
+              "name": "Precise Fist",
+              "candidateCount": 1
+            },
+            {
+              "name": "Static",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sheer Force",
+              "candidateCount": 1
+            },
+            {
+              "name": "Quick Feet",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Static",
+        "Sheer Force",
+        "Quick Feet"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_ELECTIVIRE",
+          "name": "Electivire",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Motor Drive",
+            "Vital Spirit",
+            "Static"
+          ],
+          "innates": [
+            "Striker",
+            "Volt Absorb",
+            "Shell Armor"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "primaryOptions": [
+                "Motor Drive",
+                "Vital Spirit"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Magnezone",
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 3,
+          "primary": null,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "item": "Air Balloon"
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 3,
+          "primary": null,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "item": "Air Balloon"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 126,
+          "display": "Magnezone",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+          ],
+          "innates": [
+            "Clear Body",
+            "Soundproof",
+            "Light Metal"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Magnet Pull",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sturdy",
+              "candidateCount": 1
+            },
+            {
+              "name": "Analytic",
+              "candidateCount": 1
+            },
+            {
+              "name": "Clear Body",
+              "candidateCount": 1
+            },
+            {
+              "name": "Soundproof",
+              "candidateCount": 1
+            },
+            {
+              "name": "Light Metal",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Clear Body",
+        "Soundproof",
+        "Light Metal"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_MAGNEZONE",
+          "name": "Magnezone",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+          ],
+          "innates": [
+            "Striker",
+            "Clear Body",
+            "Motor Drive"
+          ],
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Eelektross",
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 4,
+          "primary": null,
+          "moves": [
+            "Thunderbolt",
+            "Giga Drain",
+            "Flamethrower",
+            "Knock Off"
+          ],
+          "item": "Assault Vest"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 825,
+          "display": "Eelektross",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Levitate",
+            "Motor Drive",
+            "Sheer Force"
+          ],
+          "innates": [
+            "Volt Absorb",
+            "Strong Jaw",
+            "Electromorphosis"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Levitate",
+              "candidateCount": 1
+            },
+            {
+              "name": "Motor Drive",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sheer Force",
+              "candidateCount": 1
+            },
+            {
+              "name": "Volt Absorb",
+              "candidateCount": 1
+            },
+            {
+              "name": "Strong Jaw",
+              "candidateCount": 1
+            },
+            {
+              "name": "Electromorphosis",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Volt Absorb",
+        "Strong Jaw",
+        "Electromorphosis"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_EELEKTROSS",
+          "name": "Eelektross",
+          "blob": "d4ee60d6632d23e7cd392ea20e794daca47d4d30",
+          "path": "data/pokedex/shard_06.json.gz.b64",
+          "primaryOptions": [
+            "Levitate",
+            "Motor Drive",
+            "Static"
+          ],
+          "innates": [
+            "Striker",
+            "Volt Absorb",
+            "Inner Focus"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_03.json.gz.b64",
+              "blob": "22a1d57c7e17d8464d80b6ec32046ea16ee6e3d2",
+              "primaryOptions": [
+                "Levitate"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Whiscash",
+      "slots": [
+        {
+          "boss": "Bertha",
+          "tier": "Trainer",
+          "slot": 1,
+          "primary": "Unaware",
+          "moves": [
+            "Earthquake",
+            "Waterfall",
+            "Ice Beam",
+            "Yawn"
+          ],
+          "item": "Rindo Berry"
+        },
+        {
+          "boss": "Bertha",
+          "tier": "Ace Trainer",
+          "slot": 2,
+          "primary": "Unaware",
+          "moves": [
+            "Earthquake",
+            "Waterfall",
+            "Yawn",
+            "Protect"
+          ],
+          "item": "Leftovers"
+        },
+        {
+          "boss": "Bertha",
+          "tier": "Pro Trainer",
+          "slot": 2,
+          "primary": "Unaware",
+          "moves": [
+            "Earthquake",
+            "Liquidation",
+            "Yawn",
+            "Protect"
+          ],
+          "item": "Leftovers"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 486,
+          "display": "Whiscash",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Oblivious",
+            "Hydration",
+            "Unaware"
+          ],
+          "innates": [
+            "Simple",
+            "Water Veil",
+            "Anticipation"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Oblivious",
+              "candidateCount": 1
+            },
+            {
+              "name": "Hydration",
+              "candidateCount": 1
+            },
+            {
+              "name": "Unaware",
+              "candidateCount": 1
+            },
+            {
+              "name": "Simple",
+              "candidateCount": 1
+            },
+            {
+              "name": "Water Veil",
+              "candidateCount": 1
+            },
+            {
+              "name": "Anticipation",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Simple",
+        "Water Veil",
+        "Anticipation"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_WHISCASH",
+          "name": "Whiscash",
+          "blob": "a4e429a057ca3c4d50c3daea5a896c05e8fc6222",
+          "path": "data/pokedex/shard_03.json.gz.b64",
+          "primaryOptions": [
+            "Oblivious",
+            "Anticipation",
+            "Hydration"
+          ],
+          "innates": [
+            "Self Sufficient",
+            "Sand Rush",
+            "Water Absorb"
+          ],
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Gliscor",
+      "slots": [
+        {
+          "boss": "Bertha",
+          "tier": "Trainer",
+          "slot": 4,
+          "primary": "Sand Veil",
+          "moves": [
+            "Earthquake",
+            "Aerial Ace",
+            "Ice Fang",
+            "Roost"
+          ],
+          "item": "Sharp Beak"
+        },
+        {
+          "boss": "Bertha",
+          "tier": "Ace Trainer",
+          "slot": 4,
+          "primary": "Sand Veil",
+          "moves": [
+            "Earthquake",
+            "Aerial Ace",
+            "U-turn",
+            "Roost"
+          ],
+          "item": "Rocky Helmet"
+        },
+        {
+          "boss": "Bertha",
+          "tier": "Pro Trainer",
+          "slot": 4,
+          "primary": "Sand Veil",
+          "moves": [
+            "Earthquake",
+            "Acrobatics",
+            "U-turn",
+            "Roost"
+          ],
+          "item": "Yache Berry"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 320,
+          "display": "Gliscor",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Poison Heal",
+            "Hyper Cutter",
+            "Sand Veil"
+          ],
+          "innates": [
+            "Immunity",
+            "Keen Eye",
+            "Sand Rush"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Poison Heal",
+              "candidateCount": 1
+            },
+            {
+              "name": "Hyper Cutter",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sand Veil",
+              "candidateCount": 1
+            },
+            {
+              "name": "Immunity",
+              "candidateCount": 1
+            },
+            {
+              "name": "Keen Eye",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sand Rush",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Immunity",
+        "Keen Eye",
+        "Sand Rush"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_GLISCOR",
+          "name": "Gliscor",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Hyper Cutter",
+            "Sand Veil",
+            "Poison Heal"
+          ],
+          "innates": [
+            "Solid Rock",
+            "Keen Eye",
+            "Sand Force"
+          ],
+          "types": [
+            "Ground",
+            "Flying"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Rhyperior",
+      "slots": [
+        {
+          "boss": "Bertha",
+          "tier": "Trainer",
+          "slot": 5,
+          "primary": "Solid Rock",
+          "moves": [
+            "Earthquake",
+            "Rock Blast",
+            "Megahorn",
+            "Thunder Punch"
+          ],
+          "item": "Soft Sand"
+        },
+        {
+          "boss": "Bertha",
+          "tier": "Ace Trainer",
+          "slot": 5,
+          "primary": "Solid Rock",
+          "moves": [
+            "Earthquake",
+            "Rock Blast",
+            "Megahorn",
+            "Thunder Punch"
+          ],
+          "item": "Assault Vest"
+        }
+      ],
+      "historicalStatus": "HISTORICAL_CANDIDATE_ONLY",
+      "workbookCandidates": [
+        {
+          "index": 173,
+          "display": "Rhyperior",
+          "layer": "Batch020 locked base",
+          "primary": [
+            "Solid Rock",
+            "Lightning Rod",
+            "Reckless"
+          ],
+          "innates": [
+            "Rock Head",
+            "Sturdy",
+            "Sand Force"
+          ],
+          "rawCandidates": [
+            {
+              "name": "Solid Rock",
+              "candidateCount": 1
+            },
+            {
+              "name": "Lightning Rod",
+              "candidateCount": 1
+            },
+            {
+              "name": "Reckless",
+              "candidateCount": 1
+            },
+            {
+              "name": "Rock Head",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sturdy",
+              "candidateCount": 1
+            },
+            {
+              "name": "Sand Force",
+              "candidateCount": 1
+            }
+          ]
+        }
+      ],
+      "candidateInnates": [
+        "Rock Head",
+        "Sturdy",
+        "Sand Force"
+      ],
+      "localAuthority": null,
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_RHYPERIOR",
+          "name": "Rhyperior",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Lightning Rod",
+            "Solid Rock",
+            "Reckless"
+          ],
+          "innates": [
+            "Sand Force",
+            "Fossilized",
+            "Sand Rush"
+          ],
+          "types": [
+            "Ground",
+            "Rock"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Supersede conflicting historical innate candidates for the named regular species/forms only; apply exact overrides to previously empty encounter packages, preserving all primary options, selections, Mega packages, other species and mechanics.",
+    "nativeQA": [
+      "Verify exact native identifiers, three-innate routing, suppression and toggle behavior for all eight named regular species/forms; preserve unrelated forms and species.",
+      "Verify Raichu Competitive availability, Volt Absorb immunity/recovery, Technician eligibility and Quick Feet status interactions.",
+      "Verify Rotom-Wash exact form binding, Levitate, Prankster priority and Dark immunity, Infiltrator and Overcoat; preserve other Rotom forms.",
+      "Verify Electivire Precise Fist native availability and existing effect, Sheer Force eligibility, modifier stacking/rounding, secondary-effect suppression, Static and Quick Feet.",
+      "Verify Magnezone Analytic timing, Clear Body, Soundproof and Light Metal weight routing including move interactions; Eelektross Levitate, Volt Absorb, Strong Jaw eligibility and Electromorphosis timing.",
+      "Verify Whiscash Unaware/Simple stat-stage routing, Water Veil and Anticipation; Gliscor Sand Veil, Immunity, Keen Eye and Sand Rush including weather and evasion; Rhyperior Solid Rock, Rock Head, Sturdy and Sand Force including damage/recoil/weather timing.",
+      "Verify Grounding Failure, Shifting Sands and Erosion and all protected fields, ability interactions, AI and balance; preserve all global mechanics, no native test run. Retain competing historical source evidence and resolve exact native bindings before implementation."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityMechanicsChanged": false
+  }
+}

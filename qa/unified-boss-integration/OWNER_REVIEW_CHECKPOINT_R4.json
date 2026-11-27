@@ -1,36 +1,37 @@
 {
   "schema": "mercury-boss-encounter-completion-checkpoint-v1",
   "release": 4,
-  "parent": "044f2aca703ce7e0ae3ea8bfbccca36439daa737",
+  "parent": "e493198c6a8b46652e768d980b303298a03729c5",
   "baseMaster": "MASTER_R3_OWNER_APPROVED.json",
   "baseMasterBlob": "8b3001a34989e6f49039feeeef010f56d0f6c070",
   "baseEncounters": "ENCOUNTERS_R3_OWNER_APPROVED.json",
   "baseEncountersBlob": "9f181979834c5332e9fa1f72cf4cb27d75a80d40",
   "audit": "ENCOUNTER_COMPLETION_AUDIT_R4.json",
-  "review": "OWNER_DECISION_REVIEW_R4_D02.json",
+  "review": "OWNER_DECISION_REVIEW_R4_D03.json",
   "progress": {
-    "resolved": 2,
+    "resolved": 3,
     "total": 6,
-    "next": "R4-D03"
+    "next": "R4-D04"
   },
   "counts": {
     "primary": 0,
     "primarySpecies": 0,
     "natures": 102,
-    "innates": 23,
-    "innateSpecies": 10,
-    "candidateInnateSlots": 18,
+    "innates": 5,
+    "innateSpecies": 2,
+    "candidateInnateSlots": 0,
     "provisionalInnateSlots": 5,
     "trainingEncountersUnspecified": 36,
     "trainingAllocationPending": 1,
     "primaryResolved": 21,
     "primarySpeciesResolved": 9,
-    "innatesResolved": 15,
-    "innateSpeciesResolved": 7
+    "innatesResolved": 33,
+    "innateSpeciesResolved": 15
   },
   "approvedAmendments": [
     "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
-    "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json"
+    "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+    "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json"
   ],
   "nativeStatus": "BLOCKED",
   "nativeQAStatus": "NOT_RUN",
@@ -43,5 +44,5 @@
     "encounterChanges": true,
     "encounterDesignAmendmentsOnly": true
   },
-  "effectiveEncounters": "ENCOUNTERS_R4_D02_OWNER_APPROVED.json"
+  "effectiveEncounters": "ENCOUNTERS_R4_D03_OWNER_APPROVED.json"
 }
