@@ -1,0 +1,191 @@
+{
+  "schema": "mercury-owner-decision-archive-v1",
+  "repository": "lionsprideemb-tech/Mercury-redux-dex",
+  "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+  "status": "PINNED_SOURCE_FILE_INDEX",
+  "count": 29,
+  "decisions": [
+    {
+      "id": "R3-D01",
+      "path": "qa/unified-boss-integration/ROSERADE_OWNER_APPROVED_R3_D01.json",
+      "blob": "fb3de3420f266a3cf38221ea62b828f2a99b59ee",
+      "bytes": 18313
+    },
+    {
+      "id": "R3-D02",
+      "path": "qa/unified-boss-integration/MIMIKYU_OWNER_APPROVED_R3_D02.json",
+      "blob": "50f9222f3784bb207b2c8e752a754839e441c346",
+      "bytes": 7047
+    },
+    {
+      "id": "R3-D03",
+      "path": "qa/unified-boss-integration/BASCULEGION_OWNER_APPROVED_R3_D03.json",
+      "blob": "2a239137f6899dd0de608df185b001170a3012fb",
+      "bytes": 6602
+    },
+    {
+      "id": "R3-D04",
+      "path": "qa/unified-boss-integration/GARDENIA_OWNER_APPROVED_R3_D04.json",
+      "blob": "c79c328a93e82a88d3231052132d68ccfb76ee06",
+      "bytes": 9401
+    },
+    {
+      "id": "R3-D05",
+      "path": "qa/unified-boss-integration/MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+      "blob": "4fabc93929b4268c92cc83640b59796c902a77a3",
+      "bytes": 18226
+    },
+    {
+      "id": "R3-D06",
+      "path": "qa/unified-boss-integration/PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+      "blob": "443aa9e1824890a37fc7b9c861974e5a5b9cd298",
+      "bytes": 4387
+    },
+    {
+      "id": "R3-D07",
+      "path": "qa/unified-boss-integration/MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+      "blob": "4ce25e1a2872577b93543674439c9780618cb723",
+      "bytes": 5987
+    },
+    {
+      "id": "R3-D08",
+      "path": "qa/unified-boss-integration/MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+      "blob": "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+      "bytes": 14709
+    },
+    {
+      "id": "R3-D09",
+      "path": "qa/unified-boss-integration/MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+      "blob": "94ac9e16eedd3caee83122d490773612cd749df6",
+      "bytes": 12541
+    },
+    {
+      "id": "R4-D01",
+      "path": "qa/unified-boss-integration/PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+      "blob": "28eb95e3bcb40263d28633112208341ef5b45d43",
+      "bytes": 29237
+    },
+    {
+      "id": "R4-D02",
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+      "blob": "18eb4c7e0e429850db84af0d741b700555aeced8",
+      "bytes": 29092
+    },
+    {
+      "id": "R4-D03",
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+      "blob": "c3cffa5709aee340f53e23745ad18ba0883b97c7",
+      "bytes": 32359
+    },
+    {
+      "id": "R4-D04",
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+      "blob": "1d200a2ac3e6dc9a482406da31b3955edd958181",
+      "bytes": 8213
+    },
+    {
+      "id": "R4-D05",
+      "path": "qa/unified-boss-integration/NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+      "blob": "1dc61ca6068944b1b599a1968d38a566f40683f3",
+      "bytes": 32178
+    },
+    {
+      "id": "R4-D06",
+      "path": "qa/unified-boss-integration/IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+      "blob": "f2ebda543bb1b2796daf66fce34aaeaff5af8872",
+      "bytes": 121231
+    },
+    {
+      "id": "R5-D01",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D01_TORTEMPLE.json",
+      "blob": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+      "bytes": 2672
+    },
+    {
+      "id": "R5-D02",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D02_MEGA_MAGMORTAR.json",
+      "blob": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+      "bytes": 3229
+    },
+    {
+      "id": "R5-D03",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D03_NACLI_SALT_CURE.json",
+      "blob": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+      "bytes": 3630
+    },
+    {
+      "id": "R5-D04",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D04_ROSERADE_SLUDGE.json",
+      "blob": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+      "bytes": 3985
+    },
+    {
+      "id": "R5-D05",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D05_TURTWIG_GROTLE_ROCK_TOMB.json",
+      "blob": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+      "bytes": 4176
+    },
+    {
+      "id": "R5-D06",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D06_HISUIAN_VOLTORB_SHOCK_WAVE.json",
+      "blob": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+      "bytes": 3476
+    },
+    {
+      "id": "R5-D07",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D07_HAUNTER_SLUDGE.json",
+      "blob": "f9476e5c925727bd535a2dd3590419fabb84d947",
+      "bytes": 3628
+    },
+    {
+      "id": "R5-D08",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D08_FLOATZEL_DRAIN_PUNCH.json",
+      "blob": "cfb3390882a90216f9cc242a052ffb53442e24d3",
+      "bytes": 4434
+    },
+    {
+      "id": "R5-D09",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D09_BASCULEGION_SHADOW_CLAW.json",
+      "blob": "5f43a2a6f4118a75cecd2b15db29345438539649",
+      "bytes": 4067
+    },
+    {
+      "id": "R5-D10",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D10_YANMEGA_DRAGON_PULSE_BOOMBURST.json",
+      "blob": "3cfe74a02d2ce5c5efd20d8ffb83d5b90afe2120",
+      "bytes": 6362
+    },
+    {
+      "id": "R5-D11",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D11_WHISCASH_YAWN.json",
+      "blob": "afa05abb587f2b94ed048de9daa8127299081cef",
+      "bytes": 4465
+    },
+    {
+      "id": "R5-D12",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D12_ESPEON_AURA_SPHERE.json",
+      "blob": "5e743d7fd3a9050a4da28f9f652202225eeab30b",
+      "bytes": 3954
+    },
+    {
+      "id": "R5-D13",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D13_MILOTIC_MOONBLAST_CALM_MIND.json",
+      "blob": "f5b90187e3f2224b8396d24737634a028b587b70",
+      "bytes": 6835
+    },
+    {
+      "id": "R5-D14",
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D14_GARCHOMP_FANGS.json",
+      "blob": "f432236b181b7685bfe34a9b1cd15a77657e9595",
+      "bytes": 7580
+    }
+  ],
+  "protectedMaster": "41009eeb91124fcae5328de083d197513d83c8a3",
+  "protectedEncounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+  "moveAuthority": "b8be09a61058e5e7aea105832f8cebffa62439ef",
+  "trainingAuthority": "f2ebda543bb1b2796daf66fce34aaeaff5af8872",
+  "notes": [
+    "All 29 exact source files already exist in the pinned tree and remain byte-for-byte referenced. No reapproval or semantic rewrite.",
+    "R3 9, R4 6, R5 14. Historical sprite approvals are separately indexed in AUTHORITY_REGISTRY.json; do not conflate the counts."
+  ]
+}

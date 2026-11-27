@@ -1,0 +1,22 @@
+# Pokémon Mercury Redux — START HERE
+
+Master Knowledge Consolidation R1 | 2026-11-27 | recovery index, not a new design authority.
+
+This branch is separate from ongoing boss Release 6. Start by verifying the live refs; do not reset any branch to these historical pins. Use [authority registry](docs/recovery/AUTHORITY_REGISTRY.json), [owner decision archive](docs/recovery/OWNER_DECISION_ARCHIVE.json), [migration ledger](docs/recovery/PROJECT_MIGRATION_LEDGER.json), and [deletion safety gate](docs/recovery/DELETION_SAFETY_GATE.json).
+
+## Active development
+- Design: lionsprideemb-tech/Mercury-redux-dex / qa/unified-boss-integration-master-20261127 @ f301bcffea0050c33ee42b4ca60523f8e6c5bd13.
+- Art and roster: lionsprideemb-tech/Sprites / qa/final-sprite-usability-20261124 @ 4df838e5104b07618f05956a5e12b965daa54692; historical roster lock 4c708183502fa118fdb930d79987b9b9cde810c3; gym design 2fcacd650b7edcbf394ca2bbb3610a304520dd09.
+- Native: lionsprideemb-tech/platinum-modern-ds / qa/full-ability-innate-reconciliation-20261125 @ 71700b1a28212fee2c6f535520e878212d83073d; resume file qa/ability-innate/RESUME_RELEASE11.json (blob e34112f5079b10fd78e5defc0839d7d1c954e1cc).
+- Read Release 6 evidence in qa/unified-boss-integration; use latest verified checkpoint, preserve all original authority blobs and overlay order. 39 encounters / 204 slots / 816 moves / 204 training assignments verified from exact JSON. 29 unique decision-file IDs indexed; not a fresh semantic audit of every decision. Native production remains blocked; no runtime claim.
+- Preserve all 1,025 canonical Pokémon, approved extras and historical 166 sprite votes. Delta Flygon artwork remains unapproved; never allocate production IDs or infer asset approval from a design decision.
+
+## Recovery order
+1. Verify branches and hashes; inspect original source records rather than this index if a decision conflicts.
+2. Use the existing sprite registry and native resume file for their respective authorities. Historical GBA checkpoints are donor/provenance, not the active DS parent.
+3. Use the migration ledger to recover raw originals and independently back them up. Keep all projects until a named-project certificate passes; no destructive operation.
+4. Preserve separate release branches. For a new write inspect current workflow definitions first; do not dispatch CI, modify main, buy resources, change the playable ROM, or assign production IDs without explicit authorization. No repeated exhausted acquisition methods.
+5. Report actual commits and verification, outstanding holds, and a compact continuation button. Update this index with verified pointers when appropriate, not duplicated authority payloads.
+
+## Current consolidation gate
+All old projects remain HOLD. One original handoff recovered locally; three older handoff raw-byte retrievals denied. No verified independent backup or fresh-chat test yet. Recovered excerpts are not originals.

@@ -1,0 +1,75 @@
+{
+  "schema": "mercury-project-migration-v1",
+  "date": "2026-11-27",
+  "overall": "HOLD_ALL_PROJECT_DELETIONS",
+  "inventoryComplete": false,
+  "projects": [
+    {
+      "name": "Pokémon Mercury Redux — Development HQ",
+      "status": "ACTIVE_KEEP"
+    },
+    {
+      "name": "Rom hack",
+      "status": "HOLD",
+      "evidence": "historical handoff excerpts and archive references; full project inventory and raw originals not accessible"
+    },
+    {
+      "name": "Mercury redux",
+      "status": "HOLD",
+      "evidence": "historical September migration reference; complete original project and attachment inventory not accessible"
+    },
+    {
+      "name": "Other historical Mercury projects / outside-project chats",
+      "status": "UNKNOWN_HOLD",
+      "evidence": "no complete account-wide project enumeration available"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pokemon_Mercury_Redux_Project_Handoff_2026-11-12.md",
+      "status": "RAW_BYTES_RECOVERED_LOCAL_ONLY",
+      "bytes": 9787,
+      "sha256": "af4b68c94daf36fc29104870f9bbafe4eebb76a7f70875784d12e2a00dcaaebc",
+      "note": "Original retrieved; keep in independent private backup, not a public conversation archive."
+    },
+    {
+      "name": "Pokemon_Mercury_Redux_FULL_COMPLETE_SYSTEM_HANDOFF_2026-09-08.txt",
+      "status": "INDEXED_EXCERPTS_ONLY_RAW_DENIED"
+    },
+    {
+      "name": "Pokemon_Mercury_Redux_MASTER_HANDOFF_SNAPSHOT_2026-08-30(2).txt",
+      "status": "INDEXED_EXCERPTS_ONLY_RAW_DENIED"
+    },
+    {
+      "name": "Pokemon_Mercury_Redux_HANDOFF_PostBatch3F_2026-08-30.txt",
+      "status": "INDEXED_EXCERPTS_ONLY_RAW_DENIED"
+    },
+    {
+      "name": "Mercury_Redux_NEW_PROJECT_HANDOFF_FULL_2026-09-13.tar.zst",
+      "status": "HISTORICAL_REFERENCE_ONLY",
+      "reportedSha256": "4ab6ad28f28a34864ce7fa1100d223c3fb38a773d46f68249516150724d2f364"
+    },
+    {
+      "name": "Pokemon_Mercury_Redux_PrePhase3_ERImport_Batch3F_CUMULATIVE_SOURCE.tar.zst",
+      "status": "HISTORICAL_REFERENCE_ONLY",
+      "reportedSha256": "ce90a706b0bb1a8cf4015cbafd83470295bbee6dc4ef67a6027259c3ef5ac0a3"
+    },
+    {
+      "name": "Pokemon_Mercury_Redux_ITEM_AUDIT_I6_CUMULATIVE_SOURCE_2026-09-08.tar.zst",
+      "status": "HISTORICAL_REFERENCE_ONLY"
+    },
+    {
+      "name": "Original Aug 28 roster approval and Sept 14 payload source",
+      "status": "PARTIAL_GITHUB_RECOVERY",
+      "note": "Recovered GitHub evidence indexed; original user save/export bytes not established."
+    },
+    {
+      "name": "Historical sprite decisions, donor archives and permissions",
+      "status": "PARTIAL_GITHUB_RECOVERY",
+      "note": "Do not infer complete archive/permission or binary QA."
+    }
+  ],
+  "privateBackupVerified": false,
+  "freshChatRecoveryTest": false,
+  "certifiedProjects": []
+}

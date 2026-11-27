@@ -1,0 +1,28 @@
+{
+  "schema": "mercury-deletion-safety-v1",
+  "default": "HOLD",
+  "criteria": [
+    "Enumerate every chat, project instruction and attachment with an explicit project name or ID.",
+    "Preserve original authorized raw bytes with SHA-256, size and destination; retain historical provenance.",
+    "Verify newest owner decisions and artwork approvals against original records; resolve or record conflicts without guessing.",
+    "Verify every source repository checkpoint and all protected blobs.",
+    "Create and verify independent private backup; restore and compare hashes.",
+    "Conduct fresh-chat recovery test without relying on old-project context.",
+    "Review remaining inaccessible/unique sources; zero unresolved deletion blockers.",
+    "Explicit user sign-off per named project; never delete automatically."
+  ],
+  "certificate": {
+    "project": null,
+    "inventoryComplete": false,
+    "uniqueSourcesUnrecovered": null,
+    "privateBackupVerified": false,
+    "freshChatRecoveryPassed": false,
+    "ownerSignoff": false,
+    "result": "HOLD"
+  },
+  "rules": [
+    "Unknown or unverified means HOLD, never PASS.",
+    "No public uploads of private conversation exports, keys, personal data or unauthorized donor assets.",
+    "No project deletion performed by this release."
+  ]
+}

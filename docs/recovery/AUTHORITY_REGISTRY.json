@@ -1,0 +1,1603 @@
+{
+  "schema": "mercury-authority-registry-v1",
+  "date": "2026-11-27",
+  "status": "INDEX_ONLY_NOT_NEW_DESIGN_AUTHORITY",
+  "precedence": [
+    "Newest explicit owner-approved decision applicable to the same scope; inspect original record.",
+    "Protected R4 master and encounters plus R5 approved overlays; never replace original blobs.",
+    "Latest verified native source or sprite approval for its own scope; implementation and permission are independent gates.",
+    "Historical sources are evidence, not automatic overrides. Conflicts remain on hold."
+  ],
+  "repositories": [
+    {
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "branch": "qa/unified-boss-integration-master-20261127",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "main": "faa7cb4016d8030fb4661b49114352d79cac7944",
+      "scope": "design and boss authority"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "branch": "qa/final-sprite-usability-20261124",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "main": "f15c4671bf7afb15450fc7801bde17aefcdc4f7e",
+      "scope": "sprite and roster evidence"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "branch": "qa/full-ability-innate-reconciliation-20261125",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "main": "5525e961a1fb98c62bd53bc4a27b0276a39f6719",
+      "scope": "native implementation evidence"
+    }
+  ],
+  "protected": [
+    {
+      "path": "qa/unified-boss-integration/MASTER_R4_OWNER_APPROVED.json",
+      "blob": "41009eeb91124fcae5328de083d197513d83c8a3",
+      "bytes": 82369,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_OWNER_APPROVED.json",
+      "blob": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+      "bytes": 626615,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13"
+    },
+    {
+      "path": "qa/unified-boss-integration/CONSOLIDATED_MOVE_AUTHORITY_R5.json",
+      "blob": "b8be09a61058e5e7aea105832f8cebffa62439ef",
+      "bytes": 154155,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13"
+    },
+    {
+      "path": "qa/unified-boss-integration/IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+      "blob": "f2ebda543bb1b2796daf66fce34aaeaff5af8872",
+      "bytes": 121231,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13"
+    }
+  ],
+  "verifiedCounts": {
+    "encounters": 39,
+    "slots": 204,
+    "moves": 816,
+    "training": 204,
+    "decisionFileIndex": 29
+  },
+  "dex": [
+    {
+      "path": "SPRITE_REVIEW_HANDOFF_2026-10-23.md",
+      "blob": "b366a5cd2f9482b99feccad5546048521973f9aa",
+      "bytes": 3351,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "SPRITE_ROSTER_HANDOFF_2026-10-23.md",
+      "blob": "546efd97bdd2bd96ac22292d86b0c94854c73260",
+      "bytes": 19725,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/ability-duplicate-approvals.json",
+      "blob": "1c61def123b0cfbcec8ea90e7eb8fdccf76fd623",
+      "bytes": 10993,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/ability-duplicate-final-resolutions.json",
+      "blob": "19c989a950549f143493adc974fb04a4fa74d963",
+      "bytes": 2636,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/mercury-original-abilities.json",
+      "blob": "603e7b03cc6118d4f132f4dbdb4c722e85339882",
+      "bytes": 10835,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/completion_overlay_r8.json.gz.b64",
+      "blob": "e68f6dedd897406f3368d17c17241335a966d11a",
+      "bytes": 39313,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/design_completion_118.json.gz.b64",
+      "blob": "a8647c5b01d5296e2904df1206865db6d4ce7b32",
+      "bytes": 56136,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/index.json",
+      "blob": "26249ce5c2a90aa3846bb529e2f61070ebe4fce3",
+      "bytes": 2219,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/overlay_01.json.gz.b64",
+      "blob": "18d4ad041d23dd3bc78f4f5de1565a8c01801966",
+      "bytes": 10011,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/reports/open_118_completion_r8.tsv",
+      "blob": "6d61389f8372bd63f34b20b6848ab79060f263bd",
+      "bytes": 29702,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/review_overlay_r7.json.gz.b64",
+      "blob": "352966614352863a7f48c75fa32147ff6c4f5bc8",
+      "bytes": 15244,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_00.json.gz.b64",
+      "blob": "62f6d503e9c27390532fcf8da10a2afd1b549207",
+      "bytes": 47468,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_01.json.gz.b64",
+      "blob": "fa22da6d6e596200da59c18ceb153566a45b00ac",
+      "bytes": 51728,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_02.json.gz.b64",
+      "blob": "a76bdb0679d49a90e951501b3bdf92c7fbf11d9e",
+      "bytes": 51132,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_03.json.gz.b64",
+      "blob": "a4e429a057ca3c4d50c3daea5a896c05e8fc6222",
+      "bytes": 49560,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_04.json.gz.b64",
+      "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+      "bytes": 51040,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_05.json.gz.b64",
+      "blob": "62de6c0e33595341d010717e75d42ad86f94d261",
+      "bytes": 47836,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_06.json.gz.b64",
+      "blob": "d4ee60d6632d23e7cd392ea20e794daca47d4d30",
+      "bytes": 48680,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_07.json.gz.b64",
+      "blob": "826df219fa7b15953ef59c6fa491fa17ffa3f26e",
+      "bytes": 52640,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_08.json.gz.b64",
+      "blob": "d339d9936e76dbf555928ab7cf7f8abb9f14415b",
+      "bytes": 49440,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_09.json.gz.b64",
+      "blob": "85e47d9350478ff339734c7d7f40b4156236571e",
+      "bytes": 52012,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_10.json.gz.b64",
+      "blob": "56f90e22fa41bb46fbcb01c45d7cf5db96c41bfe",
+      "bytes": 57536,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_11.json.gz.b64",
+      "blob": "42a5a4528f6e260911c74a8568aee6c6cdca23c3",
+      "bytes": 54340,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_12.json.gz.b64",
+      "blob": "aa60d5c4cc5225a215df88f1a3872b7db065170a",
+      "bytes": 54608,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_13.json.gz.b64",
+      "blob": "414d0c5a3a97b51499ca085e4d327895a845d484",
+      "bytes": 48360,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_14.json.gz.b64",
+      "blob": "672228bea4e16082fadb0c4aa1a9e0af874cd4ea",
+      "bytes": 59432,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_15.json.gz.b64",
+      "blob": "aa2961513232a76534b4b91f0eb331be7dc65cb6",
+      "bytes": 73880,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/shard_16.json.gz.b64",
+      "blob": "35e346deb2aeb8c6631718d337bd22e742de5f1a",
+      "bytes": 1916,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_00.json.gz.b64",
+      "blob": "fedc871d204c800e69e8f2aa2ec23afc226d9d2a",
+      "bytes": 21784,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_01.json.gz.b64",
+      "blob": "d0444cc96198f65fd72f71c52eb6b27f8f93e6f0",
+      "bytes": 22040,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_02.json.gz.b64",
+      "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+      "bytes": 23248,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_03.json.gz.b64",
+      "blob": "22a1d57c7e17d8464d80b6ec32046ea16ee6e3d2",
+      "bytes": 19860,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_04.json.gz.b64",
+      "blob": "bc88ee755bafb16637803a63df885d5326e5923f",
+      "bytes": 24192,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_05.json.gz.b64",
+      "blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+      "bytes": 22924,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_06.json.gz.b64",
+      "blob": "5d03ba7ab6cd2232a3db235f896657f5be4cf4f5",
+      "bytes": 22984,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_07.json.gz.b64",
+      "blob": "59aa98bcafe4fecb715d571af979bafbc0b1bc9f",
+      "bytes": 18180,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_08.json.gz.b64",
+      "blob": "55c726b3f9589babdfefcf4e10bca9a4fb8c1ffe",
+      "bytes": 17380,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/source_overlay_09.json.gz.b64",
+      "blob": "b3c7e013c0465ee984d437f9faecda65381860b1",
+      "bytes": 24916,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "data/pokedex/sprite_completion_r8.json.gz.b64",
+      "blob": "0cd36a0160fae30f78b0efa05130b65f1d1efb6c",
+      "bytes": 1808,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/BERTHA_ACE_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "66419fe168cc30bf24a8c814a0b46ca851a4a6a0",
+      "bytes": 3027,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/BERTHA_ALL_DIFFICULTIES_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "231824a2ef62d3d1384409eb3c2412c21bd0a2bc",
+      "bytes": 5165,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/BERTHA_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "1cd9e690b62eb9c0ca2ffc58dce54430b68f55ab",
+      "bytes": 2932,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_ACE_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "e2601123d501e16b7bb8580c8c1e3e1a56ee8300",
+      "bytes": 3767,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_ALL_DIFFICULTIES_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "d99b5769271365aa1a9425906bf9690f308f68ed",
+      "bytes": 7647,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_AURA_MASTERY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "2ea0d9d523b4efd5bbe58e9c2aba530e6861fe80",
+      "bytes": 3824,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_CURSED_SOULS_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "78d6081e7e721c46dd25eb508b082aaeadaec016",
+      "bytes": 2690,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_GARDEN_OF_THORNS_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "dc7f2e99d84a90d9ce68989b9228ed2f4ae7d548",
+      "bytes": 3369,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_HEAVENLY_BLESSING_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "baca3b07ab60a2c3e90ae5cbae50a0593ed81d8f",
+      "bytes": 3683,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_MEGA_MILOTIC_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "e4f1ac4a03d1203fd51c8c7aa37ef17df4dce250",
+      "bytes": 5136,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_RELENTLESS_ASSAULT_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "a78ac0192694545baeaf39234fcd54afef0668c5",
+      "bytes": 2470,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_SACRED_SANCTUARY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "cc9538247d1603676b485627fb61bcdb5e76c59b",
+      "bytes": 3215,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_SIX_TRIALS_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "63c61c7dddfabf6a4153ef5fc61a1266687ae294",
+      "bytes": 7342,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/CYNTHIA_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "f4a73d2d8beaa09ebc82c99aa90fdb6004a7b6ea",
+      "bytes": 3903,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/DELTA_DESERT_SCARAB_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "b1018007bedd6e05666756ad201104c19f43b96f",
+      "bytes": 2418,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_ACE_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "d5a1ae4f3d89764848810f86d20b597624510fbb",
+      "bytes": 3048,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_ALL_DIFFICULTIES_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "f2e8c0f40cf0c15357e4a6024771071a162e84ad",
+      "bytes": 6009,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3",
+      "bytes": 5006,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_MOLTEN_FLOOR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "c7a314dd650c6196232d5bb2f16ddd1f173feec0",
+      "bytes": 1741,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_THERMAL_TURBULENCE_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "895498f274b621b870a3d2497953c4bf801b366c",
+      "bytes": 2857,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLINT_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "741dd0c9d43d0408a287bfbf48ff42f189109bd2",
+      "bytes": 2968,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/FLYGON_ROUTE_2_ROSTER_HANDOFF_2026-11-09.md",
+      "blob": "b8e53608cf8365cca609c76eb8dce49ecb10528f",
+      "bytes": 2369,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/GYAREVELRY_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c",
+      "bytes": 4351,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCARIO_COMBAT_SPECIALIST_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "20406887c121f413b39f25d3a5c53ce758c23c2a",
+      "bytes": 2065,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCARIO_STRIKER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "63e012b0b8f676e2e5d851002dbc2117957ad919",
+      "bytes": 2506,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_ACE_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "be707554399d4673a87885e93e43ab637bab5e05",
+      "bytes": 3411,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_ALL_DIFFICULTIES_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "5f2ed1c13432ae251153e4c1a55623c6f0909467",
+      "bytes": 7246,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_DIMENSIONAL_COLLAPSE_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "0eae244fd1b35b9b016bced26ea4af6e566a7403",
+      "bytes": 2715,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_MEGA_BRONZONG_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "01018d68b9628c8c8b5d6570fa4cdf6be21ac82f",
+      "bytes": 2958,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_PREMONITION_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "8aaf8f80d5fc5268e75fa3e30f152b64ecfd7365",
+      "bytes": 2697,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/LUCIAN_TRAINER_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "304055c09117f6d6b308942ef5c9ccde14a6abae",
+      "bytes": 3141,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/MERCURY_SPRITE_REVIEW_HANDOFF_2026-10-23.md",
+      "blob": "326b78f1a895aa55333d297dbde3b953d0dc0ba0",
+      "bytes": 19236,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/MERRYKARP_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "c117f9309b6734eac9009cc606a6d76fb88ba5c4",
+      "bytes": 2598,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/SOPRANICE_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "5f14d6b2d23c4e6c739fbdc2825e5837e539e5be",
+      "bytes": 5096,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "docs/SPRITE_NATIVE_DS4BPP_HANDOFF_2026-11-09.md",
+      "blob": "e0a757f93bb84a8867521c06b8784ad354ff4323",
+      "bytes": 1323,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ABILITY_RECONCILIATION_R2.json",
+      "blob": "44288ed46646d1fb1f63719a68ec4c0d7144b31d",
+      "bytes": 237335,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ARTWORK_BINARY_EVIDENCE_R3_A.json",
+      "blob": "ae0b612e9c38272eb23e676042e7116c6637580e",
+      "bytes": 5696,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ARTWORK_BINARY_EVIDENCE_R3_B.json",
+      "blob": "99bf884eb29bb5eb1326c8f612288224672228b8",
+      "bytes": 6370,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ARTWORK_PIXEL_EVIDENCE_R6.json",
+      "blob": "da38dcb1840053a1e9d088cfcee7e482d2f773b2",
+      "bytes": 7268,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ARTWORK_QUARTET_PALETTE_EVIDENCE_R6.json",
+      "blob": "8559f3752780d6f365649538e1778518247aeb20",
+      "bytes": 10274,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ARTWORK_RESOURCE_RECONCILIATION_R5.json",
+      "blob": "3a38830ef36fd60abead0ce15f3a40f49b80300c",
+      "bytes": 9379,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/BASCULEGION_OWNER_APPROVED_R3_D03.json",
+      "blob": "2a239137f6899dd0de608df185b001170a3012fb",
+      "bytes": 6602,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/COMPATIBILITY_EVIDENCE_R2.json",
+      "blob": "576ee0abef24036bd7fd03e9b58c1973b8e46954",
+      "bytes": 727750,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/CONSOLIDATED_MOVE_AUTHORITY_R5.json",
+      "blob": "b8be09a61058e5e7aea105832f8cebffa62439ef",
+      "bytes": 154155,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/CUSTOM_LEARNSET_EVIDENCE_R3.json",
+      "blob": "9b1584d30d78122d03f45189f0250e3a9418b617",
+      "bytes": 30639,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_ALIAS_EVIDENCE_R2_A.json",
+      "blob": "c84f25db0991de0862d6ab4e3049df0fc6f4e496",
+      "bytes": 32689,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_ALIAS_EVIDENCE_R2_B.json",
+      "blob": "e4800900468a43e0aba53cab4700b06fac0a3cb8",
+      "bytes": 69788,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_BASE_EVIDENCE_R2_A.json",
+      "blob": "808a765e8b54ab2819e07a11d372d74858d9ec0b",
+      "bytes": 160750,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_BASE_EVIDENCE_R2_B.json",
+      "blob": "7e17ecdd81770eef100af68ce2b19bbb01e30007",
+      "bytes": 61672,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_OVERLAY_EVIDENCE_R2_A.json",
+      "blob": "56d6ae1c7d0a39debccb8e5f8723f86af996ad6a",
+      "bytes": 85051,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/DEX_OVERLAY_EVIDENCE_R2_B.json",
+      "blob": "adb7aa0608eb0edf9021729a8d662cd1b171eebc",
+      "bytes": 50802,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R3_OWNER_APPROVED.json",
+      "blob": "9f181979834c5332e9fa1f72cf4cb27d75a80d40",
+      "bytes": 336896,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_D01_OWNER_APPROVED.json",
+      "blob": "dae8eedd0d7e4564a9e0656ece01af03a07ad6ef",
+      "bytes": 345070,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_D02_OWNER_APPROVED.json",
+      "blob": "780c10d74ab4a13515ee1f0650bbb1578ccb0d09",
+      "bytes": 352627,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_D03_OWNER_APPROVED.json",
+      "blob": "908390c4b2a8621d3e9e1fa9b300246a88bd0170",
+      "bytes": 361748,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_D04_OWNER_APPROVED.json",
+      "blob": "95632343a005fb89a12c38bf6ff610aa3b9d837c",
+      "bytes": 364396,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_D05_OWNER_APPROVED.json",
+      "blob": "008b2e1d90804a60e26898032268f50e883911b4",
+      "bytes": 394937,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_OWNER_APPROVED.json",
+      "blob": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+      "bytes": 626615,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ENCOUNTER_COMPLETION_AUDIT_R4.json",
+      "blob": "5ffc2fc577cad256209eb07a63504fbea635b61e",
+      "bytes": 118457,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/FIELD_CONTRACTS_R2.json",
+      "blob": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+      "bytes": 48444,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/FORM_RESOURCE_EVIDENCE_R3.json",
+      "blob": "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+      "bytes": 86976,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/GARDENIA_OWNER_APPROVED_R3_D04.json",
+      "blob": "c79c328a93e82a88d3231052132d68ccfb76ee06",
+      "bytes": 9401,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/GBA_MIGRATION_EVIDENCE_R3.json",
+      "blob": "6f27c0297aec5a540f317ec0ff9ae272fcb2ee5d",
+      "bytes": 287685,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/GYAREVELRY_DANCER_NATIVE_GATE_EVIDENCE_R6.json",
+      "blob": "9bd7e8acf4a6aa770b3116b250f8d85ed66457df",
+      "bytes": 4809,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/GYM_AUTHORITY_R1.json",
+      "blob": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+      "bytes": 201451,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/HISTORICAL_AUTHORITY_SUPPLEMENT_R5.json",
+      "blob": "a7c5ee7fe7743302b05856df49b6c99f663b5bb7",
+      "bytes": 13456,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/HISTORICAL_MEGA_ASSET_BINDING_BYTES_R6.json",
+      "blob": "4e3f1f43a48ee8c42361f322dd9eaadc58c0fff0",
+      "bytes": 9390,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/HISTORICAL_RESOLUTION_EVIDENCE_R5_02.json",
+      "blob": "7dfd9aeea50cbcd9b46339bd00a72898286c89b9",
+      "bytes": 39481,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+      "blob": "18eb4c7e0e429850db84af0d741b700555aeced8",
+      "bytes": 29092,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+      "blob": "c3cffa5709aee340f53e23745ad18ba0883b97c7",
+      "bytes": 32359,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+      "blob": "1d200a2ac3e6dc9a482406da31b3955edd958181",
+      "bytes": 8213,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+      "blob": "f2ebda543bb1b2796daf66fce34aaeaff5af8872",
+      "bytes": 121231,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/IV_EV_TRAINING_PROPOSED_R4_D06.json",
+      "blob": "a9ecd0a0582a2c276215ed8e3597794b1ba40bb9",
+      "bytes": 214170,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "proposal; not approval"
+    },
+    {
+      "path": "qa/unified-boss-integration/LEAGUE_AUTHORITY_R1.json",
+      "blob": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+      "bytes": 173292,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MASTER_R1.json",
+      "blob": "21ba0574e75ec2fa8e1e5f972cd15467b14cbd43",
+      "bytes": 1657,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MASTER_R2.json",
+      "blob": "9ef00ca3355cbf3417a0fe7c2dc96281362ac883",
+      "bytes": 7472,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MASTER_R3.json",
+      "blob": "0dfb467c7107171959335a27c75c81072b8bf046",
+      "bytes": 5437,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MASTER_R3_OWNER_APPROVED.json",
+      "blob": "8b3001a34989e6f49039feeeef010f56d0f6c070",
+      "bytes": 41977,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MASTER_R4_OWNER_APPROVED.json",
+      "blob": "41009eeb91124fcae5328de083d197513d83c8a3",
+      "bytes": 82369,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MEGA_DS_DONOR_ROUTE_GAPS_R6.json",
+      "blob": "821be15c2f90833e4dbaf0652b6bf2b77a844791",
+      "bytes": 10639,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+      "blob": "4fabc93929b4268c92cc83640b59796c902a77a3",
+      "bytes": 18226,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+      "blob": "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+      "bytes": 14709,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+      "blob": "94ac9e16eedd3caee83122d490773612cd749df6",
+      "bytes": 12541,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MIMIKYU_OWNER_APPROVED_R3_D02.json",
+      "blob": "50f9222f3784bb207b2c8e752a754839e441c346",
+      "bytes": 7047,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+      "blob": "4ce25e1a2872577b93543674439c9780618cb723",
+      "bytes": 5987,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/MOVE_EVIDENCE_RECOVERY_R5.json",
+      "blob": "b791fa44d14f81e6e075c3c17e0f73bf540337cc",
+      "bytes": 31485,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/NATIVE_ENGINE_HANDOFF_R5.json",
+      "blob": "c62903513f5a73f1d8ce0f2bb40a43d4b9b208e6",
+      "bytes": 3812,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/NATIVE_INTEGRATION_MANIFEST_R5.json",
+      "blob": "183e543f80845f12c7bdd8ed1cff0edbd0c5bfa6",
+      "bytes": 658526,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/NATIVE_PREPARATION_CHECKPOINT_R5.json",
+      "blob": "8743bbea0b325c9566229520a039adb6a1292c99",
+      "bytes": 2622,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+      "blob": "1dc61ca6068944b1b599a1968d38a566f40683f3",
+      "bytes": 32178,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/NATURE_ASSIGNMENTS_PROPOSED_R4_D05.json",
+      "blob": "75715b73f8d84b0efc51c22ca12695b93162d253",
+      "bytes": 57931,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "proposal; not approval"
+    },
+    {
+      "path": "qa/unified-boss-integration/OFFLINE_QA_CONTRACT_R5.json",
+      "blob": "b1613be6075d53d47baaaf40847a3ee15cc31f57",
+      "bytes": 1724,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D01_TORTEMPLE.json",
+      "blob": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+      "bytes": 2672,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D02_MEGA_MAGMORTAR.json",
+      "blob": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+      "bytes": 3229,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D03_NACLI_SALT_CURE.json",
+      "blob": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+      "bytes": 3630,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D04_ROSERADE_SLUDGE.json",
+      "blob": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+      "bytes": 3985,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D05_TURTWIG_GROTLE_ROCK_TOMB.json",
+      "blob": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+      "bytes": 4176,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D06_HISUIAN_VOLTORB_SHOCK_WAVE.json",
+      "blob": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+      "bytes": 3476,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D07_HAUNTER_SLUDGE.json",
+      "blob": "f9476e5c925727bd535a2dd3590419fabb84d947",
+      "bytes": 3628,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D08_FLOATZEL_DRAIN_PUNCH.json",
+      "blob": "cfb3390882a90216f9cc242a052ffb53442e24d3",
+      "bytes": 4434,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D09_BASCULEGION_SHADOW_CLAW.json",
+      "blob": "5f43a2a6f4118a75cecd2b15db29345438539649",
+      "bytes": 4067,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D10_YANMEGA_DRAGON_PULSE_BOOMBURST.json",
+      "blob": "3cfe74a02d2ce5c5efd20d8ffb83d5b90afe2120",
+      "bytes": 6362,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D11_WHISCASH_YAWN.json",
+      "blob": "afa05abb587f2b94ed048de9daa8127299081cef",
+      "bytes": 4465,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D12_ESPEON_AURA_SPHERE.json",
+      "blob": "5e743d7fd3a9050a4da28f9f652202225eeab30b",
+      "bytes": 3954,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D13_MILOTIC_MOONBLAST_CALM_MIND.json",
+      "blob": "f5b90187e3f2224b8396d24737634a028b587b70",
+      "bytes": 6835,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_R5_D14_GARCHOMP_FANGS.json",
+      "blob": "f432236b181b7685bfe34a9b1cd15a77657e9595",
+      "bytes": 7580,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3.json",
+      "blob": "4115c656f9cb76aa726afb2e26e16bd49ea783ec",
+      "bytes": 62825,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D01.json",
+      "blob": "6e9cfdeb07f37639f964e334473ac95727130ea9",
+      "bytes": 64611,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D02.json",
+      "blob": "118e54f1cbb7e6e845d85f5a7e00c84a52b96fe6",
+      "bytes": 65403,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D03.json",
+      "blob": "43c10298f360558e3c92a402fc52885e0f0c4108",
+      "bytes": 66897,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D04.json",
+      "blob": "81667708901bf13d398ab3b4cacad077fed6ec70",
+      "bytes": 68276,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D05.json",
+      "blob": "469b355dd5970a40805d4518383ec770e6d2c5dd",
+      "bytes": 70348,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D06.json",
+      "blob": "f1eb431da5d80449a88cd307c23e8d25963199a5",
+      "bytes": 73770,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D07.json",
+      "blob": "152e56749a63fe54646496fab8ff55ab4d4b9869",
+      "bytes": 75889,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D08.json",
+      "blob": "e69edbca6f39b902518fb45448e3c7ccf6551f0d",
+      "bytes": 80716,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R3_D09.json",
+      "blob": "6e7e29a1ab2f8147e5cad15bfa68bde435d2c6cf",
+      "bytes": 83809,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4.json",
+      "blob": "2421f1a952d2c8e303409520e09c01d0b8845fc1",
+      "bytes": 78228,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D01.json",
+      "blob": "d482f038d404d7d3fa50b8e12ed068c62ebbd6c7",
+      "bytes": 88923,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D02.json",
+      "blob": "1bac576ae1b60bf367577f22905e9997befa487b",
+      "bytes": 97926,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D03.json",
+      "blob": "feae541b003ab455be46744411fb09d2955af3ec",
+      "bytes": 108461,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D04.json",
+      "blob": "f4237093a66803cf0a8885ff1da6575a740b32d1",
+      "bytes": 112123,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D05.json",
+      "blob": "0e72b52a86f2564bfd9a1244aee843f7e7933caf",
+      "bytes": 148212,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D05_PROPOSAL.json",
+      "blob": "0503ca1121e305b3dbd3abaff63ef3790aa49641",
+      "bytes": 112977,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "proposal; not approval"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D06.json",
+      "blob": "53bcde47185bfc7ce69a0d760d024bb70203fd0d",
+      "bytes": 289713,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_DECISION_REVIEW_R4_D06_PROPOSAL.json",
+      "blob": "a4b9f0fbe347a260766cfbf98ea0f61371fa1c86",
+      "bytes": 149453,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "proposal; not approval"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_REVIEW_CHECKPOINT.json",
+      "blob": "49f0ba50d4ab57ed1fd91afec67ffb30777d0f78",
+      "bytes": 1439,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/OWNER_REVIEW_CHECKPOINT_R4.json",
+      "blob": "1011bebc0c17e08cda6c8986ef61028a3d870f88",
+      "bytes": 1867,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+      "blob": "28eb95e3bcb40263d28633112208341ef5b45d43",
+      "bytes": 29237,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+      "blob": "443aa9e1824890a37fc7b9c861974e5a5b9cd298",
+      "bytes": 4387,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ROSERADE_OWNER_APPROVED_R3_D01.json",
+      "blob": "fb3de3420f266a3cf38221ea62b828f2a99b59ee",
+      "bytes": 18313,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ROTOM_DS_ACQUISITION_EVIDENCE_R6.json",
+      "blob": "2b073cecdb1b85f977152973ab4231b8b471110f",
+      "bytes": 4583,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ROTOM_DS_DONOR_ROUTE_R6.json",
+      "blob": "58d31f59dc4d761e01f0d8ca07fe515c0da0bcef",
+      "bytes": 3000,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/ROTOM_FORM_MOVE_EVIDENCE_R5.json",
+      "blob": "927bcf183d325a0fe58ab488d79cc397ec0fba27",
+      "bytes": 7762,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/SIGNATURE_ABILITY_SOURCE_HOOKS_R6.json",
+      "blob": "d90e1ef3383fd0287152e70524ed893f6a5393ce",
+      "bytes": 6772,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/STAGE20_EXTRACTED_ARTWORK_EVIDENCE_R6.json",
+      "blob": "d1fca96b8d11ebf4ed9847ff98ef5c75fe61f7d7",
+      "bytes": 28948,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/SUPPLEMENTAL_EVIDENCE_R2.json",
+      "blob": "d670837ba1dab17e367b88a95bf5c7ee09ca13b2",
+      "bytes": 43464,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/decode_dex_gzip_r2.js",
+      "blob": "5ec9640182303c13056db5520f61c9daa17d097e",
+      "bytes": 2437,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    },
+    {
+      "path": "qa/unified-boss-integration/verify_artwork_bytes_r3.js",
+      "blob": "3144d0963eeb895ddc28be0d0d7c887f51d577e6",
+      "bytes": 1822,
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "f301bcffea0050c33ee42b4ca60523f8e6c5bd13",
+      "scope": "source locator; interpret status in original"
+    }
+  ],
+  "cross": [
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/DEFINITIVE_ROSTER_EVIDENCE_V2.json",
+      "blob": "3f9b682ff99874af8cee409364511789c6e3026b",
+      "scope": "historical roster evidence",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/HISTORICAL_574_ROSTER_RECONCILED.tsv",
+      "blob": "61d36e9bdbadc762088a6be3a6aae6cd3401a094",
+      "scope": "historical roster reconciliation",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/HISTORICAL_FORM_AND_CUSTOM_AUTHORITY.json",
+      "blob": "6f4d3d7847aff98ded562da0a00b745c0dd54ef8",
+      "scope": "form and custom authority",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/OCT02_PLACEMENT_EXPORT_RECOVERED.json",
+      "blob": "b53469c429885e500a67d56134cfad50fe3f2a08",
+      "scope": "placement export",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/REV6_MEMBERSHIP_AUTHORITY_RECOVERED.json",
+      "blob": "af0650803e8e521cc560074f022fa7d1f5c2dd53",
+      "scope": "September membership recovery",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/RESTRICTED_468_HISTORICAL_SPRITE_QUEUE.tsv",
+      "blob": "f241d964efe53bfddf4f58a6ac65ac35e722a105",
+      "scope": "restricted historical queue",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/definitive-roster-lock/UNMATCHED_237_PLACEMENT_RECONCILIATION.tsv",
+      "blob": "24431a72780ad586c1341da54af12fa750196ecd",
+      "scope": "unmatched records; not implicit approvals",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/final-roster-consolidation/CONSOLIDATED_REGISTRY.json",
+      "blob": "ef32f2ae2fbb2d11121c5a9ceec659b3aec7588b",
+      "scope": "consolidated registry",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/accepted-sprite-master-reconciliation/ACCEPTED_SPRITE_EVIDENCE_2026-11-13.json",
+      "blob": "32c3a688aab9739db43f107b782005496ddc6462",
+      "scope": "accepted sprite evidence",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "qa/final-sprite-usability/USABILITY_GATE.json",
+      "blob": "94b3a58b8d51d4c579001c6ffc1914d1b5a10c10",
+      "scope": "sprite technical usability gate",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "ASSET_VAULT/SOURCE_REGISTRY.csv",
+      "blob": "69014bc8a4cf2f1ac6e22e9e2ec436b6d6f43279",
+      "scope": "source provenance, not blanket redistribution permission",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RESUME_RELEASE11.json",
+      "blob": "e34112f5079b10fd78e5defc0839d7d1c954e1cc",
+      "scope": "native recovery checkpoint",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RELEASE3_SEALED_SOURCE_RECOVERY.json",
+      "blob": "54c413c9584997a26f51d4539e94c80e260c552b",
+      "scope": "source recovery evidence",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/approval/mr10-93-mechanics-data.json",
+      "blob": "822ed450fba8517f3c6bf8efb0c945b667dad311",
+      "scope": "historical mechanics review",
+      "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    }
+  ]
+}
