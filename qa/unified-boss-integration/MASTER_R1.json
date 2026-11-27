@@ -1,0 +1,63 @@
+{
+  "schema": "mercury-unified-boss-integration-master-v1",
+  "release": 1,
+  "status": "39_DESIGN_ENCOUNTERS_CONSOLIDATED_NATIVE_BLOCKED",
+  "pins": {
+    "Sprites": "2fcacd650b7edcbf394ca2bbb3610a304520dd09",
+    "platinum-modern-ds": "71700b1a28212fee2c6f535520e878212d83073d",
+    "Mercury-redux-dex": "8967c1a4ed1c2e470e83a20001aa70171849f428"
+  },
+  "parts": [
+    {
+      "path": "GYM_AUTHORITY_R1.json",
+      "encounters": 24,
+      "slots": 114
+    },
+    {
+      "path": "LEAGUE_AUTHORITY_R1.json",
+      "encounters": 15,
+      "slots": 90
+    }
+  ],
+  "totals": {
+    "bosses": 13,
+    "encounters": 39,
+    "slots": 204
+  },
+  "caps": [
+    17,
+    22,
+    30,
+    36,
+    42,
+    49,
+    53,
+    60,
+    65,
+    67,
+    69,
+    71,
+    75
+  ],
+  "qa": {
+    "structural": "PASS for count, levels 1-100, four moves, three tiers and shared cap per boss; NPC Roserade 25 vs player cap 22 preserved",
+    "native": "NOT_RUN",
+    "productionAllowed": false
+  },
+  "unresolved": [
+    "Native species and move IDs and all compatibility/resource checks",
+    "Unspecified primary/nature/innate/EV/IV values; no inference",
+    "Exact League duration table",
+    "Volkner historical blank overlay and Byron provisional Copperajah",
+    "Delta Flygon unapproved artwork, Gyarevelry accepted art unlinked, Aaron exact Stage20 R4 binaries",
+    "Recover individual field and species authority references not embedded in R1; source docs remain intact"
+  ],
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "actionsRequested": false,
+    "artApprovalsChanged": false,
+    "purchases": false
+  }
+}
