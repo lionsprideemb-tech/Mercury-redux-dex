@@ -1,0 +1,118 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D04",
+  "date": "2026-11-27",
+  "parent": "7f2a2afebb4b8c18a2be1acb2a5b81850d49b3e7",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent regular Roserade species-wide level-1 Sludge addition with standard Move Reminder access",
+  "species": "Roserade",
+  "learnsetAdditions": [
+    {
+      "move": "Sludge",
+      "level": 1,
+      "method": "level_up",
+      "moveReminder": "standard existing Mercury rules",
+      "playerAccessible": true,
+      "bossExclusive": false
+    }
+  ],
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sBudewLevelUpLearnset",
+      "sRoseliaLevelUpLearnset",
+      "sRoseradeLevelUpLearnset"
+    ],
+    "finding": "Sludge absent from all three checked historical arrays; regular Roserade uses level-1 entries. New owner-approved access, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 3,
+      "level": 25,
+      "item": "Oran Berry",
+      "moves": [
+        "Magical Leaf",
+        "Sludge",
+        "Stun Spore",
+        "Mega Drain"
+      ],
+      "species": "Roserade",
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "level": 25,
+      "item": "Sitrus Berry",
+      "moves": [
+        "Magical Leaf",
+        "Sludge",
+        "Stun Spore",
+        "Weather Ball"
+      ],
+      "species": "Roserade",
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "allSixGardeniaAndCynthiaRoseradeEncountersUnchanged": true,
+    "budewUnchanged": true,
+    "roseliaUnchanged": true,
+    "megaRoseradeUnchanged": true,
+    "allOtherLearnsetsUnchanged": true,
+    "statsAbilitiesArtworkUnchanged": true,
+    "primaryOptions": [
+      "Natural Cure",
+      "Technician",
+      "Poison Point"
+    ],
+    "innates": [
+      "Venomous Bloom",
+      "Merciless",
+      "Flower Veil"
+    ]
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 779,
+    "newOwnerSupportedAssignments": 2,
+    "totalSupportedAssignments": 781,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 35,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native regular Roserade and Sludge symbols without reusing GBA IDs",
+      "Verify level-1 entry and standard Move Reminder access on evolved Roserade without duplicate or altered existing entries",
+      "Verify no learnset edits to Budew, Roselia or Mega Roserade",
+      "Verify all six Gardenia and Cynthia encounters unchanged, including levels, items, moves, abilities, training and AI",
+      "Verify native Sludge type, category, damage, secondary effect, immunities and Venomous Bloom post-damage application, Merciless and innate toggle interactions under existing rules",
+      "Test Gardenia early-game difficulty balance without global move edits or unapproved nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
