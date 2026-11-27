@@ -1,0 +1,1088 @@
+{
+  "schema": "mercury-boss-owner-approved-primary-selections-v1",
+  "decisionId": "R4-D01",
+  "date": "2026-11-27",
+  "parent": "d25dd886cd451c869908498784aae8ab822a6d8a",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "9fa3d7e0a3d6c989f6b6f58be765189c003ca4b9",
+    "OWNER_DECISION_REVIEW_R4.json": "2421f1a952d2c8e303409520e09c01d0b8845fc1",
+    "ENCOUNTER_COMPLETION_AUDIT_R4.json": "5ffc2fc577cad256209eb07a63504fbea635b61e",
+    "ENCOUNTERS_R3_OWNER_APPROVED.json": "9f181979834c5332e9fa1f72cf4cb27d75a80d40"
+  },
+  "ownerAuthority": "Explicit owner approval of nine selected primary abilities in the 21 previously unselected boss encounter slots; no species-wide option changes.",
+  "selection": {
+    "Bastiodon": "Sturdy",
+    "Eelektross": "Levitate",
+    "Electivire": "Precise Fist",
+    "Kilowattrel": "Competitive",
+    "Magnezone": "Analytic",
+    "Mamoswine": "Thick Fat",
+    "Raichu": "Competitive",
+    "Rotom-Wash": "Levitate",
+    "Toxicroak": "Dry Skin"
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Toxicroak",
+      "previous": null,
+      "selectedPrimary": "Dry Skin",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Dry Skin",
+        "Anticipation",
+        "Poison Touch"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Toxicroak",
+      "previous": null,
+      "selectedPrimary": "Dry Skin",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Dry Skin",
+        "Anticipation",
+        "Poison Touch"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Toxicroak",
+      "previous": null,
+      "selectedPrimary": "Dry Skin",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Dry Skin",
+        "Anticipation",
+        "Poison Touch"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Bastiodon",
+      "previous": null,
+      "selectedPrimary": "Sturdy",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Sturdy",
+        "Soundproof",
+        "Filter"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Bastiodon",
+      "previous": null,
+      "selectedPrimary": "Sturdy",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Sturdy",
+        "Soundproof",
+        "Filter"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Bastiodon",
+      "previous": null,
+      "selectedPrimary": "Sturdy",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Sturdy",
+        "Soundproof",
+        "Filter"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Mamoswine",
+      "previous": null,
+      "selectedPrimary": "Thick Fat",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Thick Fat",
+        "Snow Cloak",
+        "Oblivious"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mamoswine",
+      "previous": null,
+      "selectedPrimary": "Thick Fat",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Thick Fat",
+        "Snow Cloak",
+        "Oblivious"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mamoswine",
+      "previous": null,
+      "selectedPrimary": "Thick Fat",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Thick Fat",
+        "Snow Cloak",
+        "Oblivious"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Raichu",
+      "previous": null,
+      "selectedPrimary": "Competitive",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Static",
+        "Lightning Rod",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "selectedPrimary": "Levitate",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Water Absorb",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "selectedPrimary": "Levitate",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Water Absorb",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "previous": null,
+      "selectedPrimary": "Levitate",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Water Absorb",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Electivire",
+      "previous": null,
+      "selectedPrimary": "Precise Fist",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Motor Drive",
+        "Iron Fist",
+        "Precise Fist"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Electivire",
+      "previous": null,
+      "selectedPrimary": "Precise Fist",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Motor Drive",
+        "Iron Fist",
+        "Precise Fist"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Electivire",
+      "previous": null,
+      "selectedPrimary": "Precise Fist",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Motor Drive",
+        "Iron Fist",
+        "Precise Fist"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Kilowattrel",
+      "previous": null,
+      "selectedPrimary": "Competitive",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Wind Power",
+        "Volt Absorb",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Kilowattrel",
+      "previous": null,
+      "selectedPrimary": "Competitive",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Wind Power",
+        "Volt Absorb",
+        "Competitive"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "previous": null,
+      "selectedPrimary": "Analytic",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Magnet Pull",
+        "Sturdy",
+        "Analytic"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "previous": null,
+      "selectedPrimary": "Analytic",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Magnet Pull",
+        "Sturdy",
+        "Analytic"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Eelektross",
+      "previous": null,
+      "selectedPrimary": "Levitate",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Motor Drive",
+        "Sheer Force"
+      ],
+      "nativeAvailability": "UNVERIFIED"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "species": "Toxicroak",
+      "recommendation": "Dry Skin",
+      "rationale": "Water immunity and recovery before Mega transition; preserve Toxic Technique afterward.",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Dry Skin",
+        "Anticipation",
+        "Poison Touch"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_TOXICROAK",
+          "name": "Toxicroak",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Anticipation",
+            "Dry Skin",
+            "Poison Touch"
+          ],
+          "innates": [
+            "Guts",
+            "Corrosion",
+            "Combat Spclst."
+          ],
+          "types": [
+            "Poison",
+            "Fighting"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Maylene",
+          "tier": "Trainer",
+          "slot": 4,
+          "moves": [
+            "Drain Punch",
+            "Poison Jab",
+            "Sucker Punch",
+            "Mud Shot"
+          ],
+          "item": "Toxicroakite",
+          "mega": {
+            "species": "Mega Toxicroak",
+            "primary": "Toxic Technique",
+            "innates": [
+              "Dry Skin",
+              "Iron Fist",
+              "Venomous Reflex"
+            ]
+          }
+        },
+        {
+          "boss": "Maylene",
+          "tier": "Ace Trainer",
+          "slot": 5,
+          "moves": [
+            "Drain Punch",
+            "Ice Punch",
+            "Sucker Punch",
+            "Bulldoze"
+          ],
+          "item": "Toxicroakite",
+          "mega": {
+            "species": "Mega Toxicroak",
+            "primary": "Toxic Technique",
+            "innates": [
+              "Dry Skin",
+              "Iron Fist",
+              "Venomous Reflex"
+            ]
+          }
+        },
+        {
+          "boss": "Maylene",
+          "tier": "Pro Trainer",
+          "slot": 6,
+          "moves": [
+            "Drain Punch",
+            "Ice Punch",
+            "Sucker Punch",
+            "Earthquake"
+          ],
+          "item": "Toxicroakite",
+          "mega": {
+            "species": "Mega Toxicroak",
+            "primary": "Toxic Technique",
+            "innates": [
+              "Dry Skin",
+              "Iron Fist",
+              "Venomous Reflex"
+            ]
+          }
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Bastiodon",
+      "recommendation": "Sturdy",
+      "rationale": "Survive a potential opening knockout before Mega Evolution; preserve Anchored Bastion afterward.",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Sturdy",
+        "Soundproof",
+        "Filter"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_BASTIODON",
+          "name": "Bastiodon",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Sturdy",
+            "Soundproof",
+            "Fossilized"
+          ],
+          "innates": [
+            "Clear Body",
+            "Battle Armor",
+            "Solid Rock"
+          ],
+          "types": [
+            "Rock",
+            "Steel"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "primaryOptions": [
+                "Sturdy",
+                "Soundproof"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Byron",
+          "tier": "Trainer",
+          "slot": 4,
+          "moves": [
+            "Heavy Slam",
+            "Rock Slide",
+            "Body Press",
+            "Iron Defense"
+          ],
+          "item": "Bastiodonite",
+          "mega": {
+            "species": "Mega Bastiodon",
+            "primary": "Anchored Bastion",
+            "innates": [
+              "Filter",
+              "Soundproof",
+              "Overcoat"
+            ]
+          }
+        },
+        {
+          "boss": "Byron",
+          "tier": "Ace Trainer",
+          "slot": 5,
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Metal Burst",
+            "Iron Defense"
+          ],
+          "item": "Bastiodonite",
+          "mega": {
+            "species": "Mega Bastiodon",
+            "primary": "Anchored Bastion",
+            "innates": [
+              "Filter",
+              "Soundproof",
+              "Overcoat"
+            ]
+          }
+        },
+        {
+          "boss": "Byron",
+          "tier": "Pro Trainer",
+          "slot": 6,
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Metal Burst",
+            "Iron Defense"
+          ],
+          "item": "Bastiodonite",
+          "mega": {
+            "species": "Mega Bastiodon",
+            "primary": "Anchored Bastion",
+            "innates": [
+              "Filter",
+              "Soundproof",
+              "Overcoat"
+            ]
+          }
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Mamoswine",
+      "recommendation": "Thick Fat",
+      "rationale": "Reliable Fire/Ice mitigation; preserve Glacierbreaker afterward.",
+      "scope": "base form before Mega transition only",
+      "historicalOptions": [
+        "Thick Fat",
+        "Snow Cloak",
+        "Oblivious"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_MAMOSWINE",
+          "name": "Mamoswine",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Oblivious",
+            "Snow Cloak",
+            "Thick Fat"
+          ],
+          "innates": [
+            "Frozen Soul",
+            "Sand Rush",
+            "Prism Scales"
+          ],
+          "types": [
+            "Ice",
+            "Ground"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Candice",
+          "tier": "Trainer",
+          "slot": 4,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "item": "Mamoswinite",
+          "mega": {
+            "species": "Mega Mamoswine",
+            "primary": "Glacierbreaker",
+            "innates": [
+              "Frostmaw",
+              "Ice Body",
+              "Thick Fat"
+            ]
+          }
+        },
+        {
+          "boss": "Candice",
+          "tier": "Ace Trainer",
+          "slot": 5,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "item": "Mamoswinite",
+          "mega": {
+            "species": "Mega Mamoswine",
+            "primary": "Glacierbreaker",
+            "innates": [
+              "Frostmaw",
+              "Ice Body",
+              "Thick Fat"
+            ]
+          }
+        },
+        {
+          "boss": "Candice",
+          "tier": "Pro Trainer",
+          "slot": 6,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "item": "Mamoswinite",
+          "mega": {
+            "species": "Mega Mamoswine",
+            "primary": "Glacierbreaker",
+            "innates": [
+              "Frostmaw",
+              "Ice Body",
+              "Thick Fat"
+            ]
+          }
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Raichu",
+      "recommendation": "Static",
+      "rationale": "Contact deterrence; avoids stacking two electrical absorption abilities if historical candidate innates are selected.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Static",
+        "Lightning Rod",
+        "Competitive"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_RAICHU",
+          "name": "Raichu",
+          "blob": "62f6d503e9c27390532fcf8da10a2afd1b549207",
+          "path": "data/pokedex/shard_00.json.gz.b64",
+          "primaryOptions": [
+            "Static",
+            "Lightning Rod",
+            "Volt Absorb"
+          ],
+          "innates": [
+            "Striker",
+            "Motor Drive",
+            "Clear Body"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_00.json.gz.b64",
+              "blob": "fedc871d204c800e69e8f2aa2ec23afc226d9d2a",
+              "primaryOptions": [
+                "Static",
+                "Lightning Rod"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 1,
+          "moves": [
+            "Thunderbolt",
+            "Grass Knot",
+            "Encore",
+            "Volt Switch"
+          ],
+          "item": "Magnet",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Rotom-Wash",
+      "recommendation": "Levitate",
+      "rationale": "Ground immunity supports Volt Switch pivot role; verify exact form.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Water Absorb",
+        "Competitive"
+      ],
+      "sourceEvidence": [],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 2,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 2,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 2,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "item": "Sitrus Berry",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Electivire",
+      "recommendation": "Motor Drive",
+      "rationale": "Common historical/source option; speed reward for switching into Electric attacks, no new global punching mechanic.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Motor Drive",
+        "Iron Fist",
+        "Precise Fist"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_ELECTIVIRE",
+          "name": "Electivire",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Motor Drive",
+            "Vital Spirit",
+            "Static"
+          ],
+          "innates": [
+            "Striker",
+            "Volt Absorb",
+            "Shell Armor"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "primaryOptions": [
+                "Motor Drive",
+                "Vital Spirit"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Trainer",
+          "slot": 3,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 4,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 5,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "item": "Expert Belt",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Kilowattrel",
+      "recommendation": "Competitive",
+      "rationale": "Special offense and deterrence to stat reductions; preserves approved Gale Wings/Keen Eye/Motor Drive.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Wind Power",
+        "Volt Absorb",
+        "Competitive"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_KILOWATTREL",
+          "name": "Kilowattrel",
+          "blob": "85e47d9350478ff339734c7d7f40b4156236571e",
+          "path": "data/pokedex/shard_09.json.gz.b64",
+          "primaryOptions": [
+            "Wind Power",
+            "Volt Absorb",
+            "Competitive"
+          ],
+          "innates": [
+            "Striker",
+            "Keen Eye",
+            "Motor Drive"
+          ],
+          "types": [
+            "Electric",
+            "Flying"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_05.json.gz.b64",
+              "blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 1,
+          "moves": [
+            "Thunderbolt",
+            "Air Slash",
+            "Volt Switch",
+            "Roost"
+          ],
+          "item": "Focus Sash",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 1,
+          "moves": [
+            "Thunderbolt",
+            "Air Slash",
+            "Volt Switch",
+            "Roost"
+          ],
+          "item": "Focus Sash",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Magnezone",
+      "recommendation": "Analytic",
+      "rationale": "Rewards slower special attacks; preserves Air Balloon and status role.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Magnet Pull",
+        "Sturdy",
+        "Analytic"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_MAGNEZONE",
+          "name": "Magnezone",
+          "blob": "dcc5fb61c3de45951f7244f4e5c4d8a08268ea17",
+          "path": "data/pokedex/shard_04.json.gz.b64",
+          "primaryOptions": [
+            "Magnet Pull",
+            "Sturdy",
+            "Analytic"
+          ],
+          "innates": [
+            "Striker",
+            "Clear Body",
+            "Motor Drive"
+          ],
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_02.json.gz.b64",
+              "blob": "9b345a5a8b7fd5a8f56e733d1511bbb56a9e1fae",
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Ace Trainer",
+          "slot": 3,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "item": "Air Balloon",
+          "mega": null
+        },
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 3,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "item": "Air Balloon",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    },
+    {
+      "species": "Eelektross",
+      "recommendation": "Levitate",
+      "rationale": "Reliable Ground immunity; matches source overlay and historical options.",
+      "scope": "encounter selected primary only",
+      "historicalOptions": [
+        "Levitate",
+        "Motor Drive",
+        "Sheer Force"
+      ],
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_EELEKTROSS",
+          "name": "Eelektross",
+          "blob": "d4ee60d6632d23e7cd392ea20e794daca47d4d30",
+          "path": "data/pokedex/shard_06.json.gz.b64",
+          "primaryOptions": [
+            "Levitate",
+            "Motor Drive",
+            "Static"
+          ],
+          "innates": [
+            "Striker",
+            "Volt Absorb",
+            "Inner Focus"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_03.json.gz.b64",
+              "blob": "22a1d57c7e17d8464d80b6ec32046ea16ee6e3d2",
+              "primaryOptions": [
+                "Levitate"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "boss": "Volkner",
+          "tier": "Pro Trainer",
+          "slot": 4,
+          "moves": [
+            "Thunderbolt",
+            "Giga Drain",
+            "Flamethrower",
+            "Knock Off"
+          ],
+          "item": "Assault Vest",
+          "mega": null
+        }
+      ],
+      "status": "PROPOSED_OWNER_REVIEW"
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Only replace null selectedPrimary in exact boss/tier/slot/species records; base selection and Mega package remain distinct. All existing ability options, innates and mechanics unchanged.",
+    "nativeQA": [
+      "Verify exact native species/form and selectable primary availability for all 21 slots; historical workbook options are not verified native registry entries.",
+      "Raichu Competitive and Electivire Precise Fist are present in historical workbook candidate options but absent from recovered base and source-overlay primary lists; do not alter global species options or allocate native IDs. Keep exact native availability and existing Precise Fist effect verification blocked pending reconciliation.",
+      "Rotom-Wash exact form/source route and Levitate routing require verification; Eelektross Levitate availability is supported by the recovered overlay but not native tested.",
+      "Preserve Dry Skin/Sturdy/Thick Fat on the pre-Mega base only; verify Toxic Technique/Anchored Bastion/Glacierbreaker and all existing Mega innates on transition and reversion.",
+      "Verify Competitive and Precise Fist effect/flags, ability suppression, innate toggle, overlaps, Grounding Failure and all protected fields; no changes to mechanics or learnsets; native battle/AI QA required."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
