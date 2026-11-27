@@ -1,0 +1,119 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D08",
+  "date": "2026-11-27",
+  "parent": "2402f4eaf8a95fe61927821cf890a216a85f9641",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent species-wide regular Floatzel Drain Punch TM compatibility; Mega Floatzel retains base-form move access",
+  "species": "Floatzel",
+  "learnsetAdditions": [
+    {
+      "move": "Drain Punch",
+      "method": "TM",
+      "playerAccessible": true,
+      "bossExclusive": false,
+      "nativeTMId": null,
+      "acquisition": "HOLD_VERIFY_EXISTING_MERCURY_ROUTE"
+    }
+  ],
+  "megaAccess": {
+    "species": "Mega Floatzel",
+    "method": "retain move learned by base Floatzel through Mega evolution",
+    "nativeRoute": null,
+    "status": "HOLD_VERIFY_MEGA_TRANSFORMATION"
+  },
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sBuizelLevelUpLearnset",
+      "sFloatzelLevelUpLearnset"
+    ],
+    "finding": "Drain Punch absent from checked historical level-up arrays; R3 migration evidence lacks exact historical learnable token. New owner-approved TM access, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Floatzel",
+      "level": 42,
+      "item": "Floatzelite",
+      "megaTarget": "Mega Floatzel",
+      "moves": [
+        "Flip Turn",
+        "Drain Punch",
+        "Ice Fang",
+        "Aqua Jet"
+      ],
+      "status": "EXPLICIT_OWNER_TM_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Floatzel",
+      "level": 42,
+      "item": "Floatzelite",
+      "megaTarget": "Mega Floatzel",
+      "moves": [
+        "Flip Turn",
+        "Drain Punch",
+        "Ice Fang",
+        "Crunch"
+      ],
+      "status": "EXPLICIT_OWNER_TM_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r5D05": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+    "r5D06": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+    "r5D07": "f9476e5c925727bd535a2dd3590419fabb84d947",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "buizelUnchanged": true,
+    "naturalLevelUpLearnsetsUnchanged": true,
+    "allExistingSpeciesMechanicsUnchanged": true,
+    "artworkApprovalsUnchanged": true,
+    "megaDesignUnchanged": true,
+    "allCrasherWakeEncountersUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 785,
+    "newOwnerSupportedAssignments": 2,
+    "totalSupportedAssignments": 787,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 29,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native Floatzel, Drain Punch and TM symbols without copying historical GBA numeric IDs",
+      "Verify permanent base-form TM compatibility and player-accessible acquisition route, timing and inventory behavior; do not silently relocate or add TM items",
+      "Verify natural level-up learnsets and Buizel unchanged",
+      "Verify Mega Floatzel retains Drain Punch on transformation and reversion; exact Floatzelite and form/resource routing remain on hold",
+      "Verify all three Crasher Wake encounters unchanged including moves, levels, items, abilities, training, AI and field effects",
+      "Test existing Drain Punch damage, healing, immunities, contact and ability interactions, innate toggle, Rolling Tide and encounter balance; no global move changes or unauthorized nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
