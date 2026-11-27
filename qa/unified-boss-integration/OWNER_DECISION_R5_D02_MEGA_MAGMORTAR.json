@@ -1,0 +1,85 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D02",
+  "date": "2026-11-27",
+  "parent": "7aaa4f3f963e1e255cd8ba34576255fd9573c14d",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Definitive Mercury Mega Magmortar stats only; preserve all prior gameplay and encounter authority",
+  "species": "Mega Magmortar",
+  "typing": [
+    "Fire",
+    "Steel"
+  ],
+  "stats": {
+    "hp": 75,
+    "atk": 105,
+    "def": 82,
+    "spa": 165,
+    "spd": 105,
+    "spe": 108,
+    "bst": 640
+  },
+  "primary": "Incendiary Artillery",
+  "innates": [
+    "Mega Launcher",
+    "Flash Fire",
+    "Thermal Overload"
+  ],
+  "approvedMoves": [
+    "Flame Burst",
+    "Flash Cannon",
+    "Plasma Pulse",
+    "Scatter Blast"
+  ],
+  "authorityResolution": {
+    "historicalCandidateNowExplicitlyApproved": true,
+    "fullHistoricalSourceRecovered": false,
+    "gameplayAuthority": {
+      "path": "docs/FLINT_MEGA_MAGMORTAR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "617d090bdceed9a53059bbebcce57f0ef82602b3"
+    },
+    "historicalEvidenceBlob": "7dfd9aeea50cbcd9b46339bd00a72898286c89b9",
+    "supersedes": "Only uncertainty regarding final six-stat design in prior R5 handoff and gameplay authority; preserve all other clauses",
+    "historicalRecordsPreserved": true
+  },
+  "artwork": {
+    "status": "Stage21 technically complete historical candidate; final owner visual approval pending; no promotion"
+  },
+  "megaStone": {
+    "historicalCandidate": "Magmortarite",
+    "nativeRoute": null,
+    "status": "HOLD_UNVERIFIED"
+  },
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "regularMagmortarUnchanged": true,
+    "approvedArtworkUnchanged": true,
+    "existingLearnsetsUnchanged": true
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Verify exact native species/form and Mega Stone routes; no historical GBA ID reuse",
+      "Verify all six base stats and Fire/Steel typing on Mega transformation; preserve regular form",
+      "Preserve exact prior ability semantics and effective launcher classification; verify damage stacking, burn timing, immunity, native secondary effects, substitute and protect",
+      "Verify Thermal Overload recharge on successful Electric launcher hit including KO, not on miss, block or immunity; no duplicate recharge; verify innate toggle and suppression",
+      "Verify Plasma Pulse status multiplier and paralysis, Scatter Blast hazard placement and all four moves' exact flags, acquisition and animation resources",
+      "Verify existing three Flint encounters, levels, training, items, AI, and home-field mechanics without modifications",
+      "Verify approved art identity and native graphics separately; do not promote Stage21 candidate without owner approval"
+    ]
+  },
+  "productionAllowed": false,
+  "nativeBinding": null,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
