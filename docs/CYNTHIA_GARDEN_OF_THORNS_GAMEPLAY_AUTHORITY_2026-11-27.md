@@ -1,0 +1,16 @@
+# Cynthia — Garden of Thorns protected Champion advantage (2026-11-27)
+
+Explicit owner approval. Design authority only; native implementation and QA pending.
+
+## Garden of Thorns
+- Pro Trainer difficulty only. Activate once on Cynthia's Roserade first deployment. Apply symmetrically to both sides, independent protected difficulty-based field timer; exact field duration remains unresolved. Ordinary field-clearing cannot remove the protected advantage; Roserade switching cannot refresh it.
+- Successful special-category damaging attacks have 100% chance to inflict an eligible Sand Tomb-like binding effect on the target. Binding lasts three turns and deals 1/16 of maximum HP per turn, preventing ordinary switching. Three ticks nominally total 3/16 HP before rounding and counterplay. No separate initial field damage or contact-attack penalty.
+- Use effective move category and actual successful damaging hit, not a status move, physical attack, miss, immunity or protected hit. Preserve ordinary move effects, trapping eligibility and existing binding effects; no refreshing an active binding with repeat hits, no duplicate residual ticks or stacking a separate field bind over an existing bind. This approval does not globally change native binding move damage or durations.
+- Preserve ordinary trapping immunities and escape mechanics. Ghost types retain switching immunity to trapping but may take binding residual damage under ordinary applicable rules. Rapid Spin, Shed Shell and ordinary eligible escape effects remain effective; Magic Guard and applicable indirect-damage immunity prevent residual damage without granting new escape effects. Do not override ordinary protections or immunities.
+- Field lifetime and inflicted binding duration are distinct; native QA must reconcile standard binding source departure, switching, fainting, target identity, expiry ordering and field-generated binding ownership without silently inventing behavior. No guaranteed damage or guaranteed hit.
+
+## Preservation
+Preserve Spiritomb Cursed Souls commit 33a56746ecfb1776f548842ea282ef81529def72: symmetric 1/16 max HP end-turn penalty after successful status moves, once per turn, independent timer, all difficulties. Preserve Mega Milotic Divine Elegance b4854107617b8027e8b2c1bde9f11490e3f75dc2, Garchomp highest-level signature ace, all species/artwork approvals and historical status mechanics. Six Pokémon-linked advantages on Pro Trainer; proposed two/four/six tier distribution with remaining four advantages separate review. No other Champion field is approved here.
+
+## Native QA
+Test first deployment and one-time activation, independent timers and expiry, symmetry, special vs physical/status category and dynamic classification, successful damage and Substitute behavior, multi-hit/multi-target and generated attacks, existing bind no refresh/stacking, three-tick timing and rounding, source/target switch and faint, field expiry vs existing binding, Ghost trapping immunity, Rapid Spin/Shed Shell/other escape, Magic Guard and suppression, interaction with normal binds and other Champion fields, legitimate AI and counterplay. Resolve exact duration table and any outstanding edge-case ownership policy before native acceptance. No GitHub Actions, main changes, purchases, production IDs, runtime edits, artwork changes or playable ROM modifications.
