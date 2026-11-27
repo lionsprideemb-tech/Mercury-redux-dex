@@ -1,0 +1,276 @@
+{
+  "schema": "mercury-owner-approved-mega-stone-amendment-v1",
+  "decisionId": "R3-D09",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "bd6637626fe521f26cebced774a2655233daeed5",
+  "sourceBlobs": {
+    "OWNER_DECISION_REVIEW_R3_D08.json": "e69edbca6f39b902518fb45448e3c7ccf6551f0d",
+    "OWNER_REVIEW_CHECKPOINT.json": "de66bb9bb367e148c91120af1476ceab060399cd",
+    "FORM_RESOURCE_EVIDENCE_R3.json": "547c6bb82a184d8fcf141a87f59eca01510e98ce"
+  },
+  "historicalEvidence": {
+    "routes": [
+      {
+        "name": "Mega Bastiodon",
+        "target": "SPECIES_BASTIODON_MEGA_BANISHED",
+        "item": "ITEM_BASTIODONITE_B",
+        "base": "SPECIES_BASTIODON",
+        "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+        "evidence": [
+          {
+            "target": "SPECIES_BASTIODON_MEGA_BANISHED",
+            "item": "ITEM_BASTIODONITE_B",
+            "routeLines": [
+              {
+                "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                "line": 32,
+                "text": "{ SPECIES_BASTIODON, SPECIES_BASTIODON_MEGA_BANISHED, ITEM_BASTIODONITE_B },"
+              }
+            ],
+            "itemDefinition": {
+              "path": "game/src/data/items.h",
+              "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+              "line": 19448,
+              "text": "    [ITEM_BASTIODONITE_B] =\n    {\n        .name = ITEM_NAME(\"Bastiodonite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+            },
+            "speciesDefinition": [
+              {
+                "path": "game/include/constants/species.h",
+                "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                "line": 2144,
+                "text": "SPECIES_BASTIODON_MEGA_BANISHED = 2012,"
+              }
+            ],
+            "itemDeclaration": [
+              {
+                "path": "game/include/constants/items.h",
+                "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                "line": 1306,
+                "text": "ITEM_BASTIODONITE_B,"
+              }
+            ]
+          }
+        ],
+        "dsBinding": null,
+        "productionAllowed": false
+      },
+      {
+        "name": "Mega Mamoswine",
+        "target": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+        "item": "ITEM_MAMOSWINITE_B",
+        "base": "SPECIES_MAMOSWINE",
+        "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+        "evidence": [
+          {
+            "target": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+            "item": "ITEM_MAMOSWINITE_B",
+            "routeLines": [
+              {
+                "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                "line": 27,
+                "text": "{ SPECIES_MAMOSWINE, SPECIES_MAMOSWINE_MEGA_BANISHED, ITEM_MAMOSWINITE_B },"
+              }
+            ],
+            "itemDefinition": {
+              "path": "game/src/data/items.h",
+              "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+              "line": 19353,
+              "text": "    [ITEM_MAMOSWINITE_B] =\n    {\n        .name = ITEM_NAME(\"Mamoswinite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+            },
+            "speciesDefinition": [
+              {
+                "path": "game/include/constants/species.h",
+                "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                "line": 2139,
+                "text": "SPECIES_MAMOSWINE_MEGA_BANISHED = 2007,"
+              }
+            ],
+            "itemDeclaration": [
+              {
+                "path": "game/include/constants/items.h",
+                "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                "line": 1301,
+                "text": "ITEM_MAMOSWINITE_B,"
+              }
+            ]
+          }
+        ],
+        "dsBinding": null,
+        "productionAllowed": false
+      },
+      {
+        "name": "Mega Yanmega",
+        "target": "SPECIES_YANMEGA_MEGA_BANISHED",
+        "item": "ITEM_YANMEGANITE_B",
+        "base": "SPECIES_YANMEGA",
+        "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+        "evidence": [
+          {
+            "target": "SPECIES_YANMEGA_MEGA_BANISHED",
+            "item": "ITEM_YANMEGANITE_B",
+            "routeLines": [
+              {
+                "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                "line": 24,
+                "text": "{ SPECIES_YANMEGA, SPECIES_YANMEGA_MEGA_BANISHED, ITEM_YANMEGANITE_B },"
+              }
+            ],
+            "itemDefinition": {
+              "path": "game/src/data/items.h",
+              "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+              "line": 19296,
+              "text": "    [ITEM_YANMEGANITE_B] =\n    {\n        .name = ITEM_NAME(\"Yanmeganite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+            },
+            "speciesDefinition": [
+              {
+                "path": "game/include/constants/species.h",
+                "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                "line": 2136,
+                "text": "SPECIES_YANMEGA_MEGA_BANISHED = 2004,"
+              }
+            ],
+            "itemDeclaration": [
+              {
+                "path": "game/include/constants/items.h",
+                "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                "line": 1298,
+                "text": "ITEM_YANMEGANITE_B,"
+              }
+            ]
+          }
+        ],
+        "dsBinding": null,
+        "productionAllowed": false
+      },
+      {
+        "name": "Mega Magmortar",
+        "target": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+        "item": "ITEM_MAGMORTARITE_B",
+        "base": "SPECIES_MAGMORTAR",
+        "status": "HISTORICAL_REVIEW_MATCH_B_STONE_ALIAS_UNAPPROVED",
+        "evidence": [
+          {
+            "target": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+            "item": "ITEM_MAGMORTARITE_B",
+            "routeLines": [
+              {
+                "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+                "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+                "line": 22,
+                "text": "{ SPECIES_MAGMORTAR, SPECIES_MAGMORTAR_MEGA_BANISHED, ITEM_MAGMORTARITE_B },"
+              }
+            ],
+            "itemDefinition": {
+              "path": "game/src/data/items.h",
+              "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+              "line": 19258,
+              "text": "    [ITEM_MAGMORTARITE_B] =\n    {\n        .name = ITEM_NAME(\"Magmortarite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+            },
+            "speciesDefinition": [
+              {
+                "path": "game/include/constants/species.h",
+                "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+                "line": 2134,
+                "text": "SPECIES_MAGMORTAR_MEGA_BANISHED = 2002,"
+              }
+            ],
+            "itemDeclaration": [
+              {
+                "path": "game/include/constants/items.h",
+                "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+                "line": 1296,
+                "text": "ITEM_MAGMORTARITE_B,"
+              }
+            ]
+          }
+        ],
+        "dsBinding": null,
+        "productionAllowed": false
+      },
+      {
+        "name": "Mega Floatzel",
+        "target": null,
+        "item": null,
+        "base": "SPECIES_FLOATZEL",
+        "status": "HOLD_NO_EXACT_HISTORICAL_FORM_OR_STONE_SYMBOL",
+        "evidence": [],
+        "dsBinding": null,
+        "productionAllowed": false
+      }
+    ]
+  },
+  "ownerAuthority": "Explicit approval of five player-facing stone names, historical alias preservation and native Floatzel hold.",
+  "resolution": {
+    "routes": [
+      {
+        "mega": "Mega Bastiodon",
+        "playerFacingName": "Bastiodonite",
+        "historicalItemAlias": "ITEM_BASTIODONITE_B",
+        "historicalFormAlias": "SPECIES_BASTIODON_MEGA_BANISHED",
+        "historicalBaseAlias": "SPECIES_BASTIODON",
+        "nativeBinding": null,
+        "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+      },
+      {
+        "mega": "Mega Mamoswine",
+        "playerFacingName": "Mamoswinite",
+        "historicalItemAlias": "ITEM_MAMOSWINITE_B",
+        "historicalFormAlias": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+        "historicalBaseAlias": "SPECIES_MAMOSWINE",
+        "nativeBinding": null,
+        "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+      },
+      {
+        "mega": "Mega Yanmega",
+        "playerFacingName": "Yanmeganite",
+        "historicalItemAlias": "ITEM_YANMEGANITE_B",
+        "historicalFormAlias": "SPECIES_YANMEGA_MEGA_BANISHED",
+        "historicalBaseAlias": "SPECIES_YANMEGA",
+        "nativeBinding": null,
+        "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+      },
+      {
+        "mega": "Mega Magmortar",
+        "playerFacingName": "Magmortarite",
+        "historicalItemAlias": "ITEM_MAGMORTARITE_B",
+        "historicalFormAlias": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+        "historicalBaseAlias": "SPECIES_MAGMORTAR",
+        "nativeBinding": null,
+        "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+      },
+      {
+        "mega": "Mega Floatzel",
+        "playerFacingName": "Floatzelite",
+        "historicalItemAlias": null,
+        "historicalFormAlias": null,
+        "historicalBaseAlias": "SPECIES_FLOATZEL",
+        "nativeBinding": null,
+        "status": "DISPLAY_NAME_APPROVED_EXACT_FORM_AND_STONE_ROUTE_HOLD"
+      }
+    ],
+    "namingPolicy": "No donor-specific B suffix on these player-facing names. Reserve X/Y for distinct alternate Mega Evolutions, including Milotic X/Y. Preserve historical internal aliases as provenance and migration candidates, not native mappings.",
+    "preserveOtherHeldItems": true,
+    "preserveAllSpeciesArtAndEncounters": true
+  },
+  "applicationContract": {
+    "precedence": "Only amend design display names for exact five targets; preserve original labels as source evidence and all unrelated encounter fields.",
+    "nativeQA": [
+      "Verify exact native item and form identity, base-to-form route, held item Mega transition, reversion and resource acceptance for all five forms; Floatzel route remains unknown.",
+      "Verify player-facing labels in inventory, battle and UI; preserve historical aliases in migration evidence, do not assume old numeric IDs or rename native symbols automatically.",
+      "Verify save/recording compatibility, no cross-form alias collisions, all 15 affected boss usages, and no unrelated held-item changes."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "rosterChanges": false
+  }
+}

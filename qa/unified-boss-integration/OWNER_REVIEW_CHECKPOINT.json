@@ -1,9 +1,9 @@
 {
   "schema": "mercury-boss-owner-review-checkpoint-v1",
-  "parent": "3226b04e4a2847dca929a42391075c3a154d9b2a",
+  "parent": "bd6637626fe521f26cebced774a2655233daeed5",
   "baseMaster": "MASTER_R3.json",
   "baseMasterBlob": "0dfb467c7107171959335a27c75c81072b8bf046",
-  "review": "OWNER_DECISION_REVIEW_R3_D08.json",
+  "review": "OWNER_DECISION_REVIEW_R3_D09.json",
   "approvedAmendments": [
     "ROSERADE_OWNER_APPROVED_R3_D01.json",
     "MIMIKYU_OWNER_APPROVED_R3_D02.json",
@@ -12,12 +12,13 @@
     "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
     "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
     "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
-    "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json"
+    "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+    "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json"
   ],
   "progress": {
-    "resolved": 8,
+    "resolved": 9,
     "total": 9,
-    "next": "R3-D09"
+    "next": null
   },
   "encounters": 39,
   "slots": 204,
@@ -28,5 +29,8 @@
     "productionAllowed": false
   },
   "nativeStatus": "BLOCKED",
-  "historicalAuthoritiesUnmodified": true
+  "historicalAuthoritiesUnmodified": true,
+  "consolidatedMaster": "MASTER_R3_OWNER_APPROVED.json",
+  "effectiveEncounters": "ENCOUNTERS_R3_OWNER_APPROVED.json",
+  "ownerStatus": "OWNER_REVIEW_COMPLETE"
 }
