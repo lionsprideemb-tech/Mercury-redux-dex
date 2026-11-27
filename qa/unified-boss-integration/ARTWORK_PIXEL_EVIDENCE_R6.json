@@ -1,0 +1,263 @@
+{
+  "schema": "mercury-r6-artwork-pixel-evidence-v1",
+  "parent": "516666467c091ac3ed1dc290cacb2ff5c5e82b3c",
+  "status": "EIGHT_EXACT_ACCEPTED_ART_IMAGES_PIXEL_CHECKED_NATIVE_PENDING",
+  "source": {
+    "repository": "lionsprideemb-tech/Sprites",
+    "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+    "priorEvidence": "7dfd9aeea50cbcd9b46339bd00a72898286c89b9",
+    "artworkReconciliation": "3a38830ef36fd60abead0ce15f3a40f49b80300c"
+  },
+  "method": "Fetched exact pinned base64 bytes; independently computed Git blob SHA-1, parsed PNG chunk CRC-32, inflated IDAT including Adler-32 verification, reversed scanline filters, counted alpha classes and distinct visible RGB and RGB555 values. No sprite modification.",
+  "records": [
+    {
+      "species": "sopranice",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front.png",
+      "blob": "2311eb47db7a6592a3a4b92c515a722d60983407",
+      "bytes": 2873,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2531,
+      "transparent": 1565,
+      "partialAlpha": 0,
+      "visibleRGB": 15,
+      "visibleRGB555": 15,
+      "bounds": [
+        0,
+        1,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "sopranice",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back.png",
+      "blob": "2245475e8fa57f9a302915f1a2e0a9027de0a202",
+      "bytes": 1333,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2311,
+      "transparent": 1785,
+      "partialAlpha": 0,
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "bounds": [
+        1,
+        13,
+        61,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "sopranice",
+      "view": "front-shiny",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front-shiny.png",
+      "blob": "2fd51f0dbdf087a6833872206454c5224438465d",
+      "bytes": 2964,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2531,
+      "transparent": 1565,
+      "partialAlpha": 0,
+      "visibleRGB": 15,
+      "visibleRGB555": 15,
+      "bounds": [
+        0,
+        1,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "sopranice",
+      "view": "back-shiny",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back-shiny.png",
+      "blob": "31866e4f62d625709b3357e42160cbce54f50472",
+      "bytes": 1337,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2311,
+      "transparent": 1785,
+      "partialAlpha": 0,
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "bounds": [
+        1,
+        13,
+        61,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "tortemple",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front.png",
+      "blob": "f975b3f887ed195b39388870a998abf7470e67d4",
+      "bytes": 3545,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2560,
+      "transparent": 1536,
+      "partialAlpha": 0,
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "tortemple",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back.png",
+      "blob": "a3f37c65a58f8b6cfc74da90b0624f1d099c0a3e",
+      "bytes": 2371,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2899,
+      "transparent": 1197,
+      "partialAlpha": 0,
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "bounds": [
+        0,
+        7,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "tortemple",
+      "view": "front-shiny",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front-shiny.png",
+      "blob": "a8e9c292194b6b62aee75cba29eaa24fe829e417",
+      "bytes": 3613,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2560,
+      "transparent": 1536,
+      "partialAlpha": 0,
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "bounds": [
+        0,
+        0,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    },
+    {
+      "species": "tortemple",
+      "view": "back-shiny",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back-shiny.png",
+      "blob": "d51236efd737b6674fde71baa9511285b8940be4",
+      "bytes": 2431,
+      "dimensions": [
+        64,
+        64
+      ],
+      "bitDepth": 8,
+      "pngColorType": 6,
+      "opaque": 2899,
+      "transparent": 1197,
+      "partialAlpha": 0,
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "bounds": [
+        0,
+        7,
+        63,
+        63
+      ],
+      "gitBlobIndependentlyRehashed": true,
+      "pngChunkCRCVerified": true,
+      "zlibAdlerVerified": true,
+      "pixelScanlinesDecoded": true,
+      "individualImageGate": "PASS",
+      "nativeResourceBinding": null
+    }
+  ],
+  "limitations": [
+    "Per-image palette capacity only; shared normal/shiny or front/back palette compatibility not checked",
+    "Matching opaque pixel counts do not prove identical alpha masks",
+    "Edge-touching bounds need in-game composition review",
+    "Generated icons, native palettes, tile/animation packages, source authorization and battle rendering remain unverified"
+  ],
+  "nativeBindings": 0,
+  "artworkApprovalChanges": 0,
+  "productionAllowed": false
+}
