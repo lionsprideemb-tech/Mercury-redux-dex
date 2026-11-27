@@ -1,0 +1,83 @@
+{
+  "schema": "mercury-owner-approved-field-amendment-v1",
+  "decisionId": "R3-D07",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "b7788bcb2d0ca5677e02408bc7d431995b2dab5a",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "bf82137f0a5b26b36cf77c9011b57cac74f67c90",
+    "OWNER_DECISION_REVIEW_R3_D06.json": "f1eb431da5d80449a88cd307c23e8d25963199a5",
+    "FIELD_CONTRACTS_R2.json": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+    "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json": "443aa9e1824890a37fc7b9c861974e5a5b9cd298"
+  },
+  "historicalEvidence": {
+    "source": {
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+      "path": "docs/FLINT_MOLTEN_FLOOR_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "c7a314dd650c6196232d5bb2f16ddd1f173feec0",
+      "record": "# Flint — Molten Floor protected opening field (2026-11-27)\n\nUser approved Molten Floor as the burn equivalent of Toxic Spikes and requested progression to the Mega Evolution advantage. Design authority only.\n\n- Activate at the start of Flint's battle, with established difficulty-based protected-field duration framework; exact historical timer values remain unresolved.\n- Grounded Pokémon switching into battle on either side while active receive guaranteed burn if eligible. Preserve Fire-type immunity, applicable burn prevention/immunity abilities, existing major status, and airborne immunity. Heavy-Duty Boots protect against this entry-triggered effect, consistent with the proposed counterplay.\n- One field state, no additional layers, no direct entry HP damage. Protected from Rapid Spin and Defog removal; expires on its own timer. Do not automatically inherit Toxic Spikes poison absorption or other poison-specific behavior.\n- Whether initial deployed Pokémon receive burn at battle opening was explicitly left unanswered in the prior design review. Do not infer approval; implementation gate pending owner clarification. Verify grounding, boots, status prevention, ability interactions, field ordering, independent duration and expiration, and both-side behavior in native QA.\n- Preserve Mega Magmortar gameplay authority 4086f763661c52175cb6b4db31653e64ce611806, Plasma Pulse full damage synergy, Thermal Overload, Bertha consolidated 9d1b071f107f3e9d692f5e7aeaa2d76b57d350ef, historical artwork decisions, and all prior approvals. Mega-triggered home-field advantage remains unapproved and separate.\n- No GitHub Actions, main modifications, production IDs, native implementation, artwork changes or playable ROM changes.\n",
+      "durationExcerpts": [
+        "- Activate at the start of Flint's battle, with established difficulty-based protected-field duration framework; exact historical timer values remain unresolved.",
+        "- One field state, no additional layers, no direct entry HP damage. Protected from Rapid Spin and Defog removal; expires on its own timer. Do not automatically inherit Toxic Spikes poison absorption or other poison-specific behavior.",
+        "- Whether initial deployed Pokémon receive burn at battle opening was explicitly left unanswered in the prior design review. Do not infer approval; implementation gate pending owner clarification. Verify grounding, boots, status prevention, ability interactions, field ordering, independent duration and expiration, and both-side behavior in native QA."
+      ]
+    }
+  },
+  "ownerAuthority": "Explicit approval of initial deployment exemption and subsequent eligible entry burn.",
+  "resolution": {
+    "boss": "Flint",
+    "field": "Molten Floor",
+    "activation": "Battle start, once; initial active Pokémon exempt from Molten Floor entry burn on both sides",
+    "eligibleEntry": "Grounded eligible Pokémon entering after initial deployment, including switches and replacements after fainting, while field is active",
+    "initialDeploymentBurn": false,
+    "appliesToBothSides": true,
+    "burnGuaranteedIfEligible": true,
+    "preserveImmunities": [
+      "Fire typing",
+      "airborne status",
+      "applicable burn prevention/immunity abilities",
+      "existing major status",
+      "Heavy-Duty Boots"
+    ],
+    "protectedFromOrdinaryClearing": true,
+    "noDirectEntryDamage": true,
+    "noLayers": true,
+    "noPoisonSpecificAbsorption": true,
+    "duration": {
+      "Trainer": {
+        "mode": "FINITE",
+        "turns": 2
+      },
+      "Ace Trainer": {
+        "mode": "FINITE",
+        "turns": 6
+      },
+      "Pro Trainer": {
+        "mode": "NO_TIME_EXPIRATION",
+        "turns": null
+      }
+    },
+    "preserveThermalTurbulence": true,
+    "preserveAllOtherMechanics": true
+  },
+  "applicationContract": {
+    "precedence": "Resolve only Molten Floor opening deployment hold; apply R3-D06 durations independently and preserve all later approved fields including Thermal Turbulence. Historical source remains immutable.",
+    "nativeQA": [
+      "Verify initial deployments on both sides are exempt even with field already active; no opening burn or repeated activation.",
+      "Verify eligible grounded switches and replacements after fainting on both sides, including repeat entry, existing major status, Fire types, airborne status, applicable abilities and Heavy-Duty Boots.",
+      "Verify protected clearing, no damage or extra layers, no poison-specific absorption, 2/6 active turn timing and explicit non-expiring Pro Trainer state; reset at battle end.",
+      "Verify Thermal Turbulence immunity bypass does not actually ground battlers for Molten Floor; independent timers and preserved ordinary entry hazard ordering, field mechanics, Mega Magmortar and AI."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
