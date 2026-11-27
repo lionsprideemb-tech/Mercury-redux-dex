@@ -1,13 +1,13 @@
 {
   "schema": "mercury-boss-encounter-completion-checkpoint-v1",
   "release": 4,
-  "parent": "d013fc11f46027bb2f969113b09d4df73d23bc33",
+  "parent": "fe2fdeba90ec1d6940dcf24c34979d7ebbff5d72",
   "baseMaster": "MASTER_R3_OWNER_APPROVED.json",
   "baseMasterBlob": "8b3001a34989e6f49039feeeef010f56d0f6c070",
   "baseEncounters": "ENCOUNTERS_R3_OWNER_APPROVED.json",
   "baseEncountersBlob": "9f181979834c5332e9fa1f72cf4cb27d75a80d40",
   "audit": "ENCOUNTER_COMPLETION_AUDIT_R4.json",
-  "review": "OWNER_DECISION_REVIEW_R4_D04.json",
+  "review": "OWNER_DECISION_REVIEW_R4_D05_PROPOSAL.json",
   "progress": {
     "resolved": 4,
     "total": 6,
@@ -45,5 +45,6 @@
     "encounterChanges": true,
     "encounterDesignAmendmentsOnly": true
   },
-  "effectiveEncounters": "ENCOUNTERS_R4_D04_OWNER_APPROVED.json"
+  "effectiveEncounters": "ENCOUNTERS_R4_D04_OWNER_APPROVED.json",
+  "pendingProposal": "NATURE_ASSIGNMENTS_PROPOSED_R4_D05.json"
 }

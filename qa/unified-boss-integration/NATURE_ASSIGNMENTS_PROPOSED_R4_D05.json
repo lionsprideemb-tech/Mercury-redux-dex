@@ -1,0 +1,2023 @@
+{
+  "schema": "mercury-boss-nature-proposal-v1",
+  "decisionId": "R4-D05",
+  "status": "PROPOSED_OWNER_APPROVAL_REQUIRED",
+  "date": "2026-11-27",
+  "parent": "fe2fdeba90ec1d6940dcf24c34979d7ebbff5d72",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "610e9bdbd72c14adbcfad570f03794e6b00fb2b7",
+    "OWNER_DECISION_REVIEW_R4_D04.json": "f4237093a66803cf0a8885ff1da6575a740b32d1",
+    "ENCOUNTERS_R4_D04_OWNER_APPROVED.json": "95632343a005fb89a12c38bf6ff610aa3b9d837c",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9"
+  },
+  "ownerPolicy": "Balanced progression: Hardy Trainer non-aces, optimized signature aces on Trainer, optimized Ace/Pro teams; preserve 102 prior natures.",
+  "signatureAceIdentity": {
+    "Gardenia": "Roserade",
+    "Fantina": "Mismagius",
+    "Maylene": "Toxicroak",
+    "Crasher Wake": "Floatzel",
+    "Byron": "Bastiodon",
+    "Candice": "Mamoswine",
+    "Volkner": "Mega Luxray"
+  },
+  "counts": {
+    "total": 102,
+    "trainer": 27,
+    "aceTrainer": 34,
+    "proTrainer": 41,
+    "hardy": 20,
+    "optimized": 82,
+    "previouslyApproved": 102
+  },
+  "encounters": [
+    {
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "playerLevelCap": 22,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Turtwig",
+          "megaTarget": null,
+          "level": 19,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Razor Leaf",
+            "Bite",
+            "Withdraw",
+            "Leech Seed"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Overgrow",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Cherrim",
+          "megaTarget": null,
+          "level": 20,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Magical Leaf",
+            "Sunny Day",
+            "Growth",
+            "Morning Sun"
+          ],
+          "heldItem": null,
+          "selectedPrimary": "Flower Gift",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Roserade",
+          "megaTarget": null,
+          "level": 25,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": true,
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Mega Drain"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Natural Cure",
+          "rationale": "Special poison offense and speed; Trainer Modest for direct damage."
+        }
+      ]
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 22,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Turtwig",
+          "megaTarget": null,
+          "level": 20,
+          "previousNature": null,
+          "proposedNature": "Impish",
+          "signatureAce": false,
+          "moves": [
+            "Razor Leaf",
+            "Rock Tomb",
+            "Leech Seed",
+            "Stealth Rock"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Shell Armor",
+          "rationale": "Physical hazard and Leech Seed support; retain Attack."
+        },
+        {
+          "slot": 2,
+          "species": "Lombre",
+          "megaTarget": null,
+          "level": 21,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Water Pulse",
+            "Fake Out",
+            "Mega Drain",
+            "Icy Wind"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Own Tempo",
+          "rationale": "Special coverage; Fake Out primarily utility."
+        },
+        {
+          "slot": 3,
+          "species": "Cherrim",
+          "megaTarget": null,
+          "level": 21,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Sunny Day",
+            "Magical Leaf",
+            "Growth",
+            "Morning Sun"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Flower Gift",
+          "rationale": "Special sun attacker; preserves Speed and recovery."
+        },
+        {
+          "slot": 4,
+          "species": "Roserade",
+          "megaTarget": null,
+          "level": 25,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": true,
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Weather Ball"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Technician",
+          "rationale": "Special poison offense and speed; Trainer Modest for direct damage."
+        }
+      ]
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 22,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Grotle",
+          "megaTarget": null,
+          "level": 21,
+          "previousNature": null,
+          "proposedNature": "Impish",
+          "signatureAce": false,
+          "moves": [
+            "Seed Bomb",
+            "Rock Tomb",
+            "Stealth Rock",
+            "Leech Seed"
+          ],
+          "heldItem": "Eviolite",
+          "selectedPrimary": "Shell Armor",
+          "rationale": "Eviolite physical defensive hazard lead."
+        },
+        {
+          "slot": 2,
+          "species": "Lombre",
+          "megaTarget": null,
+          "level": 21,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Water Pulse",
+            "Fake Out",
+            "Giga Drain",
+            "Icy Wind"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Own Tempo",
+          "rationale": "Special coverage; Fake Out primarily utility."
+        },
+        {
+          "slot": 3,
+          "species": "Hisuian Voltorb",
+          "megaTarget": null,
+          "level": 21,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Shock Wave",
+            "Magical Leaf",
+            "Volt Switch",
+            "Thunder Wave"
+          ],
+          "heldItem": "Magnet",
+          "selectedPrimary": "Static",
+          "rationale": "Fast special pivot and paralysis."
+        },
+        {
+          "slot": 4,
+          "species": "Cherrim",
+          "megaTarget": null,
+          "level": 22,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Sunny Day",
+            "Magical Leaf",
+            "Morning Sun",
+            "Growth"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Flower Gift",
+          "rationale": "Special sun attacker; preserves Speed and recovery."
+        },
+        {
+          "slot": 5,
+          "species": "Roserade",
+          "megaTarget": null,
+          "level": 25,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": true,
+          "moves": [
+            "Magical Leaf",
+            "Venoshock",
+            "Weather Ball",
+            "Giga Drain"
+          ],
+          "heldItem": "Black Sludge",
+          "selectedPrimary": "Technician",
+          "rationale": "Special poison offense and speed; Trainer Modest for direct damage."
+        }
+      ]
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "playerLevelCap": 30,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Drifblim",
+          "megaTarget": null,
+          "level": 26,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Hex",
+            "Air Cutter",
+            "Will-O-Wisp",
+            "Ominous Wind"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Aftermath",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Haunter",
+          "megaTarget": null,
+          "level": 27,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Shadow Ball",
+            "Sludge",
+            "Confuse Ray",
+            "Night Shade"
+          ],
+          "heldItem": null,
+          "selectedPrimary": "Levitate",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Rotom",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Shock Wave",
+            "Hex",
+            "Will-O-Wisp",
+            "Thunder Wave"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Mismagius",
+          "megaTarget": "Mega Mismagius",
+          "level": 30,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": true,
+          "moves": [
+            "Shadow Ball",
+            "Draining Kiss",
+            "Magical Leaf",
+            "Mystical Fire"
+          ],
+          "heldItem": "Mismagiusite",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special Mega offense and Calm Mind setup."
+        }
+      ]
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 30,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Drifblim",
+          "megaTarget": null,
+          "level": 27,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Hex",
+            "Air Slash",
+            "Will-O-Wisp",
+            "Strength Sap"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Unburden",
+          "rationale": "Physical bulk with Strength Sap and Unburden."
+        },
+        {
+          "slot": 2,
+          "species": "Rotom",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Volt Switch",
+            "Hex",
+            "Will-O-Wisp",
+            "Shock Wave"
+          ],
+          "heldItem": "Magnet",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special damage with status and pivot utility."
+        },
+        {
+          "slot": 3,
+          "species": "Lampent",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Flame Burst",
+            "Hex",
+            "Will-O-Wisp",
+            "Energy Ball"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Flash Fire",
+          "rationale": "Special damage with status; Eviolite unchanged."
+        },
+        {
+          "slot": 4,
+          "species": "Hisuian Zoroark",
+          "megaTarget": null,
+          "level": 29,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Shadow Ball",
+            "Hyper Voice",
+            "Extrasensory",
+            "U-turn"
+          ],
+          "heldItem": "Spell Tag",
+          "selectedPrimary": "Illusion",
+          "rationale": "Fast special attacks; U-turn mainly pivot utility."
+        },
+        {
+          "slot": 5,
+          "species": "Mismagius",
+          "megaTarget": "Mega Mismagius",
+          "level": 30,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": true,
+          "moves": [
+            "Shadow Ball",
+            "Dazzling Gleam",
+            "Mystical Fire",
+            "Power Gem"
+          ],
+          "heldItem": "Mismagiusite",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special Mega offense and Calm Mind setup."
+        }
+      ]
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 30,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Rotom",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Thunderbolt",
+            "Hex",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special damage with status and pivot utility."
+        },
+        {
+          "slot": 2,
+          "species": "Drifblim",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Hex",
+            "Air Slash",
+            "Will-O-Wisp",
+            "Strength Sap"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Unburden",
+          "rationale": "Physical bulk with Strength Sap and Unburden."
+        },
+        {
+          "slot": 3,
+          "species": "Lampent",
+          "megaTarget": null,
+          "level": 28,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Flamethrower",
+            "Hex",
+            "Energy Ball",
+            "Will-O-Wisp"
+          ],
+          "heldItem": "Eviolite",
+          "selectedPrimary": "Flash Fire",
+          "rationale": "Special damage with status; Eviolite unchanged."
+        },
+        {
+          "slot": 4,
+          "species": "Mimikyu",
+          "megaTarget": null,
+          "level": 29,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": false,
+          "moves": [
+            "Play Rough",
+            "Shadow Sneak",
+            "Swords Dance",
+            "Shadow Claw"
+          ],
+          "heldItem": "Lum Berry",
+          "selectedPrimary": "Disguise",
+          "rationale": "Physical setup and Speed."
+        },
+        {
+          "slot": 5,
+          "species": "Hisuian Zoroark",
+          "megaTarget": null,
+          "level": 29,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Shadow Ball",
+            "Hyper Voice",
+            "Focus Blast",
+            "U-turn"
+          ],
+          "heldItem": "Life Orb",
+          "selectedPrimary": "Illusion",
+          "rationale": "Fast special attacks; U-turn mainly pivot utility."
+        },
+        {
+          "slot": 6,
+          "species": "Mismagius",
+          "megaTarget": "Mega Mismagius",
+          "level": 30,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": true,
+          "moves": [
+            "Shadow Ball",
+            "Dazzling Gleam",
+            "Mystical Fire",
+            "Calm Mind"
+          ],
+          "heldItem": "Mismagiusite",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special Mega offense and Calm Mind setup."
+        }
+      ]
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "playerLevelCap": 36,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Hawlucha",
+          "megaTarget": null,
+          "level": 32,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Wing Attack",
+            "Brick Break",
+            "Hone Claws",
+            "Roost"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Limber",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Lucario",
+          "megaTarget": null,
+          "level": 33,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Force Palm",
+            "Metal Claw",
+            "Bullet Punch",
+            "Detect"
+          ],
+          "heldItem": "Black Belt",
+          "selectedPrimary": "Inner Focus",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Medicham",
+          "megaTarget": null,
+          "level": 34,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Brick Break",
+            "Psycho Cut",
+            "Fake Out",
+            "Recover"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Pure Power",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Toxicroak",
+          "megaTarget": "Mega Toxicroak",
+          "level": 36,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Drain Punch",
+            "Poison Jab",
+            "Sucker Punch",
+            "Mud Shot"
+          ],
+          "heldItem": "Toxicroakite",
+          "selectedPrimary": "Dry Skin",
+          "rationale": "Physical Mega attacks; lowers unused special attack in Ace/Pro; Trainer Mud Shot is utility coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 36,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Hawlucha",
+          "megaTarget": null,
+          "level": 33,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Acrobatics",
+            "Brick Break",
+            "Roost",
+            "U-turn"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Unburden",
+          "rationale": "Physical damage; Unburden supplies speed after consumption."
+        },
+        {
+          "slot": 2,
+          "species": "Lucario",
+          "megaTarget": null,
+          "level": 33,
+          "previousNature": null,
+          "proposedNature": "Naive",
+          "signatureAce": false,
+          "moves": [
+            "Aura Sphere",
+            "Bullet Punch",
+            "Ice Punch",
+            "Work Up"
+          ],
+          "heldItem": "Metal Coat",
+          "selectedPrimary": "Adaptability",
+          "rationale": "Mixed Aura Sphere and physical coverage; preserves both attacking stats, boosts Speed."
+        },
+        {
+          "slot": 3,
+          "species": "Annihilape",
+          "megaTarget": null,
+          "level": 34,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Rage Fist",
+            "Drain Punch",
+            "Rock Tomb",
+            "Taunt"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Vital Spirit",
+          "rationale": "Physical damage in Ace; Pro speed for Taunt and attacks."
+        },
+        {
+          "slot": 4,
+          "species": "Medicham",
+          "megaTarget": null,
+          "level": 34,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Brick Break",
+            "Psycho Cut",
+            "Thunder Punch",
+            "Fake Out"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Pure Power",
+          "rationale": "Pure Power damage in Ace; Pro speed."
+        },
+        {
+          "slot": 5,
+          "species": "Toxicroak",
+          "megaTarget": "Mega Toxicroak",
+          "level": 36,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Drain Punch",
+            "Ice Punch",
+            "Sucker Punch",
+            "Bulldoze"
+          ],
+          "heldItem": "Toxicroakite",
+          "selectedPrimary": "Dry Skin",
+          "rationale": "Physical Mega attacks; lowers unused special attack in Ace/Pro; Trainer Mud Shot is utility coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 36,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Hawlucha",
+          "megaTarget": null,
+          "level": 33,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Acrobatics",
+            "Flying Press",
+            "U-turn",
+            "Roost"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Unburden",
+          "rationale": "Physical damage; Unburden supplies speed after consumption."
+        },
+        {
+          "slot": 2,
+          "species": "Lucario",
+          "megaTarget": null,
+          "level": 34,
+          "previousNature": null,
+          "proposedNature": "Naive",
+          "signatureAce": false,
+          "moves": [
+            "Aura Sphere",
+            "Bullet Punch",
+            "Ice Punch",
+            "Rock Tomb"
+          ],
+          "heldItem": "Muscle Band",
+          "selectedPrimary": "Adaptability",
+          "rationale": "Mixed Aura Sphere and physical coverage; preserves both attacking stats, boosts Speed."
+        },
+        {
+          "slot": 3,
+          "species": "Annihilape",
+          "megaTarget": null,
+          "level": 34,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": false,
+          "moves": [
+            "Rage Fist",
+            "Drain Punch",
+            "Rock Tomb",
+            "Taunt"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Defiant",
+          "rationale": "Physical damage in Ace; Pro speed for Taunt and attacks."
+        },
+        {
+          "slot": 4,
+          "species": "Medicham",
+          "megaTarget": null,
+          "level": 35,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": false,
+          "moves": [
+            "Drain Punch",
+            "Psycho Cut",
+            "Fake Out",
+            "Thunder Punch"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Pure Power",
+          "rationale": "Pure Power damage in Ace; Pro speed."
+        },
+        {
+          "slot": 5,
+          "species": "Sneasler",
+          "megaTarget": null,
+          "level": 35,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Acrobatics",
+            "U-turn"
+          ],
+          "heldItem": "White Herb",
+          "selectedPrimary": "Unburden",
+          "rationale": "Physical attacks and White Herb Unburden."
+        },
+        {
+          "slot": 6,
+          "species": "Toxicroak",
+          "megaTarget": "Mega Toxicroak",
+          "level": 36,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Drain Punch",
+            "Ice Punch",
+            "Sucker Punch",
+            "Earthquake"
+          ],
+          "heldItem": "Toxicroakite",
+          "selectedPrimary": "Dry Skin",
+          "rationale": "Physical Mega attacks; lowers unused special attack in Ace/Pro; Trainer Mud Shot is utility coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "playerLevelCap": 42,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Pelipper",
+          "megaTarget": null,
+          "level": 38,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Water Pulse",
+            "Air Cutter",
+            "Roost",
+            "U-turn"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Drizzle",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Lanturn",
+          "megaTarget": null,
+          "level": 39,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Water Pulse",
+            "Volt Switch",
+            "Thunder Wave",
+            "Confuse Ray"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Volt Absorb",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Gastrodon",
+          "megaTarget": null,
+          "level": 40,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Mud Bomb",
+            "Flip Turn",
+            "Recover",
+            "Yawn"
+          ],
+          "heldItem": "Rindo Berry",
+          "selectedPrimary": "Storm Drain",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Floatzel",
+          "megaTarget": "Mega Floatzel",
+          "level": 42,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": true,
+          "moves": [
+            "Flip Turn",
+            "Brick Break",
+            "Ice Fang",
+            "Aqua Jet"
+          ],
+          "heldItem": "Floatzelite",
+          "selectedPrimary": "Water Veil",
+          "rationale": "Fast physical Mega pivot and biting coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 42,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Pelipper",
+          "megaTarget": null,
+          "level": 39,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Scald",
+            "Air Slash",
+            "Roost",
+            "U-turn"
+          ],
+          "heldItem": "Damp Rock",
+          "selectedPrimary": "Drizzle",
+          "rationale": "Physical bulk for weather and Roost; U-turn mainly utility."
+        },
+        {
+          "slot": 2,
+          "species": "Lanturn",
+          "megaTarget": null,
+          "level": 39,
+          "previousNature": null,
+          "proposedNature": "Calm",
+          "signatureAce": false,
+          "moves": [
+            "Scald",
+            "Volt Switch",
+            "Thunder Wave",
+            "Ice Beam"
+          ],
+          "heldItem": "Shuca Berry",
+          "selectedPrimary": "Volt Absorb",
+          "rationale": "Ace special bulk and paralysis; Pro special offense with four special attacks."
+        },
+        {
+          "slot": 3,
+          "species": "Ludicolo",
+          "megaTarget": null,
+          "level": 40,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Giga Drain",
+            "Scald",
+            "Ice Beam",
+            "U-turn"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Swift Swim",
+          "rationale": "Swift Swim supplies speed; boosts special damage."
+        },
+        {
+          "slot": 4,
+          "species": "Gastrodon",
+          "megaTarget": null,
+          "level": 40,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": false,
+          "moves": [
+            "Earth Power",
+            "Flip Turn",
+            "Recover",
+            "Yawn"
+          ],
+          "heldItem": "Rindo Berry",
+          "selectedPrimary": "Storm Drain",
+          "rationale": "Physical bulk, preserves mixed Earth Power and Flip Turn damage; slow pivot."
+        },
+        {
+          "slot": 5,
+          "species": "Floatzel",
+          "megaTarget": "Mega Floatzel",
+          "level": 42,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": true,
+          "moves": [
+            "Flip Turn",
+            "Drain Punch",
+            "Ice Fang",
+            "Aqua Jet"
+          ],
+          "heldItem": "Floatzelite",
+          "selectedPrimary": "Water Veil",
+          "rationale": "Fast physical Mega pivot and biting coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 42,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Pelipper",
+          "megaTarget": null,
+          "level": 39,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Scald",
+            "Hurricane",
+            "Roost",
+            "U-turn"
+          ],
+          "heldItem": "Damp Rock",
+          "selectedPrimary": "Drizzle",
+          "rationale": "Physical bulk for weather and Roost; U-turn mainly utility."
+        },
+        {
+          "slot": 2,
+          "species": "Lanturn",
+          "megaTarget": null,
+          "level": 39,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Scald",
+            "Volt Switch",
+            "Thunder",
+            "Ice Beam"
+          ],
+          "heldItem": "Shuca Berry",
+          "selectedPrimary": "Volt Absorb",
+          "rationale": "Ace special bulk and paralysis; Pro special offense with four special attacks."
+        },
+        {
+          "slot": 3,
+          "species": "Ludicolo",
+          "megaTarget": null,
+          "level": 40,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Giga Drain",
+            "Scald",
+            "Ice Beam",
+            "U-turn"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Swift Swim",
+          "rationale": "Swift Swim supplies speed; boosts special damage."
+        },
+        {
+          "slot": 4,
+          "species": "Gastrodon",
+          "megaTarget": null,
+          "level": 40,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": false,
+          "moves": [
+            "Earth Power",
+            "Flip Turn",
+            "Recover",
+            "Clear Smog"
+          ],
+          "heldItem": "Rindo Berry",
+          "selectedPrimary": "Storm Drain",
+          "rationale": "Physical bulk, preserves mixed Earth Power and Flip Turn damage; slow pivot."
+        },
+        {
+          "slot": 5,
+          "species": "Basculegion Male",
+          "megaTarget": null,
+          "level": 41,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Flip Turn",
+            "Wave Crash",
+            "Double-Edge",
+            "Shadow Claw"
+          ],
+          "heldItem": "Mystic Water",
+          "selectedPrimary": "Reckless",
+          "rationale": "Physical recoil offense and pivot."
+        },
+        {
+          "slot": 6,
+          "species": "Floatzel",
+          "megaTarget": "Mega Floatzel",
+          "level": 42,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": true,
+          "moves": [
+            "Flip Turn",
+            "Drain Punch",
+            "Ice Fang",
+            "Crunch"
+          ],
+          "heldItem": "Floatzelite",
+          "selectedPrimary": "Water Veil",
+          "rationale": "Fast physical Mega pivot and biting coverage."
+        }
+      ]
+    },
+    {
+      "boss": "Byron",
+      "tier": "Trainer",
+      "playerLevelCap": 49,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Steelix",
+          "megaTarget": null,
+          "level": 45,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Bulldoze",
+            "Rock Slide",
+            "Stealth Rock"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Sturdy",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Hisuian Sliggoo",
+          "megaTarget": null,
+          "level": 46,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Dragon Pulse",
+            "Flash Cannon",
+            "Shelter",
+            "Muddy Water"
+          ],
+          "heldItem": "Oran Berry",
+          "selectedPrimary": "Sap Sipper",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Bronzong",
+          "megaTarget": null,
+          "level": 47,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Extrasensory",
+            "Reflect",
+            "Trick Room"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Bastiodon",
+          "megaTarget": "Mega Bastiodon",
+          "level": 49,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": true,
+          "moves": [
+            "Heavy Slam",
+            "Rock Slide",
+            "Body Press",
+            "Iron Defense"
+          ],
+          "heldItem": "Bastiodonite",
+          "selectedPrimary": "Sturdy",
+          "rationale": "Defense boosts Body Press and lowers Speed for Trick Room; no Attack reduction."
+        }
+      ]
+    },
+    {
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 49,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Steelix",
+          "megaTarget": null,
+          "level": 46,
+          "previousNature": null,
+          "proposedNature": "Brave",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Earthquake",
+            "Rock Slide",
+            "Stealth Rock"
+          ],
+          "heldItem": "Soft Sand",
+          "selectedPrimary": "Sheer Force",
+          "rationale": "Ace physical offense with low Speed; Pro Body Press and physical tanking."
+        },
+        {
+          "slot": 2,
+          "species": "Copperajah",
+          "megaTarget": null,
+          "level": 46,
+          "previousNature": null,
+          "proposedNature": "Brave",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Heat Crash",
+            "High Horsepower",
+            "Power Whip"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Heavy Metal",
+          "rationale": "Physical weight attacks and Trick Room speed synergy."
+        },
+        {
+          "slot": 3,
+          "species": "Hisuian Sliggoo",
+          "megaTarget": null,
+          "level": 47,
+          "previousNature": null,
+          "proposedNature": "Quiet",
+          "signatureAce": false,
+          "moves": [
+            "Dragon Pulse",
+            "Flash Cannon",
+            "Shelter",
+            "Muddy Water"
+          ],
+          "heldItem": "Eviolite",
+          "selectedPrimary": "Gooey",
+          "rationale": "All special damaging moves, slow Trick Room attacker."
+        },
+        {
+          "slot": 4,
+          "species": "Bronzong",
+          "megaTarget": null,
+          "level": 48,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Psychic",
+            "Reflect",
+            "Trick Room"
+          ],
+          "heldItem": "Light Clay",
+          "selectedPrimary": "Levitate",
+          "rationale": "Mixed attacks and physical bulk, preserves both attack stats and lowers Speed for Trick Room."
+        },
+        {
+          "slot": 5,
+          "species": "Bastiodon",
+          "megaTarget": "Mega Bastiodon",
+          "level": 49,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": true,
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Metal Burst",
+            "Iron Defense"
+          ],
+          "heldItem": "Bastiodonite",
+          "selectedPrimary": "Sturdy",
+          "rationale": "Defense boosts Body Press and lowers Speed for Trick Room; no Attack reduction."
+        }
+      ]
+    },
+    {
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 49,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Steelix",
+          "megaTarget": null,
+          "level": 46,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Earthquake",
+            "Body Press",
+            "Stealth Rock"
+          ],
+          "heldItem": "Rocky Helmet",
+          "selectedPrimary": "Sheer Force",
+          "rationale": "Ace physical offense with low Speed; Pro Body Press and physical tanking."
+        },
+        {
+          "slot": 2,
+          "species": "Copperajah",
+          "megaTarget": null,
+          "level": 46,
+          "previousNature": null,
+          "proposedNature": "Brave",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Heat Crash",
+            "High Horsepower",
+            "Power Whip"
+          ],
+          "heldItem": "Assault Vest",
+          "selectedPrimary": "Heavy Metal",
+          "rationale": "Physical weight attacks and Trick Room speed synergy."
+        },
+        {
+          "slot": 3,
+          "species": "Metagross",
+          "megaTarget": null,
+          "level": 47,
+          "previousNature": null,
+          "proposedNature": "Brave",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Zen Headbutt",
+            "Bullet Punch",
+            "Hammer Arm"
+          ],
+          "heldItem": "Expert Belt",
+          "selectedPrimary": "Heavy Metal",
+          "rationale": "Physical offense and Trick Room synergy; Bullet Punch priority."
+        },
+        {
+          "slot": 4,
+          "species": "Hisuian Sliggoo",
+          "megaTarget": null,
+          "level": 47,
+          "previousNature": null,
+          "proposedNature": "Quiet",
+          "signatureAce": false,
+          "moves": [
+            "Dragon Pulse",
+            "Flash Cannon",
+            "Shelter",
+            "Muddy Water"
+          ],
+          "heldItem": "Eviolite",
+          "selectedPrimary": "Gooey",
+          "rationale": "All special damaging moves, slow Trick Room attacker."
+        },
+        {
+          "slot": 5,
+          "species": "Bronzong",
+          "megaTarget": null,
+          "level": 48,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": false,
+          "moves": [
+            "Heavy Slam",
+            "Psychic",
+            "Reflect",
+            "Trick Room"
+          ],
+          "heldItem": "Leftovers",
+          "selectedPrimary": "Levitate",
+          "rationale": "Mixed attacks and physical bulk, preserves both attack stats and lowers Speed for Trick Room."
+        },
+        {
+          "slot": 6,
+          "species": "Bastiodon",
+          "megaTarget": "Mega Bastiodon",
+          "level": 49,
+          "previousNature": null,
+          "proposedNature": "Relaxed",
+          "signatureAce": true,
+          "moves": [
+            "Heavy Slam",
+            "Body Press",
+            "Metal Burst",
+            "Iron Defense"
+          ],
+          "heldItem": "Bastiodonite",
+          "selectedPrimary": "Sturdy",
+          "rationale": "Defense boosts Body Press and lowers Speed for Trick Room; no Attack reduction."
+        }
+      ]
+    },
+    {
+      "boss": "Candice",
+      "tier": "Trainer",
+      "playerLevelCap": 53,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Alolan Ninetales",
+          "megaTarget": null,
+          "level": 50,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Ice Beam",
+            "Dazzling Gleam",
+            "Aurora Veil",
+            "Icy Wind"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Snow Warning",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Hisuian Avalugg",
+          "megaTarget": null,
+          "level": 51,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Sturdy",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Lapras",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Body Slam",
+            "Life Dew"
+          ],
+          "heldItem": "Mystic Water",
+          "selectedPrimary": "Water Absorb",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Mamoswine",
+          "megaTarget": "Mega Mamoswine",
+          "level": 53,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "heldItem": "Mamoswinite",
+          "selectedPrimary": "Thick Fat",
+          "rationale": "Physical damage and Ice Shard priority."
+        }
+      ]
+    },
+    {
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 53,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Alolan Ninetales",
+          "megaTarget": null,
+          "level": 51,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Ice Beam",
+            "Moonblast",
+            "Aurora Veil",
+            "Encore"
+          ],
+          "heldItem": "Light Clay",
+          "selectedPrimary": "Snow Warning",
+          "rationale": "Fast Aurora Veil and Encore."
+        },
+        {
+          "slot": 2,
+          "species": "Froslass",
+          "megaTarget": null,
+          "level": 51,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Ice Beam",
+            "Shadow Ball",
+            "Will-O-Wisp",
+            "Spikes"
+          ],
+          "heldItem": "Focus Sash",
+          "selectedPrimary": "Cursed Body",
+          "rationale": "Fast hazards, disruption and special damage."
+        },
+        {
+          "slot": 3,
+          "species": "Hisuian Avalugg",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Impish",
+          "signatureAce": false,
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "heldItem": "Rocky Helmet",
+          "selectedPrimary": "Strong Jaw",
+          "rationale": "Physical bulk and Body Press; preserves biting Attack."
+        },
+        {
+          "slot": 4,
+          "species": "Lapras",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Calm",
+          "signatureAce": false,
+          "moves": [
+            "Freeze-Dry",
+            "Surf",
+            "Thunderbolt",
+            "Life Dew"
+          ],
+          "heldItem": "Leftovers",
+          "selectedPrimary": "Water Absorb",
+          "rationale": "Ace special bulk and recovery; Pro Assault Vest special offense."
+        },
+        {
+          "slot": 5,
+          "species": "Mamoswine",
+          "megaTarget": "Mega Mamoswine",
+          "level": 53,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "heldItem": "Mamoswinite",
+          "selectedPrimary": "Thick Fat",
+          "rationale": "Physical damage and Ice Shard priority."
+        }
+      ]
+    },
+    {
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 53,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Alolan Ninetales",
+          "megaTarget": null,
+          "level": 51,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Blizzard",
+            "Moonblast",
+            "Aurora Veil",
+            "Encore"
+          ],
+          "heldItem": "Light Clay",
+          "selectedPrimary": "Snow Warning",
+          "rationale": "Fast Aurora Veil and Encore."
+        },
+        {
+          "slot": 2,
+          "species": "Froslass",
+          "megaTarget": null,
+          "level": 51,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Spikes",
+            "Destiny Bond"
+          ],
+          "heldItem": "Focus Sash",
+          "selectedPrimary": "Levitate",
+          "rationale": "Fast hazards, disruption and special damage."
+        },
+        {
+          "slot": 3,
+          "species": "Hisuian Avalugg",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Impish",
+          "signatureAce": false,
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "heldItem": "Rocky Helmet",
+          "selectedPrimary": "Strong Jaw",
+          "rationale": "Physical bulk and Body Press; preserves biting Attack."
+        },
+        {
+          "slot": 4,
+          "species": "Lapras",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Modest",
+          "signatureAce": false,
+          "moves": [
+            "Freeze-Dry",
+            "Surf",
+            "Thunderbolt",
+            "Psychic"
+          ],
+          "heldItem": "Assault Vest",
+          "selectedPrimary": "Water Absorb",
+          "rationale": "Ace special bulk and recovery; Pro Assault Vest special offense."
+        },
+        {
+          "slot": 5,
+          "species": "Weavile",
+          "megaTarget": null,
+          "level": 52,
+          "previousNature": null,
+          "proposedNature": "Jolly",
+          "signatureAce": false,
+          "moves": [
+            "Triple Axel",
+            "Ice Shard",
+            "Knock Off",
+            "Low Kick"
+          ],
+          "heldItem": "Expert Belt",
+          "selectedPrimary": "Technician",
+          "rationale": "Fast physical attacks."
+        },
+        {
+          "slot": 6,
+          "species": "Mamoswine",
+          "megaTarget": "Mega Mamoswine",
+          "level": 53,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Ice Fang",
+            "Earthquake",
+            "Ice Shard",
+            "Stone Edge"
+          ],
+          "heldItem": "Mamoswinite",
+          "selectedPrimary": "Thick Fat",
+          "rationale": "Physical damage and Ice Shard priority."
+        }
+      ]
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "playerLevelCap": 60,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Raichu",
+          "megaTarget": null,
+          "level": 56,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Thunderbolt",
+            "Grass Knot",
+            "Encore",
+            "Volt Switch"
+          ],
+          "heldItem": "Magnet",
+          "selectedPrimary": "Competitive",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 2,
+          "species": "Rotom-Wash",
+          "megaTarget": null,
+          "level": 57,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 3,
+          "species": "Electivire",
+          "megaTarget": null,
+          "level": 58,
+          "previousNature": null,
+          "proposedNature": "Hardy",
+          "signatureAce": false,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "heldItem": "Expert Belt",
+          "selectedPrimary": "Precise Fist",
+          "rationale": "Balanced progression: neutral non-ace."
+        },
+        {
+          "slot": 4,
+          "species": "Mega Luxray",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": "Voltage Hunter",
+          "rationale": "Physical biting damage."
+        }
+      ]
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "playerLevelCap": 60,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Kilowattrel",
+          "megaTarget": null,
+          "level": 57,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Thunderbolt",
+            "Air Slash",
+            "Volt Switch",
+            "Roost"
+          ],
+          "heldItem": "Focus Sash",
+          "selectedPrimary": "Competitive",
+          "rationale": "Fast special attacks and pivot."
+        },
+        {
+          "slot": 2,
+          "species": "Rotom-Wash",
+          "megaTarget": null,
+          "level": 58,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Physical bulk and burn pivot; all damaging moves special."
+        },
+        {
+          "slot": 3,
+          "species": "Magnezone",
+          "megaTarget": null,
+          "level": 58,
+          "previousNature": null,
+          "proposedNature": "Quiet",
+          "signatureAce": false,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "heldItem": "Air Balloon",
+          "selectedPrimary": "Analytic",
+          "rationale": "Special damage and slower Analytic; preserves Defense for Body Press."
+        },
+        {
+          "slot": 4,
+          "species": "Electivire",
+          "megaTarget": null,
+          "level": 59,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "heldItem": "Expert Belt",
+          "selectedPrimary": "Precise Fist",
+          "rationale": "Physical punching offense; all damaging moves physical."
+        },
+        {
+          "slot": 5,
+          "species": "Mega Luxray",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": "Voltage Hunter",
+          "rationale": "Physical biting damage."
+        }
+      ]
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "playerLevelCap": 60,
+      "slots": [
+        {
+          "slot": 1,
+          "species": "Kilowattrel",
+          "megaTarget": null,
+          "level": 59,
+          "previousNature": null,
+          "proposedNature": "Timid",
+          "signatureAce": false,
+          "moves": [
+            "Thunderbolt",
+            "Air Slash",
+            "Volt Switch",
+            "Roost"
+          ],
+          "heldItem": "Focus Sash",
+          "selectedPrimary": "Competitive",
+          "rationale": "Fast special attacks and pivot."
+        },
+        {
+          "slot": 2,
+          "species": "Rotom-Wash",
+          "megaTarget": null,
+          "level": 59,
+          "previousNature": null,
+          "proposedNature": "Bold",
+          "signatureAce": false,
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Volt Switch"
+          ],
+          "heldItem": "Sitrus Berry",
+          "selectedPrimary": "Levitate",
+          "rationale": "Physical bulk and burn pivot; all damaging moves special."
+        },
+        {
+          "slot": 3,
+          "species": "Magnezone",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Quiet",
+          "signatureAce": false,
+          "moves": [
+            "Flash Cannon",
+            "Thunderbolt",
+            "Body Press",
+            "Thunder Wave"
+          ],
+          "heldItem": "Air Balloon",
+          "selectedPrimary": "Analytic",
+          "rationale": "Special damage and slower Analytic; preserves Defense for Body Press."
+        },
+        {
+          "slot": 4,
+          "species": "Eelektross",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Quiet",
+          "signatureAce": false,
+          "moves": [
+            "Thunderbolt",
+            "Giga Drain",
+            "Flamethrower",
+            "Knock Off"
+          ],
+          "heldItem": "Assault Vest",
+          "selectedPrimary": "Levitate",
+          "rationale": "Special coverage with Knock Off utility; preserves Attack and special bulk."
+        },
+        {
+          "slot": 5,
+          "species": "Electivire",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": false,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Earthquake"
+          ],
+          "heldItem": "Expert Belt",
+          "selectedPrimary": "Precise Fist",
+          "rationale": "Physical punching offense; all damaging moves physical."
+        },
+        {
+          "slot": 6,
+          "species": "Mega Luxray",
+          "megaTarget": null,
+          "level": 60,
+          "previousNature": null,
+          "proposedNature": "Adamant",
+          "signatureAce": true,
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "selectedPrimary": "Voltage Hunter",
+          "rationale": "Physical biting damage."
+        }
+      ]
+    }
+  ],
+  "nativeQA": [
+    "Verify native nature identifiers, standard stat modifiers and rounding, and same nature through Mega transition/reversion.",
+    "Verify selected natures with exact Mercury stats, physical/special move classification, protected fields, Trick Room, Analytic and other speed modifiers; preserve approved moves and ability contracts.",
+    "Verify all 102 pre-existing natures unchanged; no species-wide nature restrictions and no IV/EV allocation changes; native balance and AI QA pending."
+  ],
+  "productionAllowed": false
+}
