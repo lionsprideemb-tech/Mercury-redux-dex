@@ -1,0 +1,197 @@
+{
+  "schema": "mercury-boss-artwork-binary-evidence-v3",
+  "part": "B",
+  "source": {
+    "repository": "lionsprideemb-tech/Sprites",
+    "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+    "formEvidence": "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+    "verifier": "3144d0963eeb895ddc28be0d0d7c887f51d577e6"
+  },
+  "records": [
+    {
+      "identity": "luxray-mega",
+      "artworkKey": "luxray-mega|pixelsha256:00e029c21c67686933e457e143eb7beeeb8601471efc3767781f6ee88937a367",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front.png",
+      "gitBlob": "68e23081013ccb845eff93052ce7277734b95935",
+      "bytes": 3169,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "luxray-mega",
+      "artworkKey": "luxray-mega|pixelsha256:00e029c21c67686933e457e143eb7beeeb8601471efc3767781f6ee88937a367",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back.png",
+      "gitBlob": "0c3aa7610a2d493de57d0bbc094b86d4db5d23df",
+      "bytes": 1889,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "luxray-mega",
+      "artworkKey": "luxray-mega|pixelsha256:00e029c21c67686933e457e143eb7beeeb8601471efc3767781f6ee88937a367",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front-shiny.png",
+      "gitBlob": "30a5f2b0c242ab8c2e90e84248ab26edaceec6f3",
+      "bytes": 3266,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "luxray-mega",
+      "artworkKey": "luxray-mega|pixelsha256:00e029c21c67686933e457e143eb7beeeb8601471efc3767781f6ee88937a367",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back-shiny.png",
+      "gitBlob": "137c253955f646ab5ced3c220bbbd4b172a48b29",
+      "bytes": 1888,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "milotic-mega",
+      "artworkKey": "milotic-mega|pixelsha256:117ecc179e64373ef43422f188716b5b310cfca8f9ed9c2ca20c1ac7cf384f64",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front.png",
+      "gitBlob": "15b17a89c807912ccd2c016cc1a199732cd8bd49",
+      "bytes": 3547,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "milotic-mega",
+      "artworkKey": "milotic-mega|pixelsha256:117ecc179e64373ef43422f188716b5b310cfca8f9ed9c2ca20c1ac7cf384f64",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back.png",
+      "gitBlob": "e867a05ed7db32cc05ba499a94871946717feed3",
+      "bytes": 2268,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "milotic-mega",
+      "artworkKey": "milotic-mega|pixelsha256:117ecc179e64373ef43422f188716b5b310cfca8f9ed9c2ca20c1ac7cf384f64",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front-shiny.png",
+      "gitBlob": "75b8e8ee8a4af6e0f7ed6b6da61bf21024fbfe62",
+      "bytes": 3556,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    },
+    {
+      "identity": "milotic-mega",
+      "artworkKey": "milotic-mega|pixelsha256:117ecc179e64373ef43422f188716b5b310cfca8f9ed9c2ca20c1ac7cf384f64",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back-shiny.png",
+      "gitBlob": "bd90d0b0ee29c6db6beca9ccdf73dbd46cab9065",
+      "bytes": 2319,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false,
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED"
+    }
+  ],
+  "status": "EXACT_HISTORICAL_ER_PNG_BYTES_HASH_AND_CHUNK_CRC_VERIFIED_VARIANT_BINDING_HELD"
+}
