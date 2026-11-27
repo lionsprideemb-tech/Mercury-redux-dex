@@ -1,0 +1,103 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D03",
+  "date": "2026-11-27",
+  "parent": "db97b0708cd78e35280e2bdb3c55c6a9e6377dc5",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent species-wide Nacli level-up learnset addition",
+  "species": "Nacli",
+  "learnsetAdditions": [
+    {
+      "move": "Salt Cure",
+      "level": 15,
+      "method": "level_up",
+      "playerAccessible": true,
+      "bossExclusive": false
+    }
+  ],
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "nacli": "Absent from checked historical level-up array",
+    "naclstack": "LEVEL_UP_MOVE( 0, MOVE_SALT_CURE)",
+    "garganacl": "LEVEL_UP_MOVE(24, MOVE_SALT_CURE)",
+    "policy": "New owner-approved access, not historical evidence recovery"
+  },
+  "resolvedAssignments": [
+    {
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "level": 15,
+      "heldItem": "Oran Berry",
+      "moves": [
+        "Smack Down",
+        "Mud Shot",
+        "Salt Cure",
+        "Protect"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "level": 15,
+      "heldItem": "Oran Berry",
+      "moves": [
+        "Smack Down",
+        "Mud Shot",
+        "Salt Cure",
+        "Protect"
+      ],
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "allOtherSpeciesDataUnchanged": true,
+    "allOtherMovesUnchanged": true,
+    "naclstackLearnsetUnchanged": true,
+    "garganaclLearnsetUnchanged": true,
+    "artworkApprovalsUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 777,
+    "newOwnerSupportedAssignments": 2,
+    "totalSupportedAssignments": 779,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 37,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native species and move symbols without copying GBA numeric IDs",
+      "Verify level-up learning at 15 and applicable move reminder behavior; preserve existing learnset and avoid duplicate rows",
+      "Verify Naclstack and Garganacl learnset records unchanged; ordinary inherited moves allowed under existing evolution rules",
+      "Verify both Roark encounters retain exact four moves, held item, levels, training, abilities and AI; no other encounters altered",
+      "Test existing Salt Cure damage, residual effects, type-dependent counterplay, switching and lifecycle under Mercury rules without global move changes",
+      "Test early-game balance for player and boss use, all difficulty modes and innate toggle; no balance nerf or replacement without owner review"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
