@@ -1,0 +1,78 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D01",
+  "date": "2026-11-27",
+  "parent": "2b438379cdb319e5c5eb37168497d53f29831bc9",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent Mercury Tortemple species design; no encounter changes",
+  "species": "Tortemple",
+  "evolution": {
+    "from": "Torkoal",
+    "method": "level_up",
+    "level": 32
+  },
+  "typing": [
+    "Fire"
+  ],
+  "stats": {
+    "hp": 90,
+    "atk": 100,
+    "def": 160,
+    "spa": 100,
+    "spd": 70,
+    "spe": 30,
+    "bst": 550
+  },
+  "primaryOptions": [
+    "Drought",
+    "White Smoke",
+    "Shell Armor"
+  ],
+  "innates": [
+    "Flame Body",
+    "Solid Rock",
+    "Stamina"
+  ],
+  "authorityResolution": {
+    "accepted": "Batch020 source evolution backfill 2026-09-04 level 32; now explicitly reaffirmed by owner",
+    "superseded": "Reaudit REV6 2026-09-06 level 45 for this species only",
+    "rejectedImportedPrimaryPackage": [
+      "Stamina",
+      "White Smoke",
+      "Mountaineer"
+    ],
+    "historicalEvidenceBlob": "7dfd9aeea50cbcd9b46339bd00a72898286c89b9",
+    "historicalRecordsPreserved": true
+  },
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "artworkApprovalsUnchanged": true,
+    "existingLearnsetsUnchanged": true
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native Torkoal and Tortemple species and evolution table symbols without copying historical GBA numeric IDs",
+      "Verify level-up evolution at level 32 and above if deferred, no evolution below level 32; verify standard cancellation and evolution prevention rules",
+      "Verify correct Fire typing and exact six stats",
+      "Verify three selectable primary options with innates disabled; verify all three innate routes with innates enabled and suppression according to existing policy",
+      "Verify accepted front/back/shiny artwork and icon technical bindings independently",
+      "Preserve all 39 approved boss encounters and existing move/item/nature/training data; validate Flint Tortemple battle with innates ON/OFF",
+      "Check save compatibility and evolution availability during main story"
+    ]
+  },
+  "remainingOwnerDecisionCandidate": "R5-D02 Mega Magmortar complete historical stat spread",
+  "productionAllowed": false,
+  "nativeBinding": null,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
