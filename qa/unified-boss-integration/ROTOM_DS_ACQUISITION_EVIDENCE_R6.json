@@ -1,0 +1,127 @@
+{
+  "schema": "mercury-r6-rotom-ds-acquisition-evidence-v1",
+  "parent": "daff192bbf3c57839f7f84a8b979527387f3d649",
+  "status": "PINNED_DONOR_FIELD_ROUTE_RECOVERED_MERCURY_BINDING_PENDING",
+  "source": {
+    "repository": "pret/pokeplatinum",
+    "commit": "c248fb3f8cc9934ded800e489567c5c0eeee92eb",
+    "files": [
+      {
+        "path": "res/field/scripts/scripts_rotoms_room.s",
+        "blob": "c0e2de6a8a2fd1981fc22f2c21e8d768ada3011b"
+      },
+      {
+        "path": "res/field/scripts/scripts_init_rotoms_room.s",
+        "blob": "5bb7072aeaabf619e3ca6a33f58af9d62a081d1c"
+      },
+      {
+        "path": "res/field/events/events_rotoms_room.json",
+        "blob": "4670088206d99a303f5eeca5fcdae0251abbaec1"
+      },
+      {
+        "path": "res/field/scripts/scripts_team_galactic_eterna_building_1f.s",
+        "blob": "2181d73328191513c1f91ac7cbf7fab8df3b443e"
+      }
+    ]
+  },
+  "extends": "58d31f59dc4d761e01f0d8ca07fe515c0da0bcef",
+  "forms": [
+    {
+      "form": "ROTOM_FORM_HEAT",
+      "appliance": "Microwave",
+      "move": "MOVE_OVERHEAT",
+      "eventObject": "LOCALID_MICROWAVE",
+      "donorScriptIndex": 1
+    },
+    {
+      "form": "ROTOM_FORM_WASH",
+      "appliance": "WashingMachine",
+      "move": "MOVE_HYDRO_PUMP",
+      "eventObject": "LOCALID_WASHING_MACHINE",
+      "donorScriptIndex": 3
+    },
+    {
+      "form": "ROTOM_FORM_FROST",
+      "appliance": "Refrigerator",
+      "move": "MOVE_BLIZZARD",
+      "eventObject": "LOCALID_REFRIGERATOR",
+      "donorScriptIndex": 2
+    },
+    {
+      "form": "ROTOM_FORM_FAN",
+      "appliance": "Fan",
+      "move": "MOVE_AIR_SLASH",
+      "eventObject": "LOCALID_FAN",
+      "donorScriptIndex": 4
+    },
+    {
+      "form": "ROTOM_FORM_MOW",
+      "appliance": "LawnMower",
+      "move": "MOVE_LEAF_STORM",
+      "eventObject": "LOCALID_LAWN_MOWER",
+      "donorScriptIndex": 5
+    }
+  ],
+  "entryGuards": [
+    "ITEM_SECRET_KEY",
+    "DISTRIBUTION_EVENT_ROTOM",
+    "FLAG_TEAM_GALACTIC_LEFT_ETERNA_BUILDING"
+  ],
+  "roomGuards": [
+    "party contains SPECIES_ROTOM",
+    "ITEM_SECRET_KEY",
+    "DISTRIBUTION_EVENT_ROTOM"
+  ],
+  "flow": [
+    "On transition hide occupied appliances using GetRotomFormsInSave; remove background events when distribution absent",
+    "Choose eligible party Rotom, reject eggs and other species",
+    "If old appliance move exists use existing slot route; otherwise check move count and prompt for replacement when full",
+    "Only call SetRotomForm after acceptance; refusal/cancellation routes terminate without form mutation",
+    "Recall invokes base form command; recheck appliance visibility on transition"
+  ],
+  "sourceChecks": {
+    "method": "Static exact token and parsed event JSON assertions on fetched pinned donor source; not native execution",
+    "passed": 25,
+    "checks": {
+      "Heat form selection": true,
+      "Heat move selection": true,
+      "Heat event binding": true,
+      "Wash form selection": true,
+      "Wash move selection": true,
+      "Wash event binding": true,
+      "Frost form selection": true,
+      "Frost move selection": true,
+      "Frost event binding": true,
+      "Fan form selection": true,
+      "Fan move selection": true,
+      "Fan event binding": true,
+      "Mow form selection": true,
+      "Mow move selection": true,
+      "Mow event binding": true,
+      "room party guard": true,
+      "room key guard": true,
+      "room event guard": true,
+      "entry guards": true,
+      "full moveset guard": true,
+      "replacement cancel": true,
+      "form command": true,
+      "base recall": true,
+      "init events": true,
+      "return warp": true
+    }
+  },
+  "qa": [
+    "Verify Mercury offline Secret Key acquisition and event availability; preserve existing design, do not assume retail distribution is appropriate",
+    "Verify room entry prerequisites, all five forms, multiple Rotom selection, cancellation, eggs and other species, occupied appliances in PC/party, recall and re-entry, full moveset/old appliance replacement",
+    "Verify native form/ability/stat/resource mapping and all six approved boss encounters; no GBA IDs",
+    "Verify form changes in saved game, normal and shiny art, icons, no move loss on cancellation; preserve modern Mercury typing"
+  ],
+  "limitations": [
+    "No Mercury player acquisition policy changed or assumed",
+    "Donor script command bridge and combined native binding not certified",
+    "No full archives or emulator execution"
+  ],
+  "nativeBindings": 0,
+  "productionAllowed": false,
+  "protectedMainBefore": "faa7cb4016d8030fb4661b49114352d79cac7944"
+}
