@@ -1,0 +1,299 @@
+{
+  "schema": "mercury-owner-approved-roster-reconciliation-v1",
+  "decisionId": "R3-D04",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "e34199c7497e581d5f0b25697810f71bb6b88813",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "2c765e2b8bde8a1a5d1da677eec9ad82dad4f081",
+    "OWNER_DECISION_REVIEW_R3_D03.json": "43c10298f360558e3c92a402fc52885e0f0c4108",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "ROSERADE_OWNER_APPROVED_R3_D01.json": "fb3de3420f266a3cf38221ea62b828f2a99b59ee"
+  },
+  "historicalReference": {
+    "species": "Gardenia/Volkner",
+    "status": "ROSTER_REFERENCE_CONFLICT",
+    "detail": "Final Gardenia approved team names Hisuian Voltorb; earlier Volkner review-only substitution preservation text names Hisuian Electrode. Preserve final approved roster, no substitution inferred.",
+    "source": {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/gym-design/VOLKNER_KILOWATTREL_SUBSTITUTION_APPROVED_20261125.json",
+      "blob": "bf023e1ace15c9047851163765011a0ab47ab638",
+      "record": {
+        "schema": "mercury-gym-roster-amendment-v1",
+        "date": "2026-11-25",
+        "leader": "Volkner",
+        "status": "OWNER_APPROVED_ROSTER_SUBSTITUTION_ONLY_NATIVE_PENDING",
+        "authority": "Owner accepted replacing Galvantula with Kilowattrel; keep Hisuian Electrode with Gardenia. Full team approval not implied.",
+        "substitution": {
+          "remove": "Galvantula",
+          "add": "Kilowattrel",
+          "difficulty": [
+            "Ace Trainer",
+            "Pro Trainer"
+          ],
+          "Trainer": "unchanged",
+          "scope": "Volkner gym team design only; no species deletion or global exclusivity rules"
+        },
+        "historical_dex": {
+          "repository": "lionsprideemb-tech/Mercury-redux-dex",
+          "base_shard_blob": "85e47d9350478ff339734c7d7f40b4156236571e",
+          "source_overlay_blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+          "key": "SPECIES_KILOWATTREL",
+          "type": [
+            "Electric",
+            "Flying"
+          ],
+          "stats": {
+            "hp": 70,
+            "atk": 70,
+            "def": 60,
+            "spa": 105,
+            "spd": 60,
+            "spe": 125
+          },
+          "primary": [
+            "Wind Power",
+            "Volt Absorb",
+            "Competitive"
+          ],
+          "base_shard_innates": [
+            "Striker",
+            "Keen Eye",
+            "Motor Drive"
+          ],
+          "source_overlay_innates": [],
+          "innate_status": "Historical conflict; preserve both layers and reconcile exact authority before assigning native slots. No new innate approval inferred.",
+          "verified_learnset": [
+            "Electro Ball (evolution)",
+            "Roost (24)",
+            "Agility (36)",
+            "Volt Switch (43)",
+            "Discharge (48)",
+            "Hurricane (55)"
+          ]
+        },
+        "review_only": {
+          "player_level_cap": 60,
+          "teams": {
+            "Ace Trainer": {
+              "level": 58,
+              "primary": "Competitive",
+              "item": "Sitrus Berry",
+              "moves": [
+                "Discharge",
+                "Hurricane",
+                "Volt Switch",
+                "Roost"
+              ]
+            },
+            "Pro Trainer": {
+              "level": 59,
+              "primary": "Competitive",
+              "item": "Focus Sash",
+              "moves": [
+                "Electro Ball",
+                "Hurricane",
+                "Volt Switch",
+                "Roost"
+              ]
+            }
+          },
+          "note": "All moves supported by historical Dex level-up records, but native legality and implementation pending. Levels, items, primary and exact moves still need owner review."
+        },
+        "preserve": {
+          "gardenia_hisuian_electrode": true,
+          "field_authority_blob": "71b74d98eab74e8af1a19d32178fe72a57be7e3f",
+          "mega_luxray_authority_blob": "466d3394c172f84390b283103f42677b9842a245",
+          "historical_artwork": true,
+          "prior_species_decisions": true
+        },
+        "holds": [
+          "Resolve historical base-shard versus source-overlay innate discrepancy; verify Motor Drive routing and interaction with Volt Absorb if selected.",
+          "Verify native move flags, Electro Ball speed calculation, Grounding Failure and Volt Switch interaction, AI, species resource binding and compilation/emulation.",
+          "All three teams and shared player cap remain review-only."
+        ],
+        "safety": {
+          "main_changed": false,
+          "rom_changed": false,
+          "native_code_changed": false,
+          "production_ids_allocated": false,
+          "github_actions_requested": false
+        }
+      }
+    }
+  },
+  "resolution": {
+    "species": "Hisuian Voltorb",
+    "boss": "Gardenia",
+    "tier": "Pro Trainer",
+    "slot": 3,
+    "level": 21,
+    "selectedPrimary": "Static",
+    "heldItem": "Magnet",
+    "moves": [
+      "Shock Wave",
+      "Magical Leaf",
+      "Volt Switch",
+      "Thunder Wave"
+    ],
+    "playerLevelCap": 22,
+    "earlierElectrodeReference": "Historical naming discrepancy only; no roster substitution",
+    "preserveBothSpecies": true,
+    "preserveRoseradeAuthority": true,
+    "preserveVolknerKilowattrelSubstitution": true
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "previous": {
+        "slot": 3,
+        "species": "Hisuian Voltorb",
+        "level": 21,
+        "nature": null,
+        "heldItem": "Magnet",
+        "selectedPrimary": "Static",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Shock Wave",
+          "Magical Leaf",
+          "Volt Switch",
+          "Thunder Wave"
+        ],
+        "sourceRecord": {
+          "species": "Hisuian Voltorb",
+          "level": 21,
+          "ability": "Static",
+          "item": "Magnet",
+          "moves": [
+            "Shock Wave",
+            "Magical Leaf",
+            "Volt Switch",
+            "Thunder Wave"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 3,
+        "species": "Hisuian Voltorb",
+        "level": 21,
+        "nature": null,
+        "heldItem": "Magnet",
+        "selectedPrimary": "Static",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Shock Wave",
+          "Magical Leaf",
+          "Volt Switch",
+          "Thunder Wave"
+        ],
+        "sourceRecord": {
+          "species": "Hisuian Voltorb",
+          "level": 21,
+          "ability": "Static",
+          "item": "Magnet",
+          "moves": [
+            "Shock Wave",
+            "Magical Leaf",
+            "Volt Switch",
+            "Thunder Wave"
+          ]
+        },
+        "nativeBinding": null
+      }
+    }
+  ],
+  "preservedRosters": {
+    "gardenia": [
+      {
+        "tier": "Trainer",
+        "playerLevelCap": 22,
+        "slots": [
+          "Turtwig",
+          "Cherrim",
+          "Roserade"
+        ]
+      },
+      {
+        "tier": "Ace Trainer",
+        "playerLevelCap": 22,
+        "slots": [
+          "Turtwig",
+          "Lombre",
+          "Cherrim",
+          "Roserade"
+        ]
+      },
+      {
+        "tier": "Pro Trainer",
+        "playerLevelCap": 22,
+        "slots": [
+          "Grotle",
+          "Lombre",
+          "Hisuian Voltorb",
+          "Cherrim",
+          "Roserade"
+        ]
+      }
+    ],
+    "volkner": [
+      {
+        "tier": "Trainer",
+        "slots": [
+          "Raichu",
+          "Rotom-Wash",
+          "Electivire",
+          "Mega Luxray"
+        ]
+      },
+      {
+        "tier": "Ace Trainer",
+        "slots": [
+          "Kilowattrel",
+          "Rotom-Wash",
+          "Magnezone",
+          "Electivire",
+          "Mega Luxray"
+        ]
+      },
+      {
+        "tier": "Pro Trainer",
+        "slots": [
+          "Kilowattrel",
+          "Rotom-Wash",
+          "Magnezone",
+          "Eelektross",
+          "Electivire",
+          "Mega Luxray"
+        ]
+      }
+    ]
+  },
+  "applicationContract": {
+    "precedence": "Confirm immutable R1 Gardenia roster as-is; earlier Electrode naming discrepancy does not override it. Apply R3-D01 separately. Preserve all other fields, species and decisions.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "Verify native Hisuian Voltorb identity, form resources, artwork binding, Static routing and Magnet effect.",
+      "Verify native compatibility of Shock Wave, Magical Leaf, Volt Switch and Thunder Wave, including pivot and paralysis behavior.",
+      "Verify all three Gardenia encounters and shared level 22 cap, with R3-D01 applied independently.",
+      "Verify Volkner's approved Kilowattrel substitution remains intact; preserve both Hisuian species and avoid global roster restrictions."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}

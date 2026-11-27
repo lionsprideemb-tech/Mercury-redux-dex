@@ -1,18 +1,19 @@
 {
   "schema": "mercury-boss-owner-review-checkpoint-v1",
-  "parent": "da3f7a0320d442f55542806539ff2585eb31cc17",
+  "parent": "e34199c7497e581d5f0b25697810f71bb6b88813",
   "baseMaster": "MASTER_R3.json",
   "baseMasterBlob": "0dfb467c7107171959335a27c75c81072b8bf046",
-  "review": "OWNER_DECISION_REVIEW_R3_D03.json",
+  "review": "OWNER_DECISION_REVIEW_R3_D04.json",
   "approvedAmendments": [
     "ROSERADE_OWNER_APPROVED_R3_D01.json",
     "MIMIKYU_OWNER_APPROVED_R3_D02.json",
-    "BASCULEGION_OWNER_APPROVED_R3_D03.json"
+    "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+    "GARDENIA_OWNER_APPROVED_R3_D04.json"
   ],
   "progress": {
-    "resolved": 3,
+    "resolved": 4,
     "total": 9,
-    "next": "R3-D04"
+    "next": "R3-D05"
   },
   "encounters": 39,
   "slots": 204,
