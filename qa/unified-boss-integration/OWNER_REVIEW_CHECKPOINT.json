@@ -1,9 +1,9 @@
 {
   "schema": "mercury-boss-owner-review-checkpoint-v1",
-  "parent": "b7788bcb2d0ca5677e02408bc7d431995b2dab5a",
+  "parent": "3226b04e4a2847dca929a42391075c3a154d9b2a",
   "baseMaster": "MASTER_R3.json",
   "baseMasterBlob": "0dfb467c7107171959335a27c75c81072b8bf046",
-  "review": "OWNER_DECISION_REVIEW_R3_D07.json",
+  "review": "OWNER_DECISION_REVIEW_R3_D08.json",
   "approvedAmendments": [
     "ROSERADE_OWNER_APPROVED_R3_D01.json",
     "MIMIKYU_OWNER_APPROVED_R3_D02.json",
@@ -11,12 +11,13 @@
     "GARDENIA_OWNER_APPROVED_R3_D04.json",
     "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
     "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
-    "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json"
+    "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+    "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json"
   ],
   "progress": {
-    "resolved": 7,
+    "resolved": 8,
     "total": 9,
-    "next": "R3-D08"
+    "next": "R3-D09"
   },
   "encounters": 39,
   "slots": 204,

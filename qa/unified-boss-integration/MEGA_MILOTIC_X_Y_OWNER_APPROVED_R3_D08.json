@@ -1,0 +1,205 @@
+{
+  "schema": "mercury-owner-approved-mega-design-amendment-v1",
+  "decisionId": "R3-D08",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "3226b04e4a2847dca929a42391075c3a154d9b2a",
+  "sourceBlobs": {
+    "OWNER_DECISION_REVIEW_R3_D07.json": "152e56749a63fe54646496fab8ff55ab4d4b9869",
+    "OWNER_REVIEW_CHECKPOINT.json": "cf5e8eeeffd35b9c4e8d63ebb2115e1dc245db42"
+  },
+  "historicalEvidence": {
+    "historical": {
+      "name": "Mega Milotic",
+      "target": "SPECIES_MILOTIC_MEGA_BANISHED",
+      "item": "ITEM_MILOTICITE_B",
+      "base": "SPECIES_MILOTIC",
+      "status": "HOLD_CONFLICT_R0517_VS_R0518_ITEM_MILOTICITE",
+      "alternates": [
+        {
+          "target": "SPECIES_MILOTIC_MEGA",
+          "item": "ITEM_MILOTICITE"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "SPECIES_MILOTIC_MEGA_BANISHED",
+          "item": "ITEM_MILOTICITE_B",
+          "routeLines": [
+            {
+              "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+              "blob": "6b640383cef11194dc90f51afcec478284f4ceb2",
+              "line": 30,
+              "text": "{ SPECIES_MILOTIC, SPECIES_MILOTIC_MEGA_BANISHED, ITEM_MILOTICITE_B },"
+            }
+          ],
+          "itemDefinition": {
+            "path": "game/src/data/items.h",
+            "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+            "line": 19410,
+            "text": "    [ITEM_MILOTICITE_B] =\n    {\n        .name = ITEM_NAME(\"Miloticite B\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+          },
+          "speciesDefinition": [
+            {
+              "path": "game/include/constants/species.h",
+              "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+              "line": 2142,
+              "text": "SPECIES_MILOTIC_MEGA_BANISHED = 2010,"
+            }
+          ],
+          "itemDeclaration": [
+            {
+              "path": "game/include/constants/items.h",
+              "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+              "line": 1304,
+              "text": "ITEM_MILOTICITE_B,"
+            }
+          ]
+        },
+        {
+          "target": "SPECIES_MILOTIC_MEGA",
+          "item": "ITEM_MILOTICITE",
+          "routeLines": [
+            {
+              "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+              "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7",
+              "line": 38,
+              "text": "{ SPECIES_MILOTIC, SPECIES_MILOTIC_MEGA, ITEM_MILOTICITE }, // R0518 Milotic Mega"
+            }
+          ],
+          "itemDefinition": {
+            "path": "game/src/data/items.h",
+            "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a",
+            "line": 18364,
+            "text": "    [ITEM_MILOTICITE] =\n    {\n        .name = ITEM_NAME(\"Miloticite\"),\n        .price = 0,\n        .holdEffect = HOLD_EFFECT_MEGA_STONE,\n        .description = COMPOUND_STRING(\n            \"A Mega Stone for its\\n\"\n            \"linked Pokémon. Hold\\n\"\n            \"to Mega Evolve.\"),\n        .pocket = POCKET_ITEMS,\n        .sortType = ITEM_TYPE_MEGA_STONE,\n        .type = ITEM_USE_BAG_MENU,\n        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,"
+          },
+          "speciesDefinition": [
+            {
+              "path": "game/include/constants/species.h",
+              "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698",
+              "line": 2222,
+              "text": "SPECIES_MILOTIC_MEGA = 2087,"
+            }
+          ],
+          "itemDeclaration": [
+            {
+              "path": "game/include/constants/items.h",
+              "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d",
+              "line": 1246,
+              "text": "ITEM_MILOTICITE,"
+            }
+          ]
+        }
+      ],
+      "dsBinding": null,
+      "productionAllowed": false
+    },
+    "design": {
+      "repository": "lionsprideemb-tech/Mercury-redux-dex",
+      "commit": "8967c1a4ed1c2e470e83a20001aa70171849f428",
+      "path": "docs/CYNTHIA_MEGA_MILOTIC_GAMEPLAY_AUTHORITY_2026-11-27.md",
+      "blob": "e4f1ac4a03d1203fd51c8c7aa37ef17df4dce250",
+      "record": "# Cynthia — Mega Milotic approved gameplay authority (2026-11-27)\n\nExplicit owner approval. Design authority only; native implementation and QA pending.\n\n## Species and Champion identity\n- Water/Fairy, 640 BST: HP 95, Attack 60, Defense 109, Special Attack 135, Special Defense 155, Speed 86. Preserve recovered September 15 R8 design record R0517; do not substitute R0518 Elite Redux donor stats.\n- Cynthia's Champion Mega. Garchomp remains her highest-level signature ace in all three difficulty tiers. Exact levels, cap, teams, field effects and AI remain separate design review.\n- Miloticite historical stone name; verify final symbolic item/form route (REV6 ITEM_MILOTICITE; R8 text also uses Milotite). No new production IDs.\n- Divine Elegance is the exclusive Mega primary, replacing historical Multiscale. Innates remain Marvel Scale, Competitive, Serene Grace. Do not add Multiscale as an extra innate or change regular Milotic. Historical source differences for regular Milotic are not resolved by this approval.\n\n## Divine Elegance\n- Successful damaging Water- or Fairy-type moves restore HP equal to 25% of actual HP damage inflicted; effective move type governs eligibility. No bonus for theoretical overkill, failed/missed/protected/immune attacks or damage not actually inflicted on target HP. No direct damage modifier. Preserve original move effects and normal recovery restrictions.\n- Direct HP-restoring moves gain 1.3x their normal healing amount (e.g. ordinary half-max-HP Recover becomes 65% before rounding/caps). Preserve move-specific recovery conditions and missing-HP caps. Exclude passive recovery, held items and Divine Elegance's own damage-based recovery from the multiplier. Do not recursively trigger recovery; no additional healing source on a failed recovery event.\n- Ordinary healing prevention, Psychic Noise, Heal Block and bleeding remain applicable; preserve standard immunity, protection and counterplay. Native drain interactions, multi-hit/multi-target aggregation and rounding, Substitute, Liquid Ooze and ability suppression require QA; do not imply new global rules or an immunity override. Native effects and actual damage accounting must not be double counted.\n- No field advantage is implicitly activated by this signature. Preserve ordinary innate toggle and applicable suppression.\n\n## Cynthia battle set\nBold nature; Miloticite; Scald / Moonblast / Calm Mind / Recover. Final level pending Champion roster review. Scald and Moonblast ordinary secondary effects benefit from Serene Grace under existing rules, not hard-coded new rates. Recover confirmed in R8 inherited Mercury level-up data at level 28. Scald appears in distinct donor row R0518; exact final Mercury access and parameters for all four require native reconciliation. No unapproved learnset overhaul.\n\n## Historical recovery and preservation\nMercury-redux-dex data/pokedex/completion_overlay_r8.json.gz.b64 blob e68f6dedd897406f3368d17c17241335a966d11a and design_completion_118.json.gz.b64 blob a8647c5b01d5296e2904df1206865db6d4ce7b32: R0517 completed design 95/60/109/135/155/86, 640, Multiscale and Marvel Scale/Competitive/Serene Grace, inherited Mercury level-up list. Earlier review_overlay_r7.json.gz.b64 blob 352966614352863a7f48c75fa32147ff6c4f5bc8 records 60 Attack/135 Sp. Atk recovered and other stats R7 proposal; R8 completion carried those into owner-authorized design package. This approval explicitly preserves the complete spread. Separate R0518 donor 95/69/110/129/156/81 is not Cynthia's authority.\nStage23 Mega master and Stage4 2026-09-12 graphics validation preserve Cynthia's owner-approved artwork; historical front/back bindings gMonFrontPic_MercuryER12_R0518_MiloticMega and gMonBackPic_MercuryER12_R0518_MiloticMega, indexed 64x128 animation and 64x64 back, normal/shiny 16-entry palettes; Stage4 shared 22/22 checks not full native compile. R8 sprite_completion_r8.json.gz.b64 blob 0cd36a0160fae30f78b0efa05130b65f1d1efb6c exact staged GBA atlas identity R0517. Preserve exact artwork; no replacement, new approval or DS acceptance inferred. Dedicated icon and native binding unresolved.\nPreserve historical Cynthia roster Spiritomb/Roserade/Togekiss/Lucario/Mega Milotic/Garchomp, Lucian consolidated d8c7d80a3cbd7eca84e8b4de584c25b988239e88 and all prior approved species, fields, artwork and decisions. No Champion fields approved here.\n\n## Native QA gates\nEffective type, actual target HP delta and overkill, immune/missed/protected hits, substitute and multi-target/multi-hit accounting, drain ordering and applicable restrictions, Heal Block/Psychic Noise/bleeding, missing-HP cap and rounding, direct move vs passive/item/ability recovery and recursion prevention, status and Marvel Scale, Competitive, Serene Grace, global innate toggle and ability suppression, Mega transition/stone, exact move access and effects, legitimate adaptive AI and ordinary counterplay. Native combined runtime reconstruction, DS graphics/icon and form/stone acceptance pending. No GitHub Actions, main changes, production IDs, purchases, runtime edits, artwork changes or playable ROM modifications.\n"
+    }
+  },
+  "ownerAuthority": "Explicit owner approval of Mega Milotic X and Y as distinct evolutions using R0517 and R0518 respectively; approved design packages subject to native QA.",
+  "resolution": {
+    "scope": "Two distinct Mega Evolutions; regular Milotic unchanged",
+    "forms": [
+      {
+        "name": "Mega Milotic X",
+        "designRecord": "R0517",
+        "role": "The Divine Guardian",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 95,
+          "atk": 60,
+          "def": 109,
+          "spa": 135,
+          "spd": 155,
+          "spe": 86
+        },
+        "bst": 640,
+        "primary": "Divine Elegance",
+        "innates": [
+          "Marvel Scale",
+          "Competitive",
+          "Serene Grace"
+        ],
+        "stoneDisplayName": "Miloticite X",
+        "signatureMoveset": [
+          "Scald",
+          "Moonblast",
+          "Calm Mind",
+          "Recover"
+        ],
+        "signatureMechanics": "Preserve exact prior Divine Elegance authority: damaging effective Water/Fairy moves restore 25% of actual target HP damage; direct HP-restoring moves heal 1.3x normal amount; retain all historical restrictions, counterplay and QA.",
+        "trainer": "Cynthia",
+        "nature": "Bold",
+        "nativeBinding": null
+      },
+      {
+        "name": "Mega Milotic Y",
+        "designRecord": "R0518",
+        "role": "The Ocean Siren",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 95,
+          "atk": 69,
+          "def": 110,
+          "spa": 129,
+          "spd": 156,
+          "spe": 81
+        },
+        "bst": 640,
+        "primary": "Siren's Song",
+        "innates": [
+          "Liquid Voice",
+          "Punk Rock",
+          "Competitive"
+        ],
+        "stoneDisplayName": "Miloticite Y",
+        "signatureMoveset": [
+          "Hyper Voice",
+          "Psychic Noise",
+          "Ice Beam",
+          "Calm Mind"
+        ],
+        "signatureMechanics": "Damaging sound-based moves gain 20% power and ignore positive target Special Defense stages; preserve ordinary negative stages, immunity and counterplay. Native stacking and effect ordering pending QA.",
+        "trainer": null,
+        "nativeBinding": null
+      }
+    ],
+    "preserveCynthiaEncounters": "All three approved encounters retain X, existing levels, nature, four moves, other encounter parameters and team composition; historical Miloticite label maps to approved display name Miloticite X at design layer only. Garchomp remains highest-level signature ace.",
+    "artwork": "Preserve both historical artwork selections and records; no replacements, new artwork approvals, or inferred native binding. Historical R0517 vs R0518 asset cross-reference is not resolved by design labels.",
+    "nativeRoute": "Retain ITEM_MILOTICITE and ITEM_MILOTICITE_B evidence and historical species constants without selecting or allocating a native route. Display names approved only.",
+    "preserveRegularMilotic": true,
+    "preserveOtherApprovals": true
+  },
+  "applicationContract": {
+    "precedence": "Amend Mega Milotic design identity only; preserve immutable historical records and Cynthia's X encounter authority. Native stone, art and form binding hold remains.",
+    "nativeQA": [
+      "Recover exact approved front/back, shiny palettes, icon and DS resource identities for each design record; reconcile cross-referenced historical donor assets without substitution; prove distinct native forms and Mega Stone route mappings before implementation.",
+      "Verify Liquid Voice effective typing for Hyper Voice and Psychic Noise; preserve Psychic Noise healing-prevention effect after type conversion; verify immunity, sound flags, STAB, secondary effects and eligible learnset access. Do not assume Psychic Noise retains Psychic type after conversion.",
+      "Verify Siren's Song 1.2x damaging sound modifier, Punk Rock stacking/rounding and defensive effect, bypass only positive Special Defense stages and no global behavior changes; verify suppression, innate toggle and Competitive interactions.",
+      "Retain all prior Divine Elegance QA from historical authority: effective type, actual HP damage, overkill, misses, immunity, protection, Substitute, multi-hit/target, drain ordering, direct vs passive healing, no recursion, healing prevention and caps, ability suppression, Marvel Scale, Competitive and Serene Grace.",
+      "Verify regular Milotic unchanged; X and Y independent resource and item bindings, legal Mega transition and reversion, save/recording compatibility, all four moves for each, Cynthia all three difficulty tiers and adaptive AI; no Y encounter assignment inferred."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
