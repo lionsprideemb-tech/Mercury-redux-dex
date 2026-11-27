@@ -1,0 +1,225 @@
+{
+  "schema": "mercury-owner-approved-species-amendment-v1",
+  "decisionId": "R3-D03",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "da3f7a0320d442f55542806539ff2585eb31cc17",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT.json": "cf23395796ebe2e0383ff50b0fa9f177d2de4e08",
+    "OWNER_DECISION_REVIEW_R3_D02.json": "118e54f1cbb7e6e845d85f5a7e00c84a52b96fe6",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d",
+    "COMPATIBILITY_EVIDENCE_R2.json": "576ee0abef24036bd7fd03e9b58c1973b8e46954"
+  },
+  "ownerAuthority": "Explicit current owner confirmation of both packages and encounter as presented in recovered review; earlier base primary conflict retained as provenance. Female package is reaffirmed by owner, not independently verified against original November 25 record in this pass.",
+  "historicalEvidence": {
+    "boss": "Crasher Wake",
+    "tier": "Pro Trainer",
+    "slot": 5,
+    "species": "Basculegion Male",
+    "level": 41,
+    "recordedPrimary": "Reckless",
+    "primaryEvidence": "Reckless",
+    "primaryOptions": [
+      "Swift Swim",
+      "Adaptability",
+      "Mold Breaker"
+    ],
+    "primaryStatus": "DIFFERS_FROM_HISTORICAL_OPTIONS",
+    "recordedInnates": null,
+    "innateEvidence": [
+      "Rock Head",
+      "Water Veil",
+      "Cursed Body"
+    ],
+    "innateStatus": "RECOVERED_APPROVED_MAP",
+    "recordedNature": null,
+    "natureStatus": "UNSPECIFIED_NO_INFERENCE",
+    "historicalCandidates": [
+      {
+        "index": 758,
+        "display": "Basculegion Male",
+        "layer": "Batch020 locked base",
+        "primary": [
+          "Swift Swim",
+          "Adaptability",
+          "Mold Breaker"
+        ],
+        "innates": [
+          "Rock Head",
+          "Water Veil",
+          "Cursed Body"
+        ],
+        "rawCandidates": [
+          {
+            "name": "Swift Swim",
+            "candidateCount": 1
+          },
+          {
+            "name": "Adaptability",
+            "candidateCount": 1
+          },
+          {
+            "name": "Mold Breaker",
+            "candidateCount": 1
+          },
+          {
+            "name": "Rock Head",
+            "candidateCount": 1
+          },
+          {
+            "name": "Water Veil",
+            "candidateCount": 1
+          },
+          {
+            "name": "Cursed Body",
+            "candidateCount": 1
+          }
+        ]
+      }
+    ],
+    "localAuthority": {
+      "innates": [
+        "Rock Head",
+        "Water Veil",
+        "Cursed Body"
+      ],
+      "source": "b05db451189a08eb590785381cf60430f958b6cb",
+      "scope": "approved team historical map",
+      "provisional": false
+    },
+    "mega": null,
+    "heldItem": "Mystic Water",
+    "moves": [
+      "Flip Turn",
+      "Wave Crash",
+      "Double-Edge",
+      "Shadow Claw"
+    ],
+    "nativeCompatibility": "NOT_RUN"
+  },
+  "species": {
+    "male": {
+      "name": "Basculegion Male",
+      "sourceConstant": "SPECIES_BASCULEGION_M",
+      "primaryOptions": [
+        "Swift Swim",
+        "Reckless",
+        "Mold Breaker"
+      ],
+      "innates": [
+        "Rock Head",
+        "Water Veil",
+        "Cursed Body"
+      ]
+    },
+    "female": {
+      "name": "Basculegion Female",
+      "primaryOptions": [
+        "Swift Swim",
+        "Adaptability",
+        "Mold Breaker"
+      ],
+      "innates": [
+        "Water Veil",
+        "Cursed Body",
+        "Competitive"
+      ]
+    }
+  },
+  "mechanics": {
+    "recklessRockHead": "Retain Reckless 20% damage bonus on eligible recoil moves even when Rock Head prevents recoil.",
+    "waterVeil": "Preserve enhanced burn immunity and automatic Aqua Ring recovery; no global ability redesign."
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "previous": {
+        "slot": 5,
+        "species": "Basculegion Male",
+        "level": 41,
+        "nature": null,
+        "heldItem": "Mystic Water",
+        "selectedPrimary": "Reckless",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Flip Turn",
+          "Wave Crash",
+          "Double-Edge",
+          "Shadow Claw"
+        ],
+        "sourceRecord": {
+          "species": "Basculegion Male",
+          "level": 41,
+          "primary": "Reckless",
+          "item": "Mystic Water",
+          "moves": [
+            "Flip Turn",
+            "Wave Crash",
+            "Double-Edge",
+            "Shadow Claw"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 5,
+        "species": "Basculegion Male",
+        "level": 41,
+        "nature": null,
+        "heldItem": "Mystic Water",
+        "selectedPrimary": "Reckless",
+        "innates": [
+          "Rock Head",
+          "Water Veil",
+          "Cursed Body"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Flip Turn",
+          "Wave Crash",
+          "Double-Edge",
+          "Shadow Claw"
+        ],
+        "sourceRecord": {
+          "species": "Basculegion Male",
+          "level": 41,
+          "primary": "Reckless",
+          "item": "Mystic Water",
+          "moves": [
+            "Flip Turn",
+            "Wave Crash",
+            "Double-Edge",
+            "Shadow Claw"
+          ]
+        },
+        "nativeBinding": null
+      }
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Apply owner-confirmed packages to corresponding regular male and female Basculegion only; male Reckless supersedes older Adaptability option; preserve immutable R1 and other encounter fields.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "Verify Reckless 20% bonus on eligible recoil attacks with Rock Head preventing recoil; preserve normal recoil eligibility and ability suppression behavior.",
+      "Verify enhanced Water Veil burn immunity and automatic Aqua Ring recovery, including timing and non-stacking.",
+      "Verify Shadow Claw native learnset compatibility; do not silently add a learnset entry or substitute a move.",
+      "Verify both sex-specific identities, selectable primary options, innate routing, form-specific resources, AI and native battle behavior."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityChanges": false
+  }
+}
