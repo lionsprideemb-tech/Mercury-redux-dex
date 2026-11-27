@@ -1,0 +1,101 @@
+{
+  "schema": "mercury-r6-rotom-ds-donor-route-evidence-v1",
+  "parent": "636b849d148771aa76b2ca5389ada05960786ffa",
+  "status": "PINNED_DS_DONOR_IMPLEMENTATION_RECOVERED_COMBINED_NATIVE_PENDING",
+  "source": {
+    "repository": "pret/pokeplatinum",
+    "commit": "c248fb3f8cc9934ded800e489567c5c0eeee92eb",
+    "path": "src/pokemon.c",
+    "blob": "2700366a181d78c2c6543f3846bc9e94165086e0",
+    "function": "Pokemon_SetRotomForm",
+    "lineRange": [
+      4520,
+      4579
+    ]
+  },
+  "verifiedBehavior": {
+    "speciesGuard": "SPECIES_ROTOM",
+    "formMoveArray": [
+      "MOVE_NONE",
+      "MOVE_OVERHEAT",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_BLIZZARD",
+      "MOVE_AIR_SLASH",
+      "MOVE_LEAF_STORM"
+    ],
+    "oldFormMoves": "Replace first old appliance move with new form move; remove other obsolete appliance moves, shift slots as needed",
+    "newFormMove": "Use empty slot or provided moveSlot when full",
+    "baseFallback": "MOVE_THUNDER_SHOCK if first slot empty",
+    "postChange": [
+      "Set MON_DATA_FORM",
+      "Pokemon_CalcAbility",
+      "Pokemon_CalcLevelAndStats"
+    ],
+    "levelupRoute": "Pokemon_GetFormNarcIndex used by Pokemon_LoadLevelUpMovesOf"
+  },
+  "relatedSources": [
+    {
+      "path": "src/pokemon_icon.c",
+      "blob": "e6eb5d350c505c63550823b502fb91e18d3c8187",
+      "line": 83,
+      "behavior": "IconTilesIndex(ICON_ROTOM_HEAT) + form - 1"
+    }
+  ],
+  "historicalMercuryEvidence": "927bcf183d325a0fe58ab488d79cc397ec0fba27",
+  "affectedEncounters": [
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "form": "Rotom-Wash",
+      "move": "Hydro Pump"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "form": "Rotom-Wash",
+      "move": "Hydro Pump"
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "form": "Rotom-Wash",
+      "move": "Hydro Pump"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 3,
+      "form": "Rotom-Heat",
+      "move": "Overheat"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "form": "Rotom-Heat",
+      "move": "Overheat"
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "form": "Rotom-Heat",
+      "move": "Overheat"
+    }
+  ],
+  "qa": [
+    "Guard form range and selected replacement slot before calling donor route",
+    "Verify combined Mercury appliance acquisition route, cancel behavior, full move slots, old form moves, base reversion and non-appliance move preservation",
+    "Verify type/ability/stat recalculation and innate context, form resources, save/recording round trip, all six boss movesets unchanged"
+  ],
+  "limitations": [
+    "Donor source only; not a verified Mercury native binding",
+    "Pinned room script not recovered at newer default-branch path; no acquisition route claimed",
+    "No historical GBA numeric IDs copied"
+  ],
+  "nativeBindings": 0,
+  "productionAllowed": false
+}
