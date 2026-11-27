@@ -1,0 +1,273 @@
+{
+  "schema": "mercury-boss-owner-approved-innate-packages-v1",
+  "decisionId": "R4-D04",
+  "date": "2026-11-27",
+  "parent": "d013fc11f46027bb2f969113b09d4df73d23bc33",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "8cf4a19ccbe092973b5e9020e7254be4ff2a8e3a",
+    "OWNER_DECISION_REVIEW_R4_D03.json": "feae541b003ab455be46744411fb09d2955af3ec",
+    "ENCOUNTERS_R4_D03_OWNER_APPROVED.json": "908390c4b2a8621d3e9e1fa9b300246a88bd0170"
+  },
+  "ownerAuthority": "Explicit owner approval permanently finalizing both provisional innate packages across all five matching encounters.",
+  "selection": {
+    "Copperajah": [
+      "Strong Jaw",
+      "Battle Armor",
+      "Rock Head"
+    ],
+    "Hisuian Avalugg": [
+      "Battle Armor",
+      "Frostmaw",
+      "Rock Head"
+    ]
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Copperajah",
+      "previous": null,
+      "innates": [
+        "Strong Jaw",
+        "Battle Armor",
+        "Rock Head"
+      ],
+      "scope": "permanent species-wide design authority; named regular species/form only",
+      "selectedPrimary": "Heavy Metal",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Copperajah",
+      "previous": null,
+      "innates": [
+        "Strong Jaw",
+        "Battle Armor",
+        "Rock Head"
+      ],
+      "scope": "permanent species-wide design authority; named regular species/form only",
+      "selectedPrimary": "Heavy Metal",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Hisuian Avalugg",
+      "previous": null,
+      "innates": [
+        "Battle Armor",
+        "Frostmaw",
+        "Rock Head"
+      ],
+      "scope": "permanent species-wide design authority; named regular species/form only",
+      "selectedPrimary": "Sturdy",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "previous": null,
+      "innates": [
+        "Battle Armor",
+        "Frostmaw",
+        "Rock Head"
+      ],
+      "scope": "permanent species-wide design authority; named regular species/form only",
+      "selectedPrimary": "Strong Jaw",
+      "nativeAvailability": "UNVERIFIED"
+    },
+    {
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "previous": null,
+      "innates": [
+        "Battle Armor",
+        "Frostmaw",
+        "Rock Head"
+      ],
+      "scope": "permanent species-wide design authority; named regular species/form only",
+      "selectedPrimary": "Strong Jaw",
+      "nativeAvailability": "UNVERIFIED"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "species": "Copperajah",
+      "slots": [
+        {
+          "boss": "Byron",
+          "tier": "Ace Trainer",
+          "slot": 2,
+          "primary": "Heavy Metal",
+          "moves": [
+            "Heavy Slam",
+            "Heat Crash",
+            "High Horsepower",
+            "Power Whip"
+          ],
+          "item": "Sitrus Berry"
+        },
+        {
+          "boss": "Byron",
+          "tier": "Pro Trainer",
+          "slot": 2,
+          "primary": "Heavy Metal",
+          "moves": [
+            "Heavy Slam",
+            "Heat Crash",
+            "High Horsepower",
+            "Power Whip"
+          ],
+          "item": "Assault Vest"
+        }
+      ],
+      "historicalStatus": "PROVISIONAL_RECORDED",
+      "workbookCandidates": [],
+      "candidateInnates": [
+        "Strong Jaw",
+        "Battle Armor",
+        "Rock Head"
+      ],
+      "localAuthority": {
+        "innates": [
+          "Strong Jaw",
+          "Battle Armor",
+          "Rock Head"
+        ],
+        "primaryOptions": [
+          "Sheer Force",
+          "Heavy Metal",
+          "Sturdy"
+        ],
+        "source": "1c89de7c7c94d779f6badc6fe746935abfebc8fe",
+        "scope": "approved species package",
+        "provisional": true
+      },
+      "sourceEvidence": [
+        {
+          "key": "SPECIES_COPPERAJAH",
+          "name": "Copperajah",
+          "blob": "d339d9936e76dbf555928ab7cf7f8abb9f14415b",
+          "path": "data/pokedex/shard_08.json.gz.b64",
+          "primaryOptions": [
+            "Sheer Force",
+            "Heavy Metal",
+            "Battle Armor"
+          ],
+          "innates": [
+            "Shell Armor",
+            "Clear Body",
+            "Prism Scales"
+          ],
+          "types": [
+            "Steel"
+          ],
+          "overlays": [
+            {
+              "path": "data/pokedex/source_overlay_05.json.gz.b64",
+              "blob": "5392ca1900496c1019ae5de2582b41ea145a234d",
+              "primaryOptions": [
+                "Sheer Force",
+                "Heavy Metal"
+              ],
+              "innates": [],
+              "approvalStatus": "APPROVED"
+            }
+          ]
+        }
+      ],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    },
+    {
+      "species": "Hisuian Avalugg",
+      "slots": [
+        {
+          "boss": "Candice",
+          "tier": "Trainer",
+          "slot": 2,
+          "primary": "Sturdy",
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "item": "Sitrus Berry"
+        },
+        {
+          "boss": "Candice",
+          "tier": "Ace Trainer",
+          "slot": 3,
+          "primary": "Strong Jaw",
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "item": "Rocky Helmet"
+        },
+        {
+          "boss": "Candice",
+          "tier": "Pro Trainer",
+          "slot": 3,
+          "primary": "Strong Jaw",
+          "moves": [
+            "Ice Fang",
+            "Jagged Fangs",
+            "Body Press",
+            "Recover"
+          ],
+          "item": "Rocky Helmet"
+        }
+      ],
+      "historicalStatus": "PROVISIONAL_RECORDED",
+      "workbookCandidates": [],
+      "candidateInnates": [
+        "Battle Armor",
+        "Frostmaw",
+        "Rock Head"
+      ],
+      "localAuthority": {
+        "innates": [
+          "Battle Armor",
+          "Frostmaw",
+          "Rock Head"
+        ],
+        "source": "417bf291449fe050980598bebcd3a53f76ecd1cf",
+        "scope": "approved team historical map",
+        "provisional": true
+      },
+      "sourceEvidence": [],
+      "status": "HOLD_NO_AUTOMATIC_SELECTION"
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Replace provisional status with permanent design authority for named species/forms only; apply exact overrides to previously empty encounter packages, preserve all primary options and selections, typing, stats, artworks, movesets, other forms, fields and mechanics.",
+    "nativeQA": [
+      "Verify exact native Copperajah and Hisuian Avalugg species/form identities and three-innate routing, including ability toggle, suppression, save/replay and no changes to other forms or species.",
+      "Verify Copperajah Heavy Metal and weight-dependent Heavy Slam/Heat Crash, Battle Armor critical-hit protection and historical damage reduction, Strong Jaw and Rock Head only on eligible moves; do not grant new move access or change its current four moves.",
+      "Verify Hisuian Avalugg's selected Sturdy and Strong Jaw primaries by tier, Frostmaw eligibility and historical frostbite proc, Ice Fang and Jagged Fangs flags and existing secondary effects, Battle Armor, Rock Head, Body Press and Recover interactions.",
+      "Verify protected fields, ability stacking, move eligibility, AI and balance under all difficulties; preserve competing historical source evidence. Native QA not run; production binding blocked."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false,
+    "globalAbilityMechanicsChanged": false
+  }
+}
