@@ -1,0 +1,5370 @@
+{
+  "schema": "mercury-boss-owner-approved-training-v1",
+  "decisionId": "R4-D06",
+  "date": "2026-11-27",
+  "parent": "eba5049dcf5a59d71dce59bb011013f8a4c57f21",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "sourceBlobs": {
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "357eb67e5f645126368a38f76f903891d1b9d4a0",
+    "OWNER_DECISION_REVIEW_R4_D06_PROPOSAL.json": "a4b9f0fbe347a260766cfbf98ea0f61371fa1c86",
+    "ENCOUNTERS_R4_D05_OWNER_APPROVED.json": "008b2e1d90804a60e26898032268f50e883911b4",
+    "IV_EV_TRAINING_PROPOSED_R4_D06.json": "a9ecd0a0582a2c276215ed8e3597794b1ba40bb9",
+    "MASTER_R3_OWNER_APPROVED.json": "8b3001a34989e6f49039feeeef010f56d0f6c070",
+    "ENCOUNTERS_R3_OWNER_APPROVED.json": "9f181979834c5332e9fa1f72cf4cb27d75a80d40"
+  },
+  "ownerAuthority": "Explicit approval of all 204 exact training assignments at pinned commit eba5049dcf5a59d71dce59bb011013f8a4c57f21, uniform per-stat IVs 15/25/31 and per-Pokemon EV totals 0/256/508.",
+  "policy": "Proposed extension of Aaron's approved tier training framework to all bosses; per-stat IVs uniform, no zero-Speed exceptions; EVs per Pokémon, not shared per team. No AI changes. Exact existing Aaron Pro spread retained.",
+  "tierConfig": {
+    "Trainer": {
+      "iv": 15,
+      "ev": 0
+    },
+    "Ace Trainer": {
+      "iv": 25,
+      "ev": 256
+    },
+    "Pro Trainer": {
+      "iv": 31,
+      "ev": 508
+    }
+  },
+  "counts": {
+    "encounters": 39,
+    "slots": 204,
+    "newFrameworkEncounters": 36,
+    "existingFrameworkNewAllocation": 1,
+    "existingCompleteEncounters": 2,
+    "existingCompleteSlots": 12,
+    "newSlots": 192,
+    "byTier": {
+      "Trainer": 60,
+      "Ace Trainer": 68,
+      "Pro Trainer": 76
+    }
+  },
+  "encounterOverrides": [
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Geodude",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Onix",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Cranidos",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Geodude",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 124,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Onix",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Cranidos",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Geodude",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Onix",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Lileep",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Cranidos",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Turtwig",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Cherrim",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Turtwig",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Lombre",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 124,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Cherrim",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Grotle",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Lombre",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Hisuian Voltorb",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Cherrim",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Drifblim",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Haunter",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Rotom",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Mismagius",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Drifblim",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Lampent",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 4,
+        "spa": 124,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Hisuian Zoroark",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mismagius",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Rotom",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Drifblim",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Lampent",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Mimikyu",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Hisuian Zoroark",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mismagius",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Hawlucha",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Medicham",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Toxicroak",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Hawlucha",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 124,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 4
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, hp, spe. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 128,
+        "def": 0,
+        "spa": 64,
+        "spd": 0,
+        "spe": 64
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Mixed Lucario: physical priority/coverage, Aura Sphere and Speed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Annihilape",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 124,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Medicham",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Toxicroak",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Hawlucha",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 4
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, hp, spe. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 128
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Mixed Lucario: physical priority/coverage, Aura Sphere and Speed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Annihilape",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Medicham",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Sneasler",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Toxicroak",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Pelipper",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Lanturn",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Gastrodon",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Floatzel",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Pelipper",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Lanturn",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 124,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Ludicolo",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Gastrodon",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Floatzel",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Pelipper",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Lanturn",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Ludicolo",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gastrodon",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Basculegion Male",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Floatzel",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Steelix",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Hisuian Sliggoo",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Bronzong",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Bastiodon",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Steelix",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 124,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Copperajah",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 124,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Hisuian Sliggoo",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 124,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Bronzong",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Bastiodon",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Steelix",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 252,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Copperajah",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Metagross",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Hisuian Sliggoo",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Bronzong",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Bastiodon",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Alolan Ninetales",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Hisuian Avalugg",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Lapras",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Mamoswine",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Alolan Ninetales",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spe, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Froslass",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 4,
+        "def": 124,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Lapras",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 124,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mamoswine",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Alolan Ninetales",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spe, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Froslass",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 252,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Lapras",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Weavile",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mamoswine",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Raichu",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Electivire",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Mega Luxray",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Kilowattrel",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 4,
+        "spa": 124,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Electivire",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Luxray",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Kilowattrel",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Magnezone",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Eelektross",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Electivire",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mega Luxray",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Vespiquen",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Vikavolt",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Araquanid",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Heracross",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Scizor",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "EXISTING_APPROVED_FRAMEWORK",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Vikavolt",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 124,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Araquanid",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 124,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Kleavor",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Heracross",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Volcarona",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 4,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 4,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Scale Aaron's historical Pro priorities to approved 256 EV total; exact Ace spread is proposed."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Vikavolt",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Araquanid",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Kleavor",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Scizor",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Volcarona",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "EXISTING_APPROVED_EXACT_SPREAD",
+      "rationale": "Preserve exact approved Aaron Pro EV spread."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Whiscash",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Donphan",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Nidoqueen",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Rhyperior",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Hippowdon -> Mega Hippowdon",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Donphan",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 4,
+        "def": 124,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Nidoqueen",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 124,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Rhyperior",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 124,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Hippowdon -> Mega Hippowdon",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Donphan",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 252,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 4,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spd, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Nidoqueen",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gliscor",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Delta Flygon",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Hippowdon -> Mega Hippowdon",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Rapidash",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Houndoom",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Chandelure",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Infernape",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Rapidash",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Houndoom",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Chandelure",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Infernape",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 124,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Tortemple",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Houndoom",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gyarevelry",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Infernape",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Mr. Mime",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Espeon",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Slowking",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Alakazam",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Gallade",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Bronzong -> Mega Bronzong",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Mr. Mime",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spe, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Espeon",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Slowking",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Alakazam",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Gallade",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Bronzong -> Mega Bronzong",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 4,
+        "def": 0,
+        "spa": 124,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Mr. Mime",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 4,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spe, spa. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Sopranice",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Wyrdeer",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 4,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, atk, def. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Alakazam",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Gallade",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Bronzong -> Mega Bronzong",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 4,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, spa, atk. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Spiritomb",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Togekiss",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 4,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "ivs": {
+        "hp": 15,
+        "atk": 15,
+        "def": 15,
+        "spa": 15,
+        "spd": 15,
+        "spe": 15
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evTotal": 0,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Zero EVs by proposed difficulty framework."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Spiritomb",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Togekiss",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 128,
+        "atk": 0,
+        "def": 124,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "ivs": {
+        "hp": 25,
+        "atk": 25,
+        "def": 25,
+        "spa": 25,
+        "spd": 25,
+        "spe": 25
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 128,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 124
+      },
+      "evTotal": 256,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Spiritomb",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Roserade",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Togekiss",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: spa, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Lucario",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 4,
+        "spe": 0
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: hp, def, spd. Based on approved moves, nature and team role; not native-tested."
+    },
+    {
+      "decisionId": "R4-D06",
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 4,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "evTotal": 508,
+      "sourceAuthority": "PROPOSED",
+      "rationale": "Role-based stat priorities: atk, spe, hp. Based on approved moves, nature and team role; not native-tested."
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Effective encounter training and slot training are the final R4 authority. Existing Aaron training objects and sourceRecord proEVs remain unchanged historical authority; the previously pending Ace allocation is now resolved by exact approved R4 assignments. Source proEVs never apply to Trainer or Ace tiers by implication. Preserve all other encounter and slot fields, species and artwork.",
+    "nativeQA": [
+      "Verify actual native IV/EV representation, limits, effective stat rounding and nature interactions, all 204 slots and 39 encounters.",
+      "Verify uniform per-stat IVs and exact per-stat EVs, no random rerolls or hidden stat bonuses, preserve Mega training through transition/reversion.",
+      "Check early Gym Pro challenge, cap fairness, Trick Room and Analytic speed tradeoffs, custom abilities, field effects and adaptive AI; no existing AI rules changed.",
+      "Preserve Aaron historical 15/0, 25/256, 31/508 framework and exact approved Pro spreads; Trainer has no EVs despite sourceRecord proEV references.",
+      "Revisit spreads only through explicit owner-approved amendment if native QA finds balance/implementation issues."
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false,
+    "learnsetsChanged": false
+  }
+}

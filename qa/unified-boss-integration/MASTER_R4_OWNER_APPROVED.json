@@ -1,0 +1,1904 @@
+{
+  "schema": "mercury-unified-boss-integration-master-r4-v1",
+  "release": 4,
+  "status": "OWNER_REVIEW_COMPLETE_NATIVE_BLOCKED",
+  "parentR2": "04226a363337684b21868e953efdece029cfb590",
+  "sourceBlobs": {
+    "MASTER_R2.json": "9ef00ca3355cbf3417a0fe7c2dc96281362ac883",
+    "FORM_RESOURCE_EVIDENCE_R3.json": "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+    "GBA_MIGRATION_EVIDENCE_R3.json": "6f27c0297aec5a540f317ec0ff9ae272fcb2ee5d",
+    "ARTWORK_BINARY_EVIDENCE_R3_A.json": "ae0b612e9c38272eb23e676042e7116c6637580e",
+    "ARTWORK_BINARY_EVIDENCE_R3_B.json": "99bf884eb29bb5eb1326c8f612288224672228b8",
+    "CUSTOM_LEARNSET_EVIDENCE_R3.json": "9b1584d30d78122d03f45189f0250e3a9418b617",
+    "SUPPLEMENTAL_EVIDENCE_R2.json": "d670837ba1dab17e367b88a95bf5c7ee09ca13b2",
+    "FIELD_CONTRACTS_R2.json": "3b40cf725df54a6236de6b2ef010d690ed37d137",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d",
+    "OWNER_DECISION_REVIEW_R3_D08.json": "e69edbca6f39b902518fb45448e3c7ccf6551f0d",
+    "OWNER_REVIEW_CHECKPOINT.json": "de66bb9bb367e148c91120af1476ceab060399cd",
+    "ROSERADE_OWNER_APPROVED_R3_D01.json": "fb3de3420f266a3cf38221ea62b828f2a99b59ee",
+    "MIMIKYU_OWNER_APPROVED_R3_D02.json": "50f9222f3784bb207b2c8e752a754839e441c346",
+    "BASCULEGION_OWNER_APPROVED_R3_D03.json": "2a239137f6899dd0de608df185b001170a3012fb",
+    "GARDENIA_OWNER_APPROVED_R3_D04.json": "c79c328a93e82a88d3231052132d68ccfb76ee06",
+    "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json": "4fabc93929b4268c92cc83640b59796c902a77a3",
+    "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json": "443aa9e1824890a37fc7b9c861974e5a5b9cd298",
+    "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json": "4ce25e1a2872577b93543674439c9780618cb723",
+    "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json": "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+    "OWNER_REVIEW_CHECKPOINT_R4.json": "357eb67e5f645126368a38f76f903891d1b9d4a0",
+    "OWNER_DECISION_REVIEW_R4_D06_PROPOSAL.json": "a4b9f0fbe347a260766cfbf98ea0f61371fa1c86",
+    "ENCOUNTERS_R4_D05_OWNER_APPROVED.json": "008b2e1d90804a60e26898032268f50e883911b4",
+    "IV_EV_TRAINING_PROPOSED_R4_D06.json": "a9ecd0a0582a2c276215ed8e3597794b1ba40bb9",
+    "MASTER_R3_OWNER_APPROVED.json": "8b3001a34989e6f49039feeeef010f56d0f6c070",
+    "ENCOUNTERS_R3_OWNER_APPROVED.json": "9f181979834c5332e9fa1f72cf4cb27d75a80d40",
+    "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json": "28eb95e3bcb40263d28633112208341ef5b45d43",
+    "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json": "18eb4c7e0e429850db84af0d741b700555aeced8",
+    "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json": "c3cffa5709aee340f53e23745ad18ba0883b97c7",
+    "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json": "1d200a2ac3e6dc9a482406da31b3955edd958181",
+    "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json": "1dc61ca6068944b1b599a1968d38a566f40683f3"
+  },
+  "totals": {
+    "bosses": 13,
+    "encounters": 39,
+    "slots": 204,
+    "moveAssignments": 816,
+    "sourceGbaSymbols": 203,
+    "unresolvedGbaSymbolSlots": 1,
+    "generatedLearnableMatches": 742,
+    "extraExactArrayMatches": 10,
+    "totalHistoricalMoveEvidence": 752,
+    "withoutHistoricalListOrArrayMatch": 64,
+    "megaStoneUsages": 33,
+    "historicalDirectRoutes": 12,
+    "historicalReviewRoutes": 12,
+    "megaConflictUsages": 6,
+    "megaNoHistoricalRoute": 3,
+    "pngFilesIndependentlyHashAndCrcVerified": 16,
+    "artQuartets": 4,
+    "customMoveDefinitions": 5,
+    "ownerDecisions": 15,
+    "nativeBindings": 0,
+    "ownerDecisionsResolved": 15,
+    "r3OwnerDecisions": 9,
+    "r4OwnerDecisions": 6,
+    "primarySelections": 204,
+    "innatePackages": 204,
+    "innateAssignments": 612,
+    "natureAssignments": 204,
+    "trainingSlots": 204
+  },
+  "sourceRecovery": {
+    "spriteRegistry": {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "blob": "6715f35fc91e7d524ac39d8fbb05499640ff09f0"
+    },
+    "gba": {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "learnablesBlob": "16f5e9cea345ba56f3a49476d08c3dc581e315ee",
+      "sources": [
+        {
+          "path": "game/include/constants/species.h",
+          "blob": "ca14aa731e6f77b240f7b0043dd3bed0bf224698"
+        },
+        {
+          "path": "game/include/constants/items.h",
+          "blob": "d3b1b0800eb0f73c1cc373e27999b7468bf51a3d"
+        },
+        {
+          "path": "game/src/data/pokemon/form_change_tables.h",
+          "blob": "aa14e610cc9cbba49ea45a0d51edf0f293b1e525"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_er_standard_base_form_tables.h",
+          "blob": "c67388a7c5652b06df09d91b1193d46fe5525a2d"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_item_audit_i2_mega_routes.h",
+          "blob": "75439fdd7a65832a2883b0a11cfec810ba1c8bf7"
+        },
+        {
+          "path": "game/src/data/pokemon/mercury_item_audit_i3_mega_routes.h",
+          "blob": "6b640383cef11194dc90f51afcec478284f4ceb2"
+        },
+        {
+          "path": "game/src/data/items.h",
+          "blob": "7cf61a6dda84b6f9ab35063ae329265417d7e57a"
+        }
+      ]
+    },
+    "artwork": {
+      "exactStage20R4": "HOLD_BINARY_ARCHIVE_NOT_FOUND",
+      "historicalArchiveSearchLead": [
+        "Pokemon_Mercury_Redux_STAGE20_YANMEGA_HIPPOWDON_TECHNICAL_GBA_CONVERSION_2026-09-13.zip",
+        "Pokemon_Mercury_Redux_CUSTOM_MEGA_GRAPHICS_MASTER_SOURCE_STAGE23_2026-09-13.zip"
+      ],
+      "stage23Reference": "Pokemon_Mercury_Redux_MEGA_INTEGRATION_MASTER_STAGE23_2026-09-13.xlsx (Library retrieval identifies Stage20 R4 authority and prior 74/74 technical validation; actual ZIP not retrieved or verified in R3)",
+      "gyro": "Old GBA species graphics pointer uses regular Gyarados. Exact accepted Gyarevelry artwork remains unlinked.",
+      "delta": "All three planned Delta Flygon family art records remain unapproved.",
+      "luxrayMilotic": "16 total PNG files verified across four quartets; Luxray and Milotic historical donor quartets held as candidates, not definitive boss resources."
+    }
+  },
+  "records": {
+    "forms": "FORM_RESOURCE_EVIDENCE_R3.json",
+    "gba": "GBA_MIGRATION_EVIDENCE_R3.json",
+    "artwork": [
+      "ARTWORK_BINARY_EVIDENCE_R3_A.json",
+      "ARTWORK_BINARY_EVIDENCE_R3_B.json"
+    ],
+    "customLearnsets": "CUSTOM_LEARNSET_EVIDENCE_R3.json",
+    "owner": "OWNER_DECISION_REVIEW_R4_D06.json",
+    "encounters": "ENCOUNTERS_R4_OWNER_APPROVED.json",
+    "r3Owner": "OWNER_DECISION_REVIEW_R3_D09.json",
+    "r3Encounters": "ENCOUNTERS_R3_OWNER_APPROVED.json",
+    "trainingAuthority": "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+    "r4Audit": "ENCOUNTER_COMPLETION_AUDIT_R4.json",
+    "r4Checkpoint": "OWNER_REVIEW_CHECKPOINT_R4.json"
+  },
+  "nativeContract": {
+    "status": "BLOCKED_COMBINED_DS_SOURCE_RECONSTRUCTION",
+    "rules": [
+      "Use exact historical symbolic identities, no old numeric ID copying.",
+      "Require verified DS species/form/item route and resource package; no placeholders, donor variants or art approval by implication.",
+      "Native move legality and exact level/TM/tutor/egg route, custom fangs and launcher flags, field timers and independent event dispatch require combined native QA.",
+      "Do not treat PNG checks as pixel conversion, palette acceptance, animation acceptance or native compile."
+    ],
+    "fieldDurations": {
+      "eliteFour": {
+        "Trainer": {
+          "mode": "FINITE",
+          "turns": 2
+        },
+        "Ace Trainer": {
+          "mode": "FINITE",
+          "turns": 6
+        },
+        "Pro Trainer": {
+          "mode": "NO_TIME_EXPIRATION",
+          "turns": null
+        }
+      },
+      "champion": {
+        "Trainer": {
+          "mode": "FINITE",
+          "turns": 2
+        },
+        "Ace Trainer": {
+          "mode": "FINITE",
+          "turns": 6
+        },
+        "Pro Trainer": {
+          "mode": "NO_TIME_EXPIRATION",
+          "turns": null
+        }
+      },
+      "initialMoltenFloorBurn": false
+    },
+    "nativeQAStatus": "NOT_RUN",
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "githubActionsRequested": false,
+    "purchases": false,
+    "productionIdsAllocated": false,
+    "artworkApprovalsChanged": false,
+    "rosterChanges": false,
+    "productionAllowed": false
+  },
+  "parent": "eba5049dcf5a59d71dce59bb011013f8a4c57f21",
+  "baseMaster": {
+    "path": "MASTER_R3_OWNER_APPROVED.json",
+    "blob": "8b3001a34989e6f49039feeeef010f56d0f6c070"
+  },
+  "ownerReview": {
+    "resolved": 15,
+    "total": 15,
+    "next": null,
+    "amendments": [
+      "ROSERADE_OWNER_APPROVED_R3_D01.json",
+      "MIMIKYU_OWNER_APPROVED_R3_D02.json",
+      "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+      "GARDENIA_OWNER_APPROVED_R3_D04.json",
+      "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+      "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+      "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+      "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+      "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+      "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+      "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+      "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+      "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+      "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+      "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json"
+    ],
+    "decisions": [
+      {
+        "id": "R3-D01",
+        "topic": "Roserade species-wide innates",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "ROSERADE_OWNER_APPROVED_R3_D01.json",
+        "resolution": {
+          "name": "Roserade",
+          "scope": "all regular Roserade only; Mega Roserade and other species unchanged",
+          "primaryOptions": [
+            "Natural Cure",
+            "Technician",
+            "Poison Point"
+          ],
+          "innates": [
+            "Venomous Bloom",
+            "Merciless",
+            "Flower Veil"
+          ],
+          "venomousBloom": {
+            "effect": "Successful damaging special moves guarantee regular poison against eligible targets; normal poison immunities preserved.",
+            "timing": "Apply poison after damage calculation; first hit against otherwise unpoisoned neutral-Speed target does not gain Merciless from its own poison. Native QA required.",
+            "nativeId": null
+          },
+          "merciless": {
+            "effect": "Guaranteed critical hits against poisoned targets or targets with Speed stage below neutral; preserve existing mechanic."
+          }
+        }
+      },
+      {
+        "id": "R3-D02",
+        "topic": "Mimikyu innates",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "MIMIKYU_OWNER_APPROVED_R3_D02.json",
+        "resolution": {
+          "name": "Mimikyu",
+          "scope": "regular Mimikyu species-wide; preserve existing form identities and lifecycle, artwork, stats, typing and learnsets",
+          "primaryOptions": [
+            "Disguise"
+          ],
+          "innates": [
+            "Cursed Body",
+            "Prankster",
+            "Infiltrator"
+          ],
+          "replacedInnate": "Friend Guard",
+          "prankster": {
+            "effect": "Status moves used by the user gain +1 priority.",
+            "preserveExistingGlobalMechanics": true,
+            "nativeId": null
+          }
+        }
+      },
+      {
+        "id": "R3-D03",
+        "topic": "Basculegion Male primary",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+        "resolution": {
+          "male": {
+            "name": "Basculegion Male",
+            "sourceConstant": "SPECIES_BASCULEGION_M",
+            "primaryOptions": [
+              "Swift Swim",
+              "Reckless",
+              "Mold Breaker"
+            ],
+            "innates": [
+              "Rock Head",
+              "Water Veil",
+              "Cursed Body"
+            ]
+          },
+          "female": {
+            "name": "Basculegion Female",
+            "primaryOptions": [
+              "Swift Swim",
+              "Adaptability",
+              "Mold Breaker"
+            ],
+            "innates": [
+              "Water Veil",
+              "Cursed Body",
+              "Competitive"
+            ]
+          }
+        }
+      },
+      {
+        "id": "R3-D04",
+        "topic": "Gardenia Hisuian form roster",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "GARDENIA_OWNER_APPROVED_R3_D04.json",
+        "resolution": {
+          "species": "Hisuian Voltorb",
+          "boss": "Gardenia",
+          "tier": "Pro Trainer",
+          "slot": 3,
+          "level": 21,
+          "selectedPrimary": "Static",
+          "heldItem": "Magnet",
+          "moves": [
+            "Shock Wave",
+            "Magical Leaf",
+            "Volt Switch",
+            "Thunder Wave"
+          ],
+          "playerLevelCap": 22,
+          "earlierElectrodeReference": "Historical naming discrepancy only; no roster substitution",
+          "preserveBothSpecies": true,
+          "preserveRoseradeAuthority": true,
+          "preserveVolknerKilowattrelSubstitution": true
+        }
+      },
+      {
+        "id": "R3-D05",
+        "topic": "Volkner Mega Luxray fourth move and historical form",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+        "resolution": {
+          "species": "Mega Luxray",
+          "scope": "Mercury custom Mega only; regular Luxray unchanged",
+          "types": [
+            "Electric",
+            "Dark"
+          ],
+          "primaryOptions": [
+            "Voltage Hunter"
+          ],
+          "innates": [
+            "Shocking Jaws",
+            "Intimidate",
+            "Lightning Rod"
+          ],
+          "moves": [
+            "Thunder Fang",
+            "Crunch",
+            "Ice Fang",
+            "Fire Fang"
+          ],
+          "level": 60,
+          "playerLevelCap": 60,
+          "heldItem": "Luxray Mega Stone (symbolic)",
+          "preserveHistoricalStats": true,
+          "preserveApprovedArtwork": true,
+          "preserveGroundingFailure": true,
+          "nativeResourceRoute": {
+            "status": "HOLD_PENDING_VERIFICATION",
+            "selected": null,
+            "productionAllowed": false
+          },
+          "earlierPsychicFangs": "Historical alternative retained as provenance, not active encounter move; no learnset removal."
+        }
+      },
+      {
+        "id": "R3-D06",
+        "topic": "Elite Four and Champion independent protected-field durations",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+        "resolution": {
+          "scope": "Every approved Elite Four protected advantage and every enabled Champion advantage; Gym Leader duration rules unchanged",
+          "eliteFourDuration": {
+            "Trainer": {
+              "mode": "FINITE",
+              "turns": 2
+            },
+            "Ace Trainer": {
+              "mode": "FINITE",
+              "turns": 6
+            },
+            "Pro Trainer": {
+              "mode": "NO_TIME_EXPIRATION",
+              "turns": null
+            }
+          },
+          "championDuration": {
+            "Trainer": {
+              "mode": "FINITE",
+              "turns": 2
+            },
+            "Ace Trainer": {
+              "mode": "FINITE",
+              "turns": 6
+            },
+            "Pro Trainer": {
+              "mode": "NO_TIME_EXPIRATION",
+              "turns": null
+            }
+          },
+          "eliteFour": {
+            "activation": "Preserve each approved opening and signature Mega-triggered activation",
+            "termination": "Finite timer expiry or battle end; Pro Trainer has no time-based expiry and persists until battle end, subject to any already-approved explicit termination conditions",
+            "independent": true
+          },
+          "champion": {
+            "fallenGuardians": true,
+            "activation": "once on first deployment; successful Mega Evolution for Milotic",
+            "termination": "Associated Cynthia member faints (Fallen Guardians), finite timer expires, or battle ends; Pro Trainer has no time-based expiry but Fallen Guardians still applies",
+            "switchRefresh": false,
+            "reactivation": false,
+            "tiers": {
+              "Trainer": [
+                "Cursed Souls",
+                "Sacred Sanctuary"
+              ],
+              "Ace Trainer": [
+                "Cursed Souls",
+                "Aura Mastery",
+                "Sacred Sanctuary",
+                "Relentless Assault"
+              ],
+              "Pro Trainer": [
+                "Cursed Souls",
+                "Garden of Thorns",
+                "Heavenly Blessing",
+                "Aura Mastery",
+                "Sacred Sanctuary",
+                "Relentless Assault"
+              ]
+            },
+            "independent": true
+          },
+          "preserveExistingMechanics": true,
+          "preserveOrdinaryFieldAndSecondaryEffectDurations": true,
+          "protectedFromOrdinaryClearing": true,
+          "noSwitchRefresh": true,
+          "noReactivation": true
+        }
+      },
+      {
+        "id": "R3-D07",
+        "topic": "Flint Molten Floor opening deployment",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+        "resolution": {
+          "boss": "Flint",
+          "field": "Molten Floor",
+          "activation": "Battle start, once; initial active Pokémon exempt from Molten Floor entry burn on both sides",
+          "eligibleEntry": "Grounded eligible Pokémon entering after initial deployment, including switches and replacements after fainting, while field is active",
+          "initialDeploymentBurn": false,
+          "appliesToBothSides": true,
+          "burnGuaranteedIfEligible": true,
+          "preserveImmunities": [
+            "Fire typing",
+            "airborne status",
+            "applicable burn prevention/immunity abilities",
+            "existing major status",
+            "Heavy-Duty Boots"
+          ],
+          "protectedFromOrdinaryClearing": true,
+          "noDirectEntryDamage": true,
+          "noLayers": true,
+          "noPoisonSpecificAbsorption": true,
+          "duration": {
+            "Trainer": {
+              "mode": "FINITE",
+              "turns": 2
+            },
+            "Ace Trainer": {
+              "mode": "FINITE",
+              "turns": 6
+            },
+            "Pro Trainer": {
+              "mode": "NO_TIME_EXPIRATION",
+              "turns": null
+            }
+          },
+          "preserveThermalTurbulence": true,
+          "preserveAllOtherMechanics": true
+        }
+      },
+      {
+        "id": "R3-D08",
+        "topic": "Mega Milotic exact original versus donor Mega routing",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+        "resolution": {
+          "scope": "Two distinct Mega Evolutions; regular Milotic unchanged",
+          "forms": [
+            {
+              "name": "Mega Milotic X",
+              "designRecord": "R0517",
+              "role": "The Divine Guardian",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "stats": {
+                "hp": 95,
+                "atk": 60,
+                "def": 109,
+                "spa": 135,
+                "spd": 155,
+                "spe": 86
+              },
+              "bst": 640,
+              "primary": "Divine Elegance",
+              "innates": [
+                "Marvel Scale",
+                "Competitive",
+                "Serene Grace"
+              ],
+              "stoneDisplayName": "Miloticite X",
+              "signatureMoveset": [
+                "Scald",
+                "Moonblast",
+                "Calm Mind",
+                "Recover"
+              ],
+              "signatureMechanics": "Preserve exact prior Divine Elegance authority: damaging effective Water/Fairy moves restore 25% of actual target HP damage; direct HP-restoring moves heal 1.3x normal amount; retain all historical restrictions, counterplay and QA.",
+              "trainer": "Cynthia",
+              "nature": "Bold",
+              "nativeBinding": null
+            },
+            {
+              "name": "Mega Milotic Y",
+              "designRecord": "R0518",
+              "role": "The Ocean Siren",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "stats": {
+                "hp": 95,
+                "atk": 69,
+                "def": 110,
+                "spa": 129,
+                "spd": 156,
+                "spe": 81
+              },
+              "bst": 640,
+              "primary": "Siren's Song",
+              "innates": [
+                "Liquid Voice",
+                "Punk Rock",
+                "Competitive"
+              ],
+              "stoneDisplayName": "Miloticite Y",
+              "signatureMoveset": [
+                "Hyper Voice",
+                "Psychic Noise",
+                "Ice Beam",
+                "Calm Mind"
+              ],
+              "signatureMechanics": "Damaging sound-based moves gain 20% power and ignore positive target Special Defense stages; preserve ordinary negative stages, immunity and counterplay. Native stacking and effect ordering pending QA.",
+              "trainer": null,
+              "nativeBinding": null
+            }
+          ],
+          "preserveCynthiaEncounters": "All three approved encounters retain X, existing levels, nature, four moves, other encounter parameters and team composition; historical Miloticite label maps to approved display name Miloticite X at design layer only. Garchomp remains highest-level signature ace.",
+          "artwork": "Preserve both historical artwork selections and records; no replacements, new artwork approvals, or inferred native binding. Historical R0517 vs R0518 asset cross-reference is not resolved by design labels.",
+          "nativeRoute": "Retain ITEM_MILOTICITE and ITEM_MILOTICITE_B evidence and historical species constants without selecting or allocating a native route. Display names approved only.",
+          "preserveRegularMilotic": true,
+          "preserveOtherApprovals": true
+        }
+      },
+      {
+        "id": "R3-D09",
+        "topic": "Custom Mega Stone names and Floatzel route",
+        "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+        "resolution": {
+          "routes": [
+            {
+              "mega": "Mega Bastiodon",
+              "playerFacingName": "Bastiodonite",
+              "historicalItemAlias": "ITEM_BASTIODONITE_B",
+              "historicalFormAlias": "SPECIES_BASTIODON_MEGA_BANISHED",
+              "historicalBaseAlias": "SPECIES_BASTIODON",
+              "nativeBinding": null,
+              "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+            },
+            {
+              "mega": "Mega Mamoswine",
+              "playerFacingName": "Mamoswinite",
+              "historicalItemAlias": "ITEM_MAMOSWINITE_B",
+              "historicalFormAlias": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+              "historicalBaseAlias": "SPECIES_MAMOSWINE",
+              "nativeBinding": null,
+              "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+            },
+            {
+              "mega": "Mega Yanmega",
+              "playerFacingName": "Yanmeganite",
+              "historicalItemAlias": "ITEM_YANMEGANITE_B",
+              "historicalFormAlias": "SPECIES_YANMEGA_MEGA_BANISHED",
+              "historicalBaseAlias": "SPECIES_YANMEGA",
+              "nativeBinding": null,
+              "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+            },
+            {
+              "mega": "Mega Magmortar",
+              "playerFacingName": "Magmortarite",
+              "historicalItemAlias": "ITEM_MAGMORTARITE_B",
+              "historicalFormAlias": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+              "historicalBaseAlias": "SPECIES_MAGMORTAR",
+              "nativeBinding": null,
+              "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+            },
+            {
+              "mega": "Mega Floatzel",
+              "playerFacingName": "Floatzelite",
+              "historicalItemAlias": null,
+              "historicalFormAlias": null,
+              "historicalBaseAlias": "SPECIES_FLOATZEL",
+              "nativeBinding": null,
+              "status": "DISPLAY_NAME_APPROVED_EXACT_FORM_AND_STONE_ROUTE_HOLD"
+            }
+          ],
+          "namingPolicy": "No donor-specific B suffix on these player-facing names. Reserve X/Y for distinct alternate Mega Evolutions, including Milotic X/Y. Preserve historical internal aliases as provenance and migration candidates, not native mappings.",
+          "preserveOtherHeldItems": true,
+          "preserveAllSpeciesArtAndEncounters": true
+        }
+      },
+      {
+        "id": "R4-D01",
+        "topic": "All 21 missing primary selections",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+        "resolution": {
+          "Bastiodon": "Sturdy",
+          "Eelektross": "Levitate",
+          "Electivire": "Precise Fist",
+          "Kilowattrel": "Competitive",
+          "Magnezone": "Analytic",
+          "Mamoswine": "Thick Fat",
+          "Raichu": "Competitive",
+          "Rotom-Wash": "Levitate",
+          "Toxicroak": "Dry Skin"
+        }
+      },
+      {
+        "id": "R4-D02",
+        "topic": "Gardenia, Byron and Candice historical candidate innates",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+        "resolution": {
+          "Turtwig": [
+            "Chloroplast",
+            "Solid Rock",
+            "Rough Skin"
+          ],
+          "Grotle": [
+            "Chloroplast",
+            "Solid Rock",
+            "Rough Skin"
+          ],
+          "Cherrim": [
+            "Chlorophyll",
+            "Solar Power",
+            "Healer"
+          ],
+          "Lombre": [
+            "Hydration",
+            "Leaf Guard",
+            "Thick Fat"
+          ],
+          "Hisuian Voltorb": [
+            "Chlorophyll",
+            "Sap Sipper",
+            "Volt Absorb"
+          ],
+          "Bastiodon": [
+            "Battle Armor",
+            "Heavy Metal",
+            "Overcoat"
+          ],
+          "Mamoswine": [
+            "Ice Body",
+            "Sturdy",
+            "Mold Breaker"
+          ]
+        }
+      },
+      {
+        "id": "R4-D03",
+        "topic": "Volkner and Bertha historical candidate innates",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+        "resolution": {
+          "Raichu": [
+            "Volt Absorb",
+            "Technician",
+            "Quick Feet"
+          ],
+          "Rotom-Wash": [
+            "Prankster",
+            "Infiltrator",
+            "Overcoat"
+          ],
+          "Electivire": [
+            "Static",
+            "Sheer Force",
+            "Quick Feet"
+          ],
+          "Magnezone": [
+            "Clear Body",
+            "Soundproof",
+            "Light Metal"
+          ],
+          "Eelektross": [
+            "Volt Absorb",
+            "Strong Jaw",
+            "Electromorphosis"
+          ],
+          "Whiscash": [
+            "Simple",
+            "Water Veil",
+            "Anticipation"
+          ],
+          "Gliscor": [
+            "Immunity",
+            "Keen Eye",
+            "Sand Rush"
+          ],
+          "Rhyperior": [
+            "Rock Head",
+            "Sturdy",
+            "Sand Force"
+          ]
+        }
+      },
+      {
+        "id": "R4-D04",
+        "topic": "Copperajah and Hisuian Avalugg provisional packages",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+        "resolution": {
+          "Copperajah": [
+            "Strong Jaw",
+            "Battle Armor",
+            "Rock Head"
+          ],
+          "Hisuian Avalugg": [
+            "Battle Armor",
+            "Frostmaw",
+            "Rock Head"
+          ]
+        }
+      },
+      {
+        "id": "R4-D05",
+        "topic": "Gym nature framework and exact encounter assignments",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+        "resolution": {
+          "policy": "Balanced progression: Hardy Trainer non-aces, optimized signature aces on Trainer, optimized Ace/Pro teams; preserve 102 prior natures.",
+          "counts": {
+            "total": 102,
+            "trainer": 27,
+            "aceTrainer": 34,
+            "proTrainer": 41,
+            "hardy": 20,
+            "optimized": 82,
+            "previouslyApproved": 102
+          },
+          "proposalBlob": "75715b73f8d84b0efc51c22ca12695b93162d253"
+        }
+      },
+      {
+        "id": "R4-D06",
+        "topic": "IV/EV framework and exact allocations",
+        "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+        "authorityFile": "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+        "resolution": {
+          "tierConfig": {
+            "Trainer": {
+              "iv": 15,
+              "ev": 0
+            },
+            "Ace Trainer": {
+              "iv": 25,
+              "ev": 256
+            },
+            "Pro Trainer": {
+              "iv": 31,
+              "ev": 508
+            }
+          },
+          "counts": {
+            "encounters": 39,
+            "slots": 204,
+            "newFrameworkEncounters": 36,
+            "existingFrameworkNewAllocation": 1,
+            "existingCompleteEncounters": 2,
+            "existingCompleteSlots": 12,
+            "newSlots": 192,
+            "byTier": {
+              "Trainer": 60,
+              "Ace Trainer": 68,
+              "Pro Trainer": 76
+            }
+          },
+          "proposalBlob": "a9ecd0a0582a2c276215ed8e3597794b1ba40bb9"
+        }
+      }
+    ],
+    "r3": {
+      "resolved": 9,
+      "total": 9,
+      "next": null,
+      "amendments": [
+        "ROSERADE_OWNER_APPROVED_R3_D01.json",
+        "MIMIKYU_OWNER_APPROVED_R3_D02.json",
+        "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+        "GARDENIA_OWNER_APPROVED_R3_D04.json",
+        "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+        "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+        "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+        "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+        "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json"
+      ],
+      "decisions": [
+        {
+          "id": "R3-D01",
+          "topic": "Roserade species-wide innates",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "ROSERADE_OWNER_APPROVED_R3_D01.json",
+          "resolution": {
+            "name": "Roserade",
+            "scope": "all regular Roserade only; Mega Roserade and other species unchanged",
+            "primaryOptions": [
+              "Natural Cure",
+              "Technician",
+              "Poison Point"
+            ],
+            "innates": [
+              "Venomous Bloom",
+              "Merciless",
+              "Flower Veil"
+            ],
+            "venomousBloom": {
+              "effect": "Successful damaging special moves guarantee regular poison against eligible targets; normal poison immunities preserved.",
+              "timing": "Apply poison after damage calculation; first hit against otherwise unpoisoned neutral-Speed target does not gain Merciless from its own poison. Native QA required.",
+              "nativeId": null
+            },
+            "merciless": {
+              "effect": "Guaranteed critical hits against poisoned targets or targets with Speed stage below neutral; preserve existing mechanic."
+            }
+          }
+        },
+        {
+          "id": "R3-D02",
+          "topic": "Mimikyu innates",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "MIMIKYU_OWNER_APPROVED_R3_D02.json",
+          "resolution": {
+            "name": "Mimikyu",
+            "scope": "regular Mimikyu species-wide; preserve existing form identities and lifecycle, artwork, stats, typing and learnsets",
+            "primaryOptions": [
+              "Disguise"
+            ],
+            "innates": [
+              "Cursed Body",
+              "Prankster",
+              "Infiltrator"
+            ],
+            "replacedInnate": "Friend Guard",
+            "prankster": {
+              "effect": "Status moves used by the user gain +1 priority.",
+              "preserveExistingGlobalMechanics": true,
+              "nativeId": null
+            }
+          }
+        },
+        {
+          "id": "R3-D03",
+          "topic": "Basculegion Male primary",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+          "resolution": {
+            "male": {
+              "name": "Basculegion Male",
+              "sourceConstant": "SPECIES_BASCULEGION_M",
+              "primaryOptions": [
+                "Swift Swim",
+                "Reckless",
+                "Mold Breaker"
+              ],
+              "innates": [
+                "Rock Head",
+                "Water Veil",
+                "Cursed Body"
+              ]
+            },
+            "female": {
+              "name": "Basculegion Female",
+              "primaryOptions": [
+                "Swift Swim",
+                "Adaptability",
+                "Mold Breaker"
+              ],
+              "innates": [
+                "Water Veil",
+                "Cursed Body",
+                "Competitive"
+              ]
+            }
+          }
+        },
+        {
+          "id": "R3-D04",
+          "topic": "Gardenia Hisuian form roster",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "GARDENIA_OWNER_APPROVED_R3_D04.json",
+          "resolution": {
+            "species": "Hisuian Voltorb",
+            "boss": "Gardenia",
+            "tier": "Pro Trainer",
+            "slot": 3,
+            "level": 21,
+            "selectedPrimary": "Static",
+            "heldItem": "Magnet",
+            "moves": [
+              "Shock Wave",
+              "Magical Leaf",
+              "Volt Switch",
+              "Thunder Wave"
+            ],
+            "playerLevelCap": 22,
+            "earlierElectrodeReference": "Historical naming discrepancy only; no roster substitution",
+            "preserveBothSpecies": true,
+            "preserveRoseradeAuthority": true,
+            "preserveVolknerKilowattrelSubstitution": true
+          }
+        },
+        {
+          "id": "R3-D05",
+          "topic": "Volkner Mega Luxray fourth move and historical form",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+          "resolution": {
+            "species": "Mega Luxray",
+            "scope": "Mercury custom Mega only; regular Luxray unchanged",
+            "types": [
+              "Electric",
+              "Dark"
+            ],
+            "primaryOptions": [
+              "Voltage Hunter"
+            ],
+            "innates": [
+              "Shocking Jaws",
+              "Intimidate",
+              "Lightning Rod"
+            ],
+            "moves": [
+              "Thunder Fang",
+              "Crunch",
+              "Ice Fang",
+              "Fire Fang"
+            ],
+            "level": 60,
+            "playerLevelCap": 60,
+            "heldItem": "Luxray Mega Stone (symbolic)",
+            "preserveHistoricalStats": true,
+            "preserveApprovedArtwork": true,
+            "preserveGroundingFailure": true,
+            "nativeResourceRoute": {
+              "status": "HOLD_PENDING_VERIFICATION",
+              "selected": null,
+              "productionAllowed": false
+            },
+            "earlierPsychicFangs": "Historical alternative retained as provenance, not active encounter move; no learnset removal."
+          }
+        },
+        {
+          "id": "R3-D06",
+          "topic": "Elite Four and Champion independent protected-field durations",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+          "resolution": {
+            "scope": "Every approved Elite Four protected advantage and every enabled Champion advantage; Gym Leader duration rules unchanged",
+            "eliteFourDuration": {
+              "Trainer": {
+                "mode": "FINITE",
+                "turns": 2
+              },
+              "Ace Trainer": {
+                "mode": "FINITE",
+                "turns": 6
+              },
+              "Pro Trainer": {
+                "mode": "NO_TIME_EXPIRATION",
+                "turns": null
+              }
+            },
+            "championDuration": {
+              "Trainer": {
+                "mode": "FINITE",
+                "turns": 2
+              },
+              "Ace Trainer": {
+                "mode": "FINITE",
+                "turns": 6
+              },
+              "Pro Trainer": {
+                "mode": "NO_TIME_EXPIRATION",
+                "turns": null
+              }
+            },
+            "eliteFour": {
+              "activation": "Preserve each approved opening and signature Mega-triggered activation",
+              "termination": "Finite timer expiry or battle end; Pro Trainer has no time-based expiry and persists until battle end, subject to any already-approved explicit termination conditions",
+              "independent": true
+            },
+            "champion": {
+              "fallenGuardians": true,
+              "activation": "once on first deployment; successful Mega Evolution for Milotic",
+              "termination": "Associated Cynthia member faints (Fallen Guardians), finite timer expires, or battle ends; Pro Trainer has no time-based expiry but Fallen Guardians still applies",
+              "switchRefresh": false,
+              "reactivation": false,
+              "tiers": {
+                "Trainer": [
+                  "Cursed Souls",
+                  "Sacred Sanctuary"
+                ],
+                "Ace Trainer": [
+                  "Cursed Souls",
+                  "Aura Mastery",
+                  "Sacred Sanctuary",
+                  "Relentless Assault"
+                ],
+                "Pro Trainer": [
+                  "Cursed Souls",
+                  "Garden of Thorns",
+                  "Heavenly Blessing",
+                  "Aura Mastery",
+                  "Sacred Sanctuary",
+                  "Relentless Assault"
+                ]
+              },
+              "independent": true
+            },
+            "preserveExistingMechanics": true,
+            "preserveOrdinaryFieldAndSecondaryEffectDurations": true,
+            "protectedFromOrdinaryClearing": true,
+            "noSwitchRefresh": true,
+            "noReactivation": true
+          }
+        },
+        {
+          "id": "R3-D07",
+          "topic": "Flint Molten Floor opening deployment",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+          "resolution": {
+            "boss": "Flint",
+            "field": "Molten Floor",
+            "activation": "Battle start, once; initial active Pokémon exempt from Molten Floor entry burn on both sides",
+            "eligibleEntry": "Grounded eligible Pokémon entering after initial deployment, including switches and replacements after fainting, while field is active",
+            "initialDeploymentBurn": false,
+            "appliesToBothSides": true,
+            "burnGuaranteedIfEligible": true,
+            "preserveImmunities": [
+              "Fire typing",
+              "airborne status",
+              "applicable burn prevention/immunity abilities",
+              "existing major status",
+              "Heavy-Duty Boots"
+            ],
+            "protectedFromOrdinaryClearing": true,
+            "noDirectEntryDamage": true,
+            "noLayers": true,
+            "noPoisonSpecificAbsorption": true,
+            "duration": {
+              "Trainer": {
+                "mode": "FINITE",
+                "turns": 2
+              },
+              "Ace Trainer": {
+                "mode": "FINITE",
+                "turns": 6
+              },
+              "Pro Trainer": {
+                "mode": "NO_TIME_EXPIRATION",
+                "turns": null
+              }
+            },
+            "preserveThermalTurbulence": true,
+            "preserveAllOtherMechanics": true
+          }
+        },
+        {
+          "id": "R3-D08",
+          "topic": "Mega Milotic exact original versus donor Mega routing",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+          "resolution": {
+            "scope": "Two distinct Mega Evolutions; regular Milotic unchanged",
+            "forms": [
+              {
+                "name": "Mega Milotic X",
+                "designRecord": "R0517",
+                "role": "The Divine Guardian",
+                "types": [
+                  "Water",
+                  "Fairy"
+                ],
+                "stats": {
+                  "hp": 95,
+                  "atk": 60,
+                  "def": 109,
+                  "spa": 135,
+                  "spd": 155,
+                  "spe": 86
+                },
+                "bst": 640,
+                "primary": "Divine Elegance",
+                "innates": [
+                  "Marvel Scale",
+                  "Competitive",
+                  "Serene Grace"
+                ],
+                "stoneDisplayName": "Miloticite X",
+                "signatureMoveset": [
+                  "Scald",
+                  "Moonblast",
+                  "Calm Mind",
+                  "Recover"
+                ],
+                "signatureMechanics": "Preserve exact prior Divine Elegance authority: damaging effective Water/Fairy moves restore 25% of actual target HP damage; direct HP-restoring moves heal 1.3x normal amount; retain all historical restrictions, counterplay and QA.",
+                "trainer": "Cynthia",
+                "nature": "Bold",
+                "nativeBinding": null
+              },
+              {
+                "name": "Mega Milotic Y",
+                "designRecord": "R0518",
+                "role": "The Ocean Siren",
+                "types": [
+                  "Water",
+                  "Psychic"
+                ],
+                "stats": {
+                  "hp": 95,
+                  "atk": 69,
+                  "def": 110,
+                  "spa": 129,
+                  "spd": 156,
+                  "spe": 81
+                },
+                "bst": 640,
+                "primary": "Siren's Song",
+                "innates": [
+                  "Liquid Voice",
+                  "Punk Rock",
+                  "Competitive"
+                ],
+                "stoneDisplayName": "Miloticite Y",
+                "signatureMoveset": [
+                  "Hyper Voice",
+                  "Psychic Noise",
+                  "Ice Beam",
+                  "Calm Mind"
+                ],
+                "signatureMechanics": "Damaging sound-based moves gain 20% power and ignore positive target Special Defense stages; preserve ordinary negative stages, immunity and counterplay. Native stacking and effect ordering pending QA.",
+                "trainer": null,
+                "nativeBinding": null
+              }
+            ],
+            "preserveCynthiaEncounters": "All three approved encounters retain X, existing levels, nature, four moves, other encounter parameters and team composition; historical Miloticite label maps to approved display name Miloticite X at design layer only. Garchomp remains highest-level signature ace.",
+            "artwork": "Preserve both historical artwork selections and records; no replacements, new artwork approvals, or inferred native binding. Historical R0517 vs R0518 asset cross-reference is not resolved by design labels.",
+            "nativeRoute": "Retain ITEM_MILOTICITE and ITEM_MILOTICITE_B evidence and historical species constants without selecting or allocating a native route. Display names approved only.",
+            "preserveRegularMilotic": true,
+            "preserveOtherApprovals": true
+          }
+        },
+        {
+          "id": "R3-D09",
+          "topic": "Custom Mega Stone names and Floatzel route",
+          "approvalStatus": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+          "resolution": {
+            "routes": [
+              {
+                "mega": "Mega Bastiodon",
+                "playerFacingName": "Bastiodonite",
+                "historicalItemAlias": "ITEM_BASTIODONITE_B",
+                "historicalFormAlias": "SPECIES_BASTIODON_MEGA_BANISHED",
+                "historicalBaseAlias": "SPECIES_BASTIODON",
+                "nativeBinding": null,
+                "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+              },
+              {
+                "mega": "Mega Mamoswine",
+                "playerFacingName": "Mamoswinite",
+                "historicalItemAlias": "ITEM_MAMOSWINITE_B",
+                "historicalFormAlias": "SPECIES_MAMOSWINE_MEGA_BANISHED",
+                "historicalBaseAlias": "SPECIES_MAMOSWINE",
+                "nativeBinding": null,
+                "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+              },
+              {
+                "mega": "Mega Yanmega",
+                "playerFacingName": "Yanmeganite",
+                "historicalItemAlias": "ITEM_YANMEGANITE_B",
+                "historicalFormAlias": "SPECIES_YANMEGA_MEGA_BANISHED",
+                "historicalBaseAlias": "SPECIES_YANMEGA",
+                "nativeBinding": null,
+                "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+              },
+              {
+                "mega": "Mega Magmortar",
+                "playerFacingName": "Magmortarite",
+                "historicalItemAlias": "ITEM_MAGMORTARITE_B",
+                "historicalFormAlias": "SPECIES_MAGMORTAR_MEGA_BANISHED",
+                "historicalBaseAlias": "SPECIES_MAGMORTAR",
+                "nativeBinding": null,
+                "status": "DISPLAY_NAME_APPROVED_HISTORICAL_ALIAS_PRESERVED_NATIVE_PENDING"
+              },
+              {
+                "mega": "Mega Floatzel",
+                "playerFacingName": "Floatzelite",
+                "historicalItemAlias": null,
+                "historicalFormAlias": null,
+                "historicalBaseAlias": "SPECIES_FLOATZEL",
+                "nativeBinding": null,
+                "status": "DISPLAY_NAME_APPROVED_EXACT_FORM_AND_STONE_ROUTE_HOLD"
+              }
+            ],
+            "namingPolicy": "No donor-specific B suffix on these player-facing names. Reserve X/Y for distinct alternate Mega Evolutions, including Milotic X/Y. Preserve historical internal aliases as provenance and migration candidates, not native mappings.",
+            "preserveOtherHeldItems": true,
+            "preserveAllSpeciesArtAndEncounters": true
+          }
+        }
+      ]
+    },
+    "r4": {
+      "resolved": 6,
+      "total": 6,
+      "next": null,
+      "amendments": [
+        "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+        "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+        "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+        "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+        "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+        "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json"
+      ],
+      "decisions": [
+        {
+          "id": "R4-D01",
+          "topic": "All 21 missing primary selections",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+          "resolution": {
+            "Bastiodon": "Sturdy",
+            "Eelektross": "Levitate",
+            "Electivire": "Precise Fist",
+            "Kilowattrel": "Competitive",
+            "Magnezone": "Analytic",
+            "Mamoswine": "Thick Fat",
+            "Raichu": "Competitive",
+            "Rotom-Wash": "Levitate",
+            "Toxicroak": "Dry Skin"
+          }
+        },
+        {
+          "id": "R4-D02",
+          "topic": "Gardenia, Byron and Candice historical candidate innates",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+          "resolution": {
+            "Turtwig": [
+              "Chloroplast",
+              "Solid Rock",
+              "Rough Skin"
+            ],
+            "Grotle": [
+              "Chloroplast",
+              "Solid Rock",
+              "Rough Skin"
+            ],
+            "Cherrim": [
+              "Chlorophyll",
+              "Solar Power",
+              "Healer"
+            ],
+            "Lombre": [
+              "Hydration",
+              "Leaf Guard",
+              "Thick Fat"
+            ],
+            "Hisuian Voltorb": [
+              "Chlorophyll",
+              "Sap Sipper",
+              "Volt Absorb"
+            ],
+            "Bastiodon": [
+              "Battle Armor",
+              "Heavy Metal",
+              "Overcoat"
+            ],
+            "Mamoswine": [
+              "Ice Body",
+              "Sturdy",
+              "Mold Breaker"
+            ]
+          }
+        },
+        {
+          "id": "R4-D03",
+          "topic": "Volkner and Bertha historical candidate innates",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+          "resolution": {
+            "Raichu": [
+              "Volt Absorb",
+              "Technician",
+              "Quick Feet"
+            ],
+            "Rotom-Wash": [
+              "Prankster",
+              "Infiltrator",
+              "Overcoat"
+            ],
+            "Electivire": [
+              "Static",
+              "Sheer Force",
+              "Quick Feet"
+            ],
+            "Magnezone": [
+              "Clear Body",
+              "Soundproof",
+              "Light Metal"
+            ],
+            "Eelektross": [
+              "Volt Absorb",
+              "Strong Jaw",
+              "Electromorphosis"
+            ],
+            "Whiscash": [
+              "Simple",
+              "Water Veil",
+              "Anticipation"
+            ],
+            "Gliscor": [
+              "Immunity",
+              "Keen Eye",
+              "Sand Rush"
+            ],
+            "Rhyperior": [
+              "Rock Head",
+              "Sturdy",
+              "Sand Force"
+            ]
+          }
+        },
+        {
+          "id": "R4-D04",
+          "topic": "Copperajah and Hisuian Avalugg provisional packages",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+          "resolution": {
+            "Copperajah": [
+              "Strong Jaw",
+              "Battle Armor",
+              "Rock Head"
+            ],
+            "Hisuian Avalugg": [
+              "Battle Armor",
+              "Frostmaw",
+              "Rock Head"
+            ]
+          }
+        },
+        {
+          "id": "R4-D05",
+          "topic": "Gym nature framework and exact encounter assignments",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+          "resolution": {
+            "policy": "Balanced progression: Hardy Trainer non-aces, optimized signature aces on Trainer, optimized Ace/Pro teams; preserve 102 prior natures.",
+            "counts": {
+              "total": 102,
+              "trainer": 27,
+              "aceTrainer": 34,
+              "proTrainer": 41,
+              "hardy": 20,
+              "optimized": 82,
+              "previouslyApproved": 102
+            },
+            "proposalBlob": "75715b73f8d84b0efc51c22ca12695b93162d253"
+          }
+        },
+        {
+          "id": "R4-D06",
+          "topic": "IV/EV framework and exact allocations",
+          "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+          "authorityFile": "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+          "resolution": {
+            "tierConfig": {
+              "Trainer": {
+                "iv": 15,
+                "ev": 0
+              },
+              "Ace Trainer": {
+                "iv": 25,
+                "ev": 256
+              },
+              "Pro Trainer": {
+                "iv": 31,
+                "ev": 508
+              }
+            },
+            "counts": {
+              "encounters": 39,
+              "slots": 204,
+              "newFrameworkEncounters": 36,
+              "existingFrameworkNewAllocation": 1,
+              "existingCompleteEncounters": 2,
+              "existingCompleteSlots": 12,
+              "newSlots": 192,
+              "byTier": {
+                "Trainer": 60,
+                "Ace Trainer": 68,
+                "Pro Trainer": 76
+              }
+            },
+            "proposalBlob": "a9ecd0a0582a2c276215ed8e3597794b1ba40bb9"
+          }
+        }
+      ]
+    }
+  },
+  "fieldAuthority": {
+    "base": "FIELD_CONTRACTS_R2.json",
+    "gym": "Trainer none; Ace five turns; Pro full match, preserve original Gym exceptions",
+    "eliteFourAndChampion": {
+      "scope": "Every approved Elite Four protected advantage and every enabled Champion advantage; Gym Leader duration rules unchanged",
+      "eliteFourDuration": {
+        "Trainer": {
+          "mode": "FINITE",
+          "turns": 2
+        },
+        "Ace Trainer": {
+          "mode": "FINITE",
+          "turns": 6
+        },
+        "Pro Trainer": {
+          "mode": "NO_TIME_EXPIRATION",
+          "turns": null
+        }
+      },
+      "championDuration": {
+        "Trainer": {
+          "mode": "FINITE",
+          "turns": 2
+        },
+        "Ace Trainer": {
+          "mode": "FINITE",
+          "turns": 6
+        },
+        "Pro Trainer": {
+          "mode": "NO_TIME_EXPIRATION",
+          "turns": null
+        }
+      },
+      "eliteFour": {
+        "activation": "Preserve each approved opening and signature Mega-triggered activation",
+        "termination": "Finite timer expiry or battle end; Pro Trainer has no time-based expiry and persists until battle end, subject to any already-approved explicit termination conditions",
+        "independent": true
+      },
+      "champion": {
+        "fallenGuardians": true,
+        "activation": "once on first deployment; successful Mega Evolution for Milotic",
+        "termination": "Associated Cynthia member faints (Fallen Guardians), finite timer expires, or battle ends; Pro Trainer has no time-based expiry but Fallen Guardians still applies",
+        "switchRefresh": false,
+        "reactivation": false,
+        "tiers": {
+          "Trainer": [
+            "Cursed Souls",
+            "Sacred Sanctuary"
+          ],
+          "Ace Trainer": [
+            "Cursed Souls",
+            "Aura Mastery",
+            "Sacred Sanctuary",
+            "Relentless Assault"
+          ],
+          "Pro Trainer": [
+            "Cursed Souls",
+            "Garden of Thorns",
+            "Heavenly Blessing",
+            "Aura Mastery",
+            "Sacred Sanctuary",
+            "Relentless Assault"
+          ]
+        },
+        "independent": true
+      },
+      "preserveExistingMechanics": true,
+      "preserveOrdinaryFieldAndSecondaryEffectDurations": true,
+      "protectedFromOrdinaryClearing": true,
+      "noSwitchRefresh": true,
+      "noReactivation": true
+    },
+    "moltenFloor": {
+      "boss": "Flint",
+      "field": "Molten Floor",
+      "activation": "Battle start, once; initial active Pokémon exempt from Molten Floor entry burn on both sides",
+      "eligibleEntry": "Grounded eligible Pokémon entering after initial deployment, including switches and replacements after fainting, while field is active",
+      "initialDeploymentBurn": false,
+      "appliesToBothSides": true,
+      "burnGuaranteedIfEligible": true,
+      "preserveImmunities": [
+        "Fire typing",
+        "airborne status",
+        "applicable burn prevention/immunity abilities",
+        "existing major status",
+        "Heavy-Duty Boots"
+      ],
+      "protectedFromOrdinaryClearing": true,
+      "noDirectEntryDamage": true,
+      "noLayers": true,
+      "noPoisonSpecificAbsorption": true,
+      "duration": {
+        "Trainer": {
+          "mode": "FINITE",
+          "turns": 2
+        },
+        "Ace Trainer": {
+          "mode": "FINITE",
+          "turns": 6
+        },
+        "Pro Trainer": {
+          "mode": "NO_TIME_EXPIRATION",
+          "turns": null
+        }
+      },
+      "preserveThermalTurbulence": true,
+      "preserveAllOtherMechanics": true
+    },
+    "leagueHistoricalFields": {
+      "hierarchy": {
+        "gymLeaders": {
+          "protectedFieldCount": 1
+        },
+        "eliteFour": {
+          "protectedFieldCount": 2,
+          "roles": [
+            "team-wide field",
+            "signature Mega-specific field"
+          ]
+        },
+        "championCynthia": {
+          "protectedFieldCount": "one unique field per Pokémon",
+          "appliesTo": "each member of her selected roster"
+        },
+        "difficulty": {
+          "names": [
+            "Trainer",
+            "Ace Trainer",
+            "Pro Trainer"
+          ],
+          "identicalPlayerLevelCapPerMilestone": true
+        },
+        "preserveHistoricalMechanics": true
+      },
+      "eliteFourDuration": null,
+      "championDuration": null,
+      "champion": {
+        "fallenGuardians": true,
+        "activation": "once on first deployment; successful Mega Evolution for Milotic",
+        "termination": "associated Cynthia member faints or independent timer expires",
+        "switchRefresh": false,
+        "reactivation": false,
+        "tiers": {
+          "Trainer": [
+            "Cursed Souls",
+            "Sacred Sanctuary"
+          ],
+          "Ace Trainer": [
+            "Cursed Souls",
+            "Aura Mastery",
+            "Sacred Sanctuary",
+            "Relentless Assault"
+          ],
+          "Pro Trainer": [
+            "Cursed Souls",
+            "Garden of Thorns",
+            "Heavenly Blessing",
+            "Aura Mastery",
+            "Sacred Sanctuary",
+            "Relentless Assault"
+          ]
+        }
+      }
+    },
+    "precedence": "D06 and D07 supersede only historical duration and opening-burn uncertainties; preserve all individual field rules."
+  },
+  "nativeQAGates": {
+    "perDecision": [
+      {
+        "id": "R3-D01",
+        "authorityFile": "ROSERADE_OWNER_APPROVED_R3_D01.json",
+        "tests": [
+          "damage and crit order",
+          "status eligibility and immunity",
+          "Substitute and multi-hit timing",
+          "innate toggle and suppression",
+          "AI and balance"
+        ]
+      },
+      {
+        "id": "R3-D02",
+        "authorityFile": "MIMIKYU_OWNER_APPROVED_R3_D02.json",
+        "tests": [
+          "status move priority +1 including Swords Dance; no extra priority to Shadow Sneak",
+          "Dark-type immunity for eligible targeted status moves and self-targeting exceptions",
+          "innate enable/disable, suppression and action ordering",
+          "Disguise once-per-battle and form lifecycle interactions",
+          "Spirit Realm field and status interactions",
+          "AI and balance"
+        ]
+      },
+      {
+        "id": "R3-D03",
+        "authorityFile": "BASCULEGION_OWNER_APPROVED_R3_D03.json",
+        "tests": [
+          "Verify Reckless 20% bonus on eligible recoil attacks with Rock Head preventing recoil; preserve normal recoil eligibility and ability suppression behavior.",
+          "Verify enhanced Water Veil burn immunity and automatic Aqua Ring recovery, including timing and non-stacking.",
+          "Verify Shadow Claw native learnset compatibility; do not silently add a learnset entry or substitute a move.",
+          "Verify both sex-specific identities, selectable primary options, innate routing, form-specific resources, AI and native battle behavior."
+        ]
+      },
+      {
+        "id": "R3-D04",
+        "authorityFile": "GARDENIA_OWNER_APPROVED_R3_D04.json",
+        "tests": [
+          "Verify native Hisuian Voltorb identity, form resources, artwork binding, Static routing and Magnet effect.",
+          "Verify native compatibility of Shock Wave, Magical Leaf, Volt Switch and Thunder Wave, including pivot and paralysis behavior.",
+          "Verify all three Gardenia encounters and shared level 22 cap, with R3-D01 applied independently.",
+          "Verify Volkner's approved Kilowattrel substitution remains intact; preserve both Hisuian species and avoid global roster restrictions."
+        ]
+      },
+      {
+        "id": "R3-D05",
+        "authorityFile": "MEGA_LUXRAY_OWNER_APPROVED_R3_D05.json",
+        "tests": [
+          "Verify exact historical Mercury stat and approved artwork bindings, distinct from donor Mega forms; no route selected by name alone.",
+          "Verify native base/form and stone route, successful Mega Evolution and reversion, and resource identity before production binding.",
+          "Verify Voltage Hunter and Shocking Jaws, Intimidate, Lightning Rod innate routing and interactions, all four biting-move flags and native learnset compatibility.",
+          "Verify Grounding Failure interactions, regular Luxray preservation, all three Volkner teams and identical level 60 cap; native battle and AI QA."
+        ]
+      },
+      {
+        "id": "R3-D06",
+        "authorityFile": "PROTECTED_FIELD_DURATIONS_OWNER_APPROVED_R3_D06.json",
+        "tests": [
+          "Verify 2 and 6 active turn lifetimes, activation and final-turn expiry ordering with opening and mid-battle triggers; do not silently resolve ambiguous native decrement ordering.",
+          "Verify Pro Trainer explicit non-expiring state, no finite countdown, overflow or collision with inactive state; clear at battle end.",
+          "Verify independent coexistence, no switch refresh, no reactivation, ordinary field clearing protection, and preserved individual activation and termination conditions.",
+          "Verify Fallen Guardians removes only the associated field on fainting, including Pro Trainer and switched-out sources, and preserves other active fields.",
+          "Verify unchanged Gym rules, ordinary weather/terrain and induced effects such as binding, combined field balance, counterplay and AI across all difficulties. Molten Floor opening deployment remains R3-D07."
+        ]
+      },
+      {
+        "id": "R3-D07",
+        "authorityFile": "MOLTEN_FLOOR_OWNER_APPROVED_R3_D07.json",
+        "tests": [
+          "Verify initial deployments on both sides are exempt even with field already active; no opening burn or repeated activation.",
+          "Verify eligible grounded switches and replacements after fainting on both sides, including repeat entry, existing major status, Fire types, airborne status, applicable abilities and Heavy-Duty Boots.",
+          "Verify protected clearing, no damage or extra layers, no poison-specific absorption, 2/6 active turn timing and explicit non-expiring Pro Trainer state; reset at battle end.",
+          "Verify Thermal Turbulence immunity bypass does not actually ground battlers for Molten Floor; independent timers and preserved ordinary entry hazard ordering, field mechanics, Mega Magmortar and AI."
+        ]
+      },
+      {
+        "id": "R3-D08",
+        "authorityFile": "MEGA_MILOTIC_X_Y_OWNER_APPROVED_R3_D08.json",
+        "tests": [
+          "Recover exact approved front/back, shiny palettes, icon and DS resource identities for each design record; reconcile cross-referenced historical donor assets without substitution; prove distinct native forms and Mega Stone route mappings before implementation.",
+          "Verify Liquid Voice effective typing for Hyper Voice and Psychic Noise; preserve Psychic Noise healing-prevention effect after type conversion; verify immunity, sound flags, STAB, secondary effects and eligible learnset access. Do not assume Psychic Noise retains Psychic type after conversion.",
+          "Verify Siren's Song 1.2x damaging sound modifier, Punk Rock stacking/rounding and defensive effect, bypass only positive Special Defense stages and no global behavior changes; verify suppression, innate toggle and Competitive interactions.",
+          "Retain all prior Divine Elegance QA from historical authority: effective type, actual HP damage, overkill, misses, immunity, protection, Substitute, multi-hit/target, drain ordering, direct vs passive healing, no recursion, healing prevention and caps, ability suppression, Marvel Scale, Competitive and Serene Grace.",
+          "Verify regular Milotic unchanged; X and Y independent resource and item bindings, legal Mega transition and reversion, save/recording compatibility, all four moves for each, Cynthia all three difficulty tiers and adaptive AI; no Y encounter assignment inferred."
+        ]
+      },
+      {
+        "id": "R3-D09",
+        "authorityFile": "MEGA_STONE_NAMES_OWNER_APPROVED_R3_D09.json",
+        "tests": [
+          "Verify exact native item and form identity, base-to-form route, held item Mega transition, reversion and resource acceptance for all five forms; Floatzel route remains unknown.",
+          "Verify player-facing labels in inventory, battle and UI; preserve historical aliases in migration evidence, do not assume old numeric IDs or rename native symbols automatically.",
+          "Verify save/recording compatibility, no cross-form alias collisions, all 15 affected boss usages, and no unrelated held-item changes."
+        ]
+      }
+    ],
+    "remaining": [
+      "Reconstruct combined native DS source, exact historical installer/hook order, compiler and emulator dependencies; no native build or tests run.",
+      "Verify all 204 slots and 816 move assignments, including exact level/TM/tutor/egg access, custom move effects and flags; 64 historical evidence gaps are not proof of illegality.",
+      "Resolve exact native species/form, ability and item availability and routing, including 33 boss Mega Stone usages, Floatzel missing historical route, Raichu Competitive and Electivire Precise Fist source conflicts. No numeric GBA ID reuse.",
+      "Recover exact approved Stage20 R4 sprite binaries, icons, palettes and DS animation; Gyarevelry accepted artwork remains unlinked; Delta family artwork remains unapproved; Luxray and Milotic native resource identities unresolved.",
+      "Verify all 204 primary selections, 612 innate assignments, 204 natures and exact IV/EV stat spreads, suppression, stacking, toggles, Mega transitions, rounding and early Gym Pro balance. Design choices complete; native verification pending.",
+      "Resolve remaining historical league gates including Tortemple evolution 32 vs 45, Mega Magmortar final stats and binding, Gyarevelry Clanging Scales and Moonlight access; preserve prior designs and seek explicit owner decisions if needed.",
+      "Verify protected field activation, independent durations, Molten Floor entry, Fallen Guardians, fair adaptive AI, shared level caps, save/replay migration, UI and emulator. Require full native battle QA before production."
+    ],
+    "originalGymContract": {
+      "productionAllowed": false,
+      "ids": null,
+      "required": [
+        "resolve species/forms, moves, items and ability symbols against pinned native registry",
+        "verify move access and flags, primary slots, innate routing and toggle",
+        "Mega base/stone/form",
+        "DS artwork approval and resource acceptance",
+        "field duration ownership, replacement/clear and battle reset",
+        "legal adaptive AI, save/replay and emulator QA"
+      ]
+    },
+    "originalLeagueContract": {
+      "productionAllowed": false,
+      "ids": null,
+      "required": [
+        "resolve all symbolic names; preserve base and Mega distinction",
+        "test move/ability/item compatibility, resource bindings and suppression/toggle",
+        "verify owner identity and independent timers, no refresh on switch",
+        "test Fallen Guardians mid-action faint, same-species identity, expiry, multi-hit and residual",
+        "test fair AI, battle reset, UI, save/replay and emulator"
+      ]
+    },
+    "originalLeagueHolds": [
+      {
+        "scope": "Aaron",
+        "status": "HOLD_EXACT_STAGE20_R4_ART_BINARIES",
+        "detail": "Energy Ball and Mega access; Ace EV allocation; preserve approved Trainer 15 IV/0 EV, Ace 25 IV/256 EV, Pro 31 IV/508 EV."
+      },
+      {
+        "scope": "Bertha",
+        "status": "HOLD_ARTWORK_UNAPPROVED",
+        "detail": "Delta Flygon level 67 final approved; all three Delta artworks unapproved, exact pre-evolution routes pending. Historical ordinary innates not inferred; Mega Hippowdon Stage20 binding pending."
+      },
+      {
+        "scope": "Flint",
+        "status": "HOLD_ACCEPTED_ART_UNLINKED",
+        "detail": "Gyarevelry accepted artwork unlinked; Tortemple and Merrykarp linkage verified in source. Tortemple evolution level 32 vs 45 unresolved; Stage21 Mega Magmortar native binding, final stats, first deployment burn pending."
+      },
+      {
+        "scope": "Lucian",
+        "status": "HOLD_NATIVE",
+        "detail": "Sopranice historical R1028 and Mega Bronzong Stage11R1 artwork retained; native archive verification pending."
+      },
+      {
+        "scope": "Cynthia",
+        "status": "HOLD_NATIVE",
+        "detail": "Mega Milotic form/stone/base ability, fangs access/flags, field ownership and EV/IV remain pending."
+      },
+      {
+        "scope": "League",
+        "status": "HOLD_DURATION_TABLE",
+        "detail": "Exact Elite Four and Champion durations not found in pinned authorities; no Gym rule extrapolation. Independent fields, Fallen Guardians supersedes proposed nonaccumulation; preserve revised Heavenly Blessing."
+      }
+    ],
+    "originalR2Gates": [
+      "Resolve Roserade global vs Champion innate conflict, Basculegion Reckless and Gardenia Voltorb/Electrode reference conflict; preserve existing approved team until owner ruling.",
+      "Recover exact Mercury registry identity for 20 base/form slots and 12 Mega targets; donor form candidates not native IDs.",
+      "Recover 21 remaining selected primaries, 102 unspecified natures only from explicit authority; no automatic choice.",
+      "Verify custom move flags, all 816 moves' actual learnset routes and level access, all 33 unresolved Mega Stone usages; no legality inferred from donor symbols.",
+      "Resolve art holds via exact historical binaries, not web atlas or new art. Recover exact protected duration table if evidence exists; otherwise request explicit owner decision.",
+      "Native integration requires verified combined source reconstruction, independent compile/emulator and save/replay tests; source acquisition currently blocked."
+    ],
+    "originalR3AdditionalHolds": [
+      "21 unspecified primary selections and 102 unspecified natures remain unapproved.",
+      "Historical candidate and provisional innate packages require exact authority; native QA required.",
+      "Gyarevelry Clanging Scales and Moonlight lack matching pinned source arrays, preserve approved proposed battle set until exact access is recovered."
+    ],
+    "interpretation": "R3 original holds and R2 historical gates retained verbatim as evidence; R3 nine and R4 six owner decisions supersede resolved design ambiguities, including missing primaries, natures, candidate/provisional innates, Aaron Ace and Cynthia IV/EV. All native gates remain unrun. No artwork approvals inferred.",
+    "originalR3Remaining": [
+      "Reconstruct combined native DS source and compiler/emulator dependencies; no native build or tests run.",
+      "Verify all 204 slots and 816 move assignments including exact level/TM/tutor/egg routes, custom moves and flags; preserve 64 historical evidence gaps, not proof of illegality.",
+      "Resolve all 33 boss Mega Stone usages and distinct native resource routes; Floatzel exact source route missing; preserve historical GBA evidence without numeric ID reuse.",
+      "Recover exact Stage20 R4 and other approved sprite binaries, icons, palettes and DS animation; Gyarevelry accepted art unlinked; Delta family artwork unapproved; Luxray and Milotic native resource identity unresolved.",
+      "Recover remaining unselected primaries, unspecified natures and candidate/provisional innates from explicit authority only; no automatic inference.",
+      "Preserve historical league holds except resolved duration and initial Molten Floor design ambiguities; Tortemple evolution 32 vs 45, Mega Magmortar final stats and native binding, Aaron Ace EV allocation, Cynthia EV/IV and other stated holds remain subject to recovery/QA.",
+      "Verify independent field activation, timer expiry, Fallen Guardians, AI legality, level caps, save/replay migration, UI and emulator."
+    ],
+    "r4PerDecision": [
+      {
+        "id": "R4-D01",
+        "authorityFile": "PRIMARY_SELECTIONS_OWNER_APPROVED_R4_D01.json",
+        "nativeQA": [
+          "Verify exact native species/form and selectable primary availability for all 21 slots; historical workbook options are not verified native registry entries.",
+          "Raichu Competitive and Electivire Precise Fist are present in historical workbook candidate options but absent from recovered base and source-overlay primary lists; do not alter global species options or allocate native IDs. Keep exact native availability and existing Precise Fist effect verification blocked pending reconciliation.",
+          "Rotom-Wash exact form/source route and Levitate routing require verification; Eelektross Levitate availability is supported by the recovered overlay but not native tested.",
+          "Preserve Dry Skin/Sturdy/Thick Fat on the pre-Mega base only; verify Toxic Technique/Anchored Bastion/Glacierbreaker and all existing Mega innates on transition and reversion.",
+          "Verify Competitive and Precise Fist effect/flags, ability suppression, innate toggle, overlaps, Grounding Failure and all protected fields; no changes to mechanics or learnsets; native battle/AI QA required."
+        ],
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "R4-D02",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D02.json",
+        "nativeQA": [
+          "Verify exact native identifiers and three-innate routing for all seven regular species, including exact Hisuian Voltorb identity, Cherrim form transition, and no changes to other species/evolutions/forms.",
+          "Verify historical Chloroplast mechanics and ability interaction/ordering for Turtwig and Grotle, Solid Rock, Rough Skin, Shell Armor and Overgrow; no global ability edits.",
+          "Verify Cherrim Flower Gift, Chlorophyll, Solar Power and Healer timing, eligible weather effects and form behavior; Lombre Hydration, Leaf Guard, Thick Fat and weather/status interactions.",
+          "Verify Hisuian Voltorb Chlorophyll, Sap Sipper and Volt Absorb immunities and boosts/recovery, preserving Static and separate regular Voltorb.",
+          "Verify Bastiodon Battle Armor, Heavy Metal and Heavy Slam weight calculation, Overcoat, Sturdy primary, and transition to unchanged Mega Bastiodon Anchored Bastion package.",
+          "Verify Mamoswine Ice Body, Sturdy, Mold Breaker and Thick Fat interactions; verify unchanged Mega Mamoswine Glacierbreaker package on Mega transition and reversion.",
+          "Verify ability suppression, innate toggle, nonstacking where required, protected fields, AI and balance; no native QA performed. Preserve conflicting source/base/overlay evidence and resolve native bindings before implementation."
+        ],
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "R4-D03",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D03.json",
+        "nativeQA": [
+          "Verify exact native identifiers, three-innate routing, suppression and toggle behavior for all eight named regular species/forms; preserve unrelated forms and species.",
+          "Verify Raichu Competitive availability, Volt Absorb immunity/recovery, Technician eligibility and Quick Feet status interactions.",
+          "Verify Rotom-Wash exact form binding, Levitate, Prankster priority and Dark immunity, Infiltrator and Overcoat; preserve other Rotom forms.",
+          "Verify Electivire Precise Fist native availability and existing effect, Sheer Force eligibility, modifier stacking/rounding, secondary-effect suppression, Static and Quick Feet.",
+          "Verify Magnezone Analytic timing, Clear Body, Soundproof and Light Metal weight routing including move interactions; Eelektross Levitate, Volt Absorb, Strong Jaw eligibility and Electromorphosis timing.",
+          "Verify Whiscash Unaware/Simple stat-stage routing, Water Veil and Anticipation; Gliscor Sand Veil, Immunity, Keen Eye and Sand Rush including weather and evasion; Rhyperior Solid Rock, Rock Head, Sturdy and Sand Force including damage/recoil/weather timing.",
+          "Verify Grounding Failure, Shifting Sands and Erosion and all protected fields, ability interactions, AI and balance; preserve all global mechanics, no native test run. Retain competing historical source evidence and resolve exact native bindings before implementation."
+        ],
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "R4-D04",
+        "authorityFile": "INNATE_PACKAGES_OWNER_APPROVED_R4_D04.json",
+        "nativeQA": [
+          "Verify exact native Copperajah and Hisuian Avalugg species/form identities and three-innate routing, including ability toggle, suppression, save/replay and no changes to other forms or species.",
+          "Verify Copperajah Heavy Metal and weight-dependent Heavy Slam/Heat Crash, Battle Armor critical-hit protection and historical damage reduction, Strong Jaw and Rock Head only on eligible moves; do not grant new move access or change its current four moves.",
+          "Verify Hisuian Avalugg's selected Sturdy and Strong Jaw primaries by tier, Frostmaw eligibility and historical frostbite proc, Ice Fang and Jagged Fangs flags and existing secondary effects, Battle Armor, Rock Head, Body Press and Recover interactions.",
+          "Verify protected fields, ability stacking, move eligibility, AI and balance under all difficulties; preserve competing historical source evidence. Native QA not run; production binding blocked."
+        ],
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "R4-D05",
+        "authorityFile": "NATURE_ASSIGNMENTS_OWNER_APPROVED_R4_D05.json",
+        "nativeQA": [
+          "Verify native nature identifiers, standard stat modifiers and rounding, and same nature through Mega transition/reversion.",
+          "Verify selected natures with exact Mercury stats, physical/special move classification, protected fields, Trick Room, Analytic and other speed modifiers; preserve approved moves and ability contracts.",
+          "Verify all 102 pre-existing natures unchanged; no species-wide nature restrictions and no IV/EV allocation changes; native balance and AI QA pending."
+        ],
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "R4-D06",
+        "authorityFile": "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+        "nativeQA": [
+          "Verify actual native IV/EV representation, limits, effective stat rounding and nature interactions, all 204 slots and 39 encounters.",
+          "Verify uniform per-stat IVs and exact per-stat EVs, no random rerolls or hidden stat bonuses, preserve Mega training through transition/reversion.",
+          "Check early Gym Pro challenge, cap fairness, Trick Room and Analytic speed tradeoffs, custom abilities, field effects and adaptive AI; no existing AI rules changed.",
+          "Preserve Aaron historical 15/0, 25/256, 31/508 framework and exact approved Pro spreads; Trainer has no EVs despite sourceRecord proEV references.",
+          "Revisit spreads only through explicit owner-approved amendment if native QA finds balance/implementation issues."
+        ],
+        "status": "NOT_RUN"
+      }
+    ]
+  },
+  "trainingAuthority": {
+    "tierConfig": {
+      "Trainer": {
+        "iv": 15,
+        "ev": 0
+      },
+      "Ace Trainer": {
+        "iv": 25,
+        "ev": 256
+      },
+      "Pro Trainer": {
+        "iv": 31,
+        "ev": 508
+      }
+    },
+    "exactSlotAssignments": "ENCOUNTERS_R4_OWNER_APPROVED.json",
+    "authority": "IV_EV_TRAINING_OWNER_APPROVED_R4_D06.json",
+    "existingAaronTrainingPreserved": true,
+    "existingAaronProSpreadsPreserved": true,
+    "noSpeedIVExceptions": true,
+    "perPokemon": true
+  },
+  "designCompletion": {
+    "r3Decisions": 9,
+    "r4Decisions": 6,
+    "verifiedR4Changes": {
+      "primaryChanged": 21,
+      "innatesChanged": 38,
+      "naturesChanged": 102,
+      "trainingSlots": 204
+    },
+    "encounterDesignComplete": true,
+    "nativeImplementationComplete": false,
+    "remainingOwnerDesignHoldsOutsideEncounterCompletion": true
+  }
+}
