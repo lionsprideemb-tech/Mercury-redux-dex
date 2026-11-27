@@ -1,0 +1,12 @@
+# Cynthia — Relentless Assault protected Champion advantage (2026-11-27)
+
+Explicit owner approval. Design authority only; native implementation and QA pending.
+
+- Ace Trainer and Pro Trainer only. Activate once upon Cynthia's Garchomp first deployment. Apply symmetrically to both sides, with an independent protected difficulty-based timer. Exact duration remains unresolved. Ordinary field clearing and switching Garchomp cannot remove, refresh or reactivate it.
+- Eligible direct damaging attacks deal 30% more damage (1.3x) when the target's current HP is at or below half its maximum HP, evaluated immediately before each hit. A single hit that crosses the threshold does not retroactively gain the bonus; subsequent hits may qualify independently. Preserve ordinary damage rounding and apply once per eligible hit. No bonus above half HP, to fixed-damage attacks or indirect damage. No permanent stat changes or priority.
+- Stack multiplicatively with other legitimate modifiers, including revised Heavenly Blessing's 0.8x on neutral/resisted attacks. Preserve effective type, immunity, protection, defensive abilities and ordinary counterplay. Healing above half HP removes eligibility for subsequent hits; ordinary switching remains available unless independently prevented by valid trapping.
+- Preserve all five other approved advantages: Cursed Souls, Garden of Thorns, revised Heavenly Blessing, Aura Mastery and Sacred Sanctuary. Curse and binding damage can move a target into range, Sacred Sanctuary can restore HP above threshold, and Aura Mastery's Speed reward/defensive-stage bypass remains independent. No effect on their timers, residual ticks or healing.
+- Preserve historical Garchomp Dragon/Ground 600 BST, existing abilities, artwork and highest-level signature ace role. Mega Milotic remains Cynthia's approved Mega with Divine Elegance.
+
+## Native QA
+Test exact half and odd maximum HP boundaries, pre-hit timing, multihit and multi-target damage, damage modifiers and rounding, dynamic type interactions, fixed damage and residual exclusions, critical hits, Substitute, immunity/protection, field activation and expiry, no refresh, symmetry, healing/threshold crossings, binding and curse ordering, Aura Mastery and Heavenly Blessing stacking and legitimate AI. Preserve existing engine rules and require combined six-field balance QA. No GitHub Actions, main changes, production IDs, purchases, runtime edits or playable ROM modifications.
