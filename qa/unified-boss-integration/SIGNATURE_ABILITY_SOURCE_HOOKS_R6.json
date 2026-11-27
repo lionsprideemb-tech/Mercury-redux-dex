@@ -1,0 +1,159 @@
+{
+  "schema": "mercury-r6-signature-ability-source-hook-evidence-v1",
+  "parent": "0724fc1a494ff0d905863ea22e4e2523859773be",
+  "source": [
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr08f_unchanged_ability_priority_reactions.py",
+      "blob": "1f9350c63788769471fc1debba400a00eb35a5ca"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr08e_unchanged_ability_stat_damage.py",
+      "blob": "87ee1a064e162b08735a234f3e6ae99a6e0c6380"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr10r1_missing_scalar_priority.py",
+      "blob": "e7e6af6118cf91618ff4fa3ce67b30f7edfceeb7"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr10r4_missing_scalar_damage.py",
+      "blob": "996dad1c9f8d0ed04c583c07bbd4da76a6c1abcf"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr10d6_field_auras.py",
+      "blob": "ea1c9824abd1c8fe51962290be2e217d46a5da10"
+    }
+  ],
+  "checks": {
+    "fourBitingFlags": true,
+    "bothSoundFlags": true,
+    "powerLane": true,
+    "punkRockIncoming": true,
+    "mercilessPoisonGate": true,
+    "mercilessArmorGate": true,
+    "priorityOrderBoth": true,
+    "priorityHelper": true,
+    "priorityExampleHasFullHPGate": true,
+    "defenseStageLane": true,
+    "fieldAliveGate": true,
+    "healBlockGate": true,
+    "healCap": true
+  },
+  "records": [
+    {
+      "ability": "Voltage Hunter",
+      "authority": "466d3394c172f84390b283103f42677b9842a245",
+      "sourceCandidates": [
+        0,
+        3
+      ],
+      "contract": "1.5x biting power; physical biting moves bypass only positive Defense stages of already-paralyzed target",
+      "gap": "Existing power and stage lanes found; no exact signature implementation. Do not reset negative stages, apply bypass to special bites or infer paralysis from same hit.",
+      "qa": [
+        "four final fangs/crunch classification",
+        "already paralyzed vs newly paralyzed",
+        "positive/neutral/negative Defense",
+        "non-biting physical and special biting",
+        "Shocking Jaws interaction and critical/rounding"
+      ]
+    },
+    {
+      "ability": "Venomous Bloom",
+      "authority": "fb3de3420f266a3cf38221ea62b828f2a99b59ee",
+      "sourceCandidates": [
+        1
+      ],
+      "contract": "Successful damaging special moves guarantee eligible regular poison after damage; Merciless retains poison or below-neutral Speed rule",
+      "gap": "Pinned earlier Merciless installer only shows poisoned target criterion with direct attackerAbility equality. Reconcile later modified semantics and innate membership; cannot use earlier code as final authority.",
+      "qa": [
+        "first unpoisoned neutral-Speed target not guaranteed critical by own poison",
+        "subsequent hit",
+        "below-neutral Speed",
+        "Steel/Poison and other immunities",
+        "substitute, multi-hit, suppression, armor"
+      ]
+    },
+    {
+      "ability": "Dust Wings",
+      "authority": "dc0c5da5197e55edd5c1a73b6dc4e9c4b1ee53da",
+      "sourceCandidates": [
+        2
+      ],
+      "contract": "Add one priority stage to Bug moves, including positive-priority moves; First Impression remains first-turn only",
+      "gap": "Existing analogous priority installer has separate speed ordering and priority-blocker helper; uses base type in ordering but effective moveType in helper, and full-HP gate. Do not inherit full-HP restriction or inconsistent type evaluation.",
+      "qa": [
+        "both sides ordering and blocker parity",
+        "Bug move +1; First Impression +3 subject to legality",
+        "non-Bug moves unchanged",
+        "effective converted type",
+        "switch-in turn, Psychic Terrain and priority blockers"
+      ]
+    },
+    {
+      "ability": "Quicksand",
+      "authority": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+      "sourceCandidates": [
+        0,
+        4
+      ],
+      "contract": "Preserve approved Mega-only weather and independent Speed reduction, with existing immunities",
+      "gap": "Field and sandstorm hooks are analogous only. Exact activation/immunity source still required; do not infer from other field abilities.",
+      "qa": [
+        "sand activation and duration",
+        "end-of-turn Speed reduction and immunities",
+        "independent Shifting Sands and Erosion",
+        "no regular Hippowdon change"
+      ]
+    },
+    {
+      "ability": "Divine Elegance",
+      "authority": "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+      "sourceCandidates": [
+        4
+      ],
+      "contract": "25% actual HP damage from damaging effective Water/Fairy moves; 1.3x direct HP-restoring moves",
+      "gap": "Heal-block and HP-cap examples found but residual aura is not a direct move-heal implementation. Need exact damage attribution and healing pipeline; no native signature code recovered.",
+      "qa": [
+        "actual HP delta/overkill",
+        "multi-hit and multi-target",
+        "Substitute, immune, missed, protected",
+        "direct recovery vs passive recovery",
+        "Heal Block, Psychic Noise, bleeding, caps and recursion"
+      ]
+    },
+    {
+      "ability": "Siren's Song",
+      "authority": "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+      "sourceCandidates": [
+        0,
+        3
+      ],
+      "contract": "1.2x damaging sound moves; ignore only positive target Special Defense stages",
+      "gap": "Existing sound helper includes both Y signature sound moves, Punk Rock power and defense lanes. Direct primary checks need effective innate membership. Do not conflate generic stage reset with positive-only SpDef bypass.",
+      "qa": [
+        "Hyper Voice and Psychic Noise",
+        "Liquid Voice conversion and Psychic Noise heal prevention",
+        "Punk Rock stacking and rounding",
+        "negative SpDef retained",
+        "non-damaging sound unaffected"
+      ]
+    }
+  ],
+  "limitations": [
+    "Source anchors and exact property flags verified on pinned installer source, not executed combined DS engine.",
+    "No exact implementation for the six signatures recovered; no IDs, aliases, global mechanics or runtime changes.",
+    "Quicksand full original contract and direct HP attribution path still require recovery."
+  ],
+  "nativeBindings": 0,
+  "nativeTestsRun": 0,
+  "productionAllowed": false
+}
