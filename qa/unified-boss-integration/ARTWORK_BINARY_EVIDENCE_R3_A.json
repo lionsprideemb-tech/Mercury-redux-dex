@@ -1,0 +1,188 @@
+{
+  "schema": "mercury-boss-artwork-binary-evidence-v3",
+  "part": "A",
+  "source": {
+    "repository": "lionsprideemb-tech/Sprites",
+    "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+    "formEvidence": "547c6bb82a184d8fcf141a87f59eca01510e98ce"
+  },
+  "records": [
+    {
+      "identity": "sopranice",
+      "artworkKey": "sopranice|pixelsha256:c578d734ba88113861e321d45628a9c9390c1375f0d1fc2839e0ab9c09b1f3c5",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front.png",
+      "gitBlob": "2311eb47db7a6592a3a4b92c515a722d60983407",
+      "bytes": 2873,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "sopranice",
+      "artworkKey": "sopranice|pixelsha256:c578d734ba88113861e321d45628a9c9390c1375f0d1fc2839e0ab9c09b1f3c5",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back.png",
+      "gitBlob": "2245475e8fa57f9a302915f1a2e0a9027de0a202",
+      "bytes": 1333,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "sopranice",
+      "artworkKey": "sopranice|pixelsha256:c578d734ba88113861e321d45628a9c9390c1375f0d1fc2839e0ab9c09b1f3c5",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front-shiny.png",
+      "gitBlob": "2fd51f0dbdf087a6833872206454c5224438465d",
+      "bytes": 2964,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "sopranice",
+      "artworkKey": "sopranice|pixelsha256:c578d734ba88113861e321d45628a9c9390c1375f0d1fc2839e0ab9c09b1f3c5",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back-shiny.png",
+      "gitBlob": "31866e4f62d625709b3357e42160cbce54f50472",
+      "bytes": 1337,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "tortemple",
+      "artworkKey": "tortemple|pixelsha256:42aec8b06d3dd1bda10f11f5a3e65c0bfd92b374899173e07625940a8c9afe67",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front.png",
+      "gitBlob": "f975b3f887ed195b39388870a998abf7470e67d4",
+      "bytes": 3545,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "tortemple",
+      "artworkKey": "tortemple|pixelsha256:42aec8b06d3dd1bda10f11f5a3e65c0bfd92b374899173e07625940a8c9afe67",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back.png",
+      "gitBlob": "a3f37c65a58f8b6cfc74da90b0624f1d099c0a3e",
+      "bytes": 2371,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "tortemple",
+      "artworkKey": "tortemple|pixelsha256:42aec8b06d3dd1bda10f11f5a3e65c0bfd92b374899173e07625940a8c9afe67",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front-shiny.png",
+      "gitBlob": "a8e9c292194b6b62aee75cba29eaa24fe829e417",
+      "bytes": 3613,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    },
+    {
+      "identity": "tortemple",
+      "artworkKey": "tortemple|pixelsha256:42aec8b06d3dd1bda10f11f5a3e65c0bfd92b374899173e07625940a8c9afe67",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back-shiny.png",
+      "gitBlob": "d51236efd737b6674fde71baa9511285b8940be4",
+      "bytes": 2431,
+      "png": {
+        "width": 64,
+        "height": 64,
+        "bitDepth": 8,
+        "colorType": 6,
+        "chunks": [
+          "IHDR",
+          "IDAT",
+          "IEND"
+        ],
+        "crcAllValid": true
+      },
+      "historicalReadiness": "AWAITING_PIXEL_ANALYSIS",
+      "dsArchiveAccepted": false
+    }
+  ],
+  "status": "EXACT_HISTORICAL_PNG_BYTES_HASH_AND_CHUNK_CRC_VERIFIED_NOT_NATIVE_ACCEPTANCE"
+}
