@@ -1,0 +1,634 @@
+{
+  "schema": "mercury-owner-approved-species-amendment-v1",
+  "decisionId": "R3-D01",
+  "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+  "date": "2026-11-27",
+  "parent": "3fc5572e7443caf6c0ee60a4b5a0292c4220d282",
+  "sourceBlobs": {
+    "MASTER_R3.json": "0dfb467c7107171959335a27c75c81072b8bf046",
+    "OWNER_DECISION_REVIEW_R3.json": "4115c656f9cb76aa726afb2e26e16bd49ea783ec",
+    "GYM_AUTHORITY_R1.json": "10776a647bdb1d021ee820d5e37e6f365f68f1e9",
+    "LEAGUE_AUTHORITY_R1.json": "1a0b5155519b76d7c29829c64b4ac392ca89b182",
+    "ABILITY_RECONCILIATION_R2.json": "44288ed46646d1fb1f63719a68ec4c0d7144b31d"
+  },
+  "historicalSpeciesAuthority": {
+    "repo": "lionsprideemb-tech/platinum-modern-ds",
+    "ref": "71700b1a28212fee2c6f535520e878212d83073d",
+    "path": "qa/gym-design/ROSERADE_APPROVED_DESIGN_20261125.json",
+    "blob": "3188f2c871f387ee6095d859dd48f1f92abb9886",
+    "record": {
+      "schema": "mercury-gym-species-design-authority-v1",
+      "date": "2026-11-25",
+      "status": "OWNER_APPROVED_DESIGN_ONLY_NATIVE_PENDING",
+      "authority": "Owner requested replacement of Roserade Chlorophyll with guaranteed special-hit poison ability, then explicitly approved replacing Toxic Chain with Merciless and instructed to set it.",
+      "source": {
+        "release6_candidates": "8c5e6c650cff46f3cef692fa775a17a1ef1c18ee",
+        "historical_row": 453,
+        "merciless_partition": "47fd8a3c6fa1225293d1ede5bb61318b072d0581",
+        "prior_native_checkpoint": "e34112f5079b10fd78e5defc0839d7d1c954e1cc"
+      },
+      "species": {
+        "name": "Roserade",
+        "scope": "species-level innate assignments; not limited to Gym battle",
+        "primary_options": [
+          "Natural Cure",
+          "Technician",
+          "Poison Point"
+        ],
+        "historical_innates": [
+          "Chlorophyll",
+          "Toxic Chain",
+          "Flower Veil"
+        ],
+        "approved_innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "new_ability": {
+          "display_name": "Venomous Bloom",
+          "effect": "Successful damaging special moves guarantee regular poison against eligible targets. Normal poison immunities remain intact.",
+          "production_id": null,
+          "native_status": "UNIMPLEMENTED",
+          "unresolved_native_details": [
+            "Timing relative to damage, critical-hit determination and other move effects",
+            "Substitute and multi-hit interactions",
+            "Status eligibility and suppression routing",
+            "AI and balance acceptance"
+          ]
+        },
+        "existing_ability": {
+          "display_name": "Merciless",
+          "token": "ABILITY_MERCILESS",
+          "effect": "The user's attacks are guaranteed critical hits against poisoned targets or targets whose Speed stage is below neutral.",
+          "preserve_existing_mechanic": true
+        }
+      },
+      "gym": {
+        "leader": "Gardenia",
+        "ace": "Roserade",
+        "ace_levels": {
+          "Trainer": 25,
+          "Ace Trainer": 25,
+          "Pro Trainer": 25
+        },
+        "player_caps": {
+          "Trainer": 22,
+          "Ace Trainer": 22,
+          "Pro Trainer": 22
+        },
+        "mega": false,
+        "remaining_team_design": "PENDING_OWNER_APPROVAL",
+        "pro_field": {
+          "effect": "Grassy Terrain",
+          "turns": 5,
+          "status": "PROPOSED_NOT_FINAL"
+        },
+        "moves_and_items": "Retain prior design proposals pending overall team approval; no new moves or items approved by this record."
+      },
+      "preserved_global": {
+        "difficulty_names": [
+          "Trainer",
+          "Ace Trainer",
+          "Pro Trainer"
+        ],
+        "shared_player_level_cap": true,
+        "no_mega_before_fantina": true,
+        "field_advantage": {
+          "exclusive": "Pro Trainer",
+          "initial_turns": 5,
+          "activation": "battle start, no turn or PP cost",
+          "normal_removal_and_replacement": true,
+          "automatic_reactivation": false
+        },
+        "roark": {
+          "pro_ace": "Cranidos",
+          "held_item": "Life Orb",
+          "starting_weather": "Sandstorm",
+          "turns": 5,
+          "status": "OWNER_APPROVED_DESIGN"
+        }
+      },
+      "safety": {
+        "native_source_changed": false,
+        "production_id_allocated": false,
+        "rom_changed": false,
+        "main_changed": false,
+        "historical_records_preserved": true,
+        "existing_ability_namespace_unchanged": true,
+        "unresolved_candidates_preserved": 620
+      }
+    }
+  },
+  "species": {
+    "name": "Roserade",
+    "scope": "all regular Roserade only; Mega Roserade and other species unchanged",
+    "primaryOptions": [
+      "Natural Cure",
+      "Technician",
+      "Poison Point"
+    ],
+    "innates": [
+      "Venomous Bloom",
+      "Merciless",
+      "Flower Veil"
+    ],
+    "venomousBloom": {
+      "effect": "Successful damaging special moves guarantee regular poison against eligible targets; normal poison immunities preserved.",
+      "timing": "Apply poison after damage calculation; first hit against otherwise unpoisoned neutral-Speed target does not gain Merciless from its own poison. Native QA required.",
+      "nativeId": null
+    },
+    "merciless": {
+      "effect": "Guaranteed critical hits against poisoned targets or targets with Speed stage below neutral; preserve existing mechanic."
+    }
+  },
+  "encounterOverrides": [
+    {
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 3,
+      "previous": {
+        "slot": 3,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Oran Berry",
+        "selectedPrimary": "Natural Cure",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Sludge",
+          "Stun Spore",
+          "Mega Drain"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Natural Cure",
+          "item": "Oran Berry",
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Mega Drain"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 3,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Oran Berry",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Sludge",
+          "Stun Spore",
+          "Mega Drain"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Natural Cure",
+          "item": "Oran Berry",
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Mega Drain"
+          ]
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "previous": {
+        "slot": 4,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Sitrus Berry",
+        "selectedPrimary": "Technician",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Sludge",
+          "Stun Spore",
+          "Weather Ball"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Technician",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Weather Ball"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 4,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Sitrus Berry",
+        "selectedPrimary": "Technician",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Sludge",
+          "Stun Spore",
+          "Weather Ball"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Technician",
+          "item": "Sitrus Berry",
+          "moves": [
+            "Magical Leaf",
+            "Sludge",
+            "Stun Spore",
+            "Weather Ball"
+          ]
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "previous": {
+        "slot": 5,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Black Sludge",
+        "selectedPrimary": "Technician",
+        "innates": null,
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Venoshock",
+          "Weather Ball",
+          "Giga Drain"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Technician",
+          "item": "Black Sludge",
+          "moves": [
+            "Magical Leaf",
+            "Venoshock",
+            "Weather Ball",
+            "Giga Drain"
+          ]
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 5,
+        "species": "Roserade",
+        "level": 25,
+        "nature": null,
+        "heldItem": "Black Sludge",
+        "selectedPrimary": "Technician",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "innateOverrideSource": null,
+        "mega": null,
+        "moves": [
+          "Magical Leaf",
+          "Venoshock",
+          "Weather Ball",
+          "Giga Drain"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 25,
+          "ability": "Technician",
+          "item": "Black Sludge",
+          "moves": [
+            "Magical Leaf",
+            "Venoshock",
+            "Weather Ball",
+            "Giga Drain"
+          ]
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 2,
+      "previous": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 72,
+        "nature": "Timid",
+        "heldItem": "Black Sludge",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Chlorophyll",
+          "Toxic Chain",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Shadow Ball",
+          "Toxic Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 72,
+          "nature": "Timid",
+          "item": "Black Sludge",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Shadow Ball",
+            "Toxic Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 72 | Timid | Black Sludge | Natural Cure | Giga Drain; Sludge Bomb; Shadow Ball; Toxic Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 72,
+        "nature": "Timid",
+        "heldItem": "Black Sludge",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Shadow Ball",
+          "Toxic Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 72,
+          "nature": "Timid",
+          "item": "Black Sludge",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Shadow Ball",
+            "Toxic Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 72 | Timid | Black Sludge | Natural Cure | Giga Drain; Sludge Bomb; Shadow Ball; Toxic Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "previous": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 73,
+        "nature": "Timid",
+        "heldItem": "Focus Sash",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Chlorophyll",
+          "Toxic Chain",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Toxic Spikes",
+          "Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 73,
+          "nature": "Timid",
+          "item": "Focus Sash",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Toxic Spikes",
+            "Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 73 | Timid | Focus Sash | Natural Cure | Giga Drain; Sludge Bomb; Toxic Spikes; Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 73,
+        "nature": "Timid",
+        "heldItem": "Focus Sash",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Toxic Spikes",
+          "Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 73,
+          "nature": "Timid",
+          "item": "Focus Sash",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Toxic Spikes",
+            "Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 73 | Timid | Focus Sash | Natural Cure | Giga Drain; Sludge Bomb; Toxic Spikes; Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      }
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "previous": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 74,
+        "nature": "Timid",
+        "heldItem": "Focus Sash",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Chlorophyll",
+          "Toxic Chain",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Shadow Ball",
+          "Toxic Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 74,
+          "nature": "Timid",
+          "item": "Focus Sash",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Shadow Ball",
+            "Toxic Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 74 | Timid | Focus Sash | Natural Cure | Giga Drain; Sludge Bomb; Shadow Ball; Toxic Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      },
+      "effective": {
+        "slot": 2,
+        "species": "Roserade",
+        "level": 74,
+        "nature": "Timid",
+        "heldItem": "Focus Sash",
+        "selectedPrimary": "Natural Cure",
+        "innates": [
+          "Venomous Bloom",
+          "Merciless",
+          "Flower Veil"
+        ],
+        "abilityScope": "regular form",
+        "megaTarget": null,
+        "moves": [
+          "Giga Drain",
+          "Sludge Bomb",
+          "Shadow Ball",
+          "Toxic Spikes"
+        ],
+        "sourceRecord": {
+          "species": "Roserade",
+          "level": 74,
+          "nature": "Timid",
+          "item": "Focus Sash",
+          "primary": "Natural Cure",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Shadow Ball",
+            "Toxic Spikes"
+          ],
+          "innates": [
+            "Chlorophyll",
+            "Toxic Chain",
+            "Flower Veil"
+          ],
+          "sourceRow": "| Roserade | 74 | Timid | Focus Sash | Natural Cure | Giga Drain; Sludge Bomb; Shadow Ball; Toxic Spikes | Chlorophyll; Toxic Chain; Flower Veil |"
+        },
+        "nativeBinding": null
+      }
+    }
+  ],
+  "applicationContract": {
+    "precedence": "Explicit owner amendment supersedes conflicting innate assignments only; effective consumers apply this overlay to immutable R1 encounter records by boss/tier/slot/species; historical sourceRecord retained.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "damage and crit order",
+      "status eligibility and immunity",
+      "Substitute and multi-hit timing",
+      "innate toggle and suppression",
+      "AI and balance"
+    ],
+    "productionAllowed": false
+  },
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "actionsRequested": false,
+    "productionIdsAllocated": false,
+    "artworkChanged": false
+  }
+}

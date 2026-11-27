@@ -1,0 +1,31 @@
+{
+  "schema": "mercury-boss-owner-review-checkpoint-v1",
+  "parent": "3fc5572e7443caf6c0ee60a4b5a0292c4220d282",
+  "baseMaster": "MASTER_R3.json",
+  "baseMasterBlob": "0dfb467c7107171959335a27c75c81072b8bf046",
+  "review": "OWNER_DECISION_REVIEW_R3_D01.json",
+  "approvedAmendments": [
+    "ROSERADE_OWNER_APPROVED_R3_D01.json"
+  ],
+  "progress": {
+    "resolved": 1,
+    "total": 9,
+    "next": "R3-D02"
+  },
+  "encounters": 39,
+  "slots": 204,
+  "applicationContract": {
+    "precedence": "Explicit owner amendment supersedes conflicting innate assignments only; effective consumers apply this overlay to immutable R1 encounter records by boss/tier/slot/species; historical sourceRecord retained.",
+    "otherFieldsUnchanged": true,
+    "nativeQA": [
+      "damage and crit order",
+      "status eligibility and immunity",
+      "Substitute and multi-hit timing",
+      "innate toggle and suppression",
+      "AI and balance"
+    ],
+    "productionAllowed": false
+  },
+  "nativeStatus": "BLOCKED",
+  "historicalAuthoritiesUnmodified": true
+}
