@@ -1,0 +1,131 @@
+{
+  "schema": "mercury-boss-r5-owner-decision-v1",
+  "decision": "R5-D11",
+  "date": "2026-11-27",
+  "parent": "825f63a4a8cada38df57b7e0d8a1e9255087bd6d",
+  "status": "OWNER_APPROVED_DESIGN_AUTHORITY_NATIVE_QA_REQUIRED",
+  "scope": "Permanent Whiscash level-36 Yawn addition only",
+  "species": "Whiscash",
+  "learnsetAdditions": [
+    {
+      "move": "Yawn",
+      "level": 36,
+      "method": "level_up",
+      "playerAccessible": true,
+      "bossExclusive": false
+    }
+  ],
+  "historicalEvidence": {
+    "repository": "lionsprideemb-tech/Sinnoh-gba",
+    "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+    "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+    "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d",
+    "checkedArrays": [
+      "sBarboachLevelUpLearnset",
+      "sWhiscashLevelUpLearnset"
+    ],
+    "finding": "Yawn absent from checked historical arrays; Whiscash has Muddy Water at 33 and Earthquake at 40. New owner-approved access, not recovered historical legality."
+  },
+  "resolvedAssignments": [
+    {
+      "tier": "Trainer",
+      "slot": 1,
+      "level": 63,
+      "item": "Rindo Berry",
+      "moves": [
+        "Earthquake",
+        "Waterfall",
+        "Ice Beam",
+        "Yawn"
+      ],
+      "boss": "Bertha",
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "level": 65,
+      "item": "Leftovers",
+      "moves": [
+        "Earthquake",
+        "Waterfall",
+        "Yawn",
+        "Protect"
+      ],
+      "boss": "Bertha",
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    },
+    {
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "level": 67,
+      "item": "Leftovers",
+      "moves": [
+        "Earthquake",
+        "Liquidation",
+        "Yawn",
+        "Protect"
+      ],
+      "boss": "Bertha",
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "EXPLICIT_OWNER_LEARNSET_DESIGN_AUTHORITY_NATIVE_QA_PENDING"
+    }
+  ],
+  "protected": {
+    "master": "41009eeb91124fcae5328de083d197513d83c8a3",
+    "encounters": "694441aacee0d4642fbf1f9acb917bb9a0a04183",
+    "r5D01": "3ee13ee162461f05e88bba40bacb787140d80e2f",
+    "r5D02": "b945b83a0a2d9a838174d431bc48e6b5b9fcf32d",
+    "r5D03": "5008de849bb863c66943cd89cc76c98ac6c2e65b",
+    "r5D04": "892d2973e7e235310a02f09e8fb1db0e918fc0a2",
+    "r5D05": "4dd75df93b6c98e3e6c7955e043c883572a11d33",
+    "r5D06": "3d64e8be7c485d5129acfd13ecbe6d773088f24a",
+    "r5D07": "f9476e5c925727bd535a2dd3590419fabb84d947",
+    "r5D08": "cfb3390882a90216f9cc242a052ffb53442e24d3",
+    "r5D09": "5f43a2a6f4118a75cecd2b15db29345438539649",
+    "rotomEvidence": "927bcf183d325a0fe58ab488d79cc397ec0fba27",
+    "r5D10": "3cfe74a02d2ce5c5efd20d8ffb83d5b90afe2120",
+    "r4OwnerDecisions": 15,
+    "encounterCount": 39,
+    "slotCount": 204,
+    "barboachUnchanged": true,
+    "allExistingMovesAbilitiesStatsArtworkUnchanged": true,
+    "shiftingSandsUnchanged": true,
+    "erosionUnchanged": true,
+    "allBerthaEncountersUnchanged": true
+  },
+  "evidenceAccounting": {
+    "priorSupportedAssignments": 800,
+    "newOwnerSupportedAssignments": 3,
+    "totalSupportedAssignments": 803,
+    "totalAssignments": 816,
+    "remainingWithoutSupportingAuthority": 13,
+    "historicalListOrArrayMatchesUnchanged": 752,
+    "historicalFormRouteMatches": 6,
+    "nativeBindings": 0
+  },
+  "nativeQA": {
+    "status": "NOT_RUN",
+    "requirements": [
+      "Resolve exact native Whiscash and Yawn symbols without copying GBA numeric IDs",
+      "Verify level-36 learning and standard reminder behavior; preserve all existing moves and Barboach data",
+      "Verify all three Bertha encounters unchanged including ordered moves, levels, items, abilities, training and AI",
+      "Verify existing Yawn delayed sleep timing, switching cancellation, status and immunity interactions, protection, substitute and sleep prevention under Mercury rules",
+      "Verify Shifting Sands and Erosion remain unchanged and test interactions with switching, sleep and innate toggle; no global move changes or unapproved nerfs"
+    ]
+  },
+  "nativeBinding": null,
+  "productionAllowed": false,
+  "safety": {
+    "mainChanged": false,
+    "romChanged": false,
+    "productionIdsAllocated": false,
+    "githubActionsRequested": false,
+    "purchases": false
+  }
+}
