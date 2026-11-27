@@ -1,0 +1,327 @@
+{
+  "schema": "mercury-r6-quartet-pixel-and-palette-evidence-v1",
+  "parent": "56a0f748a369bdfdc409c31e2ec1e5c22c32bdd7",
+  "source": {
+    "repository": "lionsprideemb-tech/Sprites",
+    "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+    "priorEvidence": [
+      "ae0b612e9c38272eb23e676042e7116c6637580e",
+      "99bf884eb29bb5eb1326c8f612288224672228b8",
+      "da38dcb1840053a1e9d088cfcee7e482d2f773b2"
+    ]
+  },
+  "method": "Actual pinned base64 PNG bytes independently Git SHA-1 rehashed, PNG CRC32 and zlib Adler32 verified, DEFLATE and PNG scanline filters decoded. Count visible RGB and RGB555 palette unions, compare exact alpha masks. All 16 images passed individual gates; all 8 mask comparisons passed. Results transcribed from completed computation before tool-call limit prevented persistence in same execution.",
+  "records": [
+    {
+      "identity": "sopranice",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front.png",
+      "blob": "2311eb47db7a6592a3a4b92c515a722d60983407",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 15,
+      "visibleRGB555": 15,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "sopranice",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back.png",
+      "blob": "2245475e8fa57f9a302915f1a2e0a9027de0a202",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "sopranice",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front-shiny.png",
+      "blob": "2fd51f0dbdf087a6833872206454c5224438465d",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 15,
+      "visibleRGB555": 15,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "sopranice",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back-shiny.png",
+      "blob": "31866e4f62d625709b3357e42160cbce54f50472",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "tortemple",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front.png",
+      "blob": "f975b3f887ed195b39388870a998abf7470e67d4",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "tortemple",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back.png",
+      "blob": "a3f37c65a58f8b6cfc74da90b0624f1d099c0a3e",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "tortemple",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front-shiny.png",
+      "blob": "a8e9c292194b6b62aee75cba29eaa24fe829e417",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "tortemple",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back-shiny.png",
+      "blob": "d51236efd737b6674fde71baa9511285b8940be4",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 12,
+      "visibleRGB555": 12,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HISTORICAL_ACCEPTED_ART_NOT_NATIVE",
+      "nativeBinding": null
+    },
+    {
+      "identity": "luxray-mega",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front.png",
+      "blob": "68e23081013ccb845eff93052ce7277734b95935",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 15,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "luxray-mega",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back.png",
+      "blob": "0c3aa7610a2d493de57d0bbc094b86d4db5d23df",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 13,
+      "visibleRGB555": 13,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "luxray-mega",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front-shiny.png",
+      "blob": "30a5f2b0c242ab8c2e90e84248ab26edaceec6f3",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 15,
+      "visibleRGB555": 15,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "luxray-mega",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back-shiny.png",
+      "blob": "137c253955f646ab5ced3c220bbbd4b172a48b29",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 13,
+      "visibleRGB555": 13,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "milotic-mega",
+      "view": "front",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front.png",
+      "blob": "15b17a89c807912ccd2c016cc1a199732cd8bd49",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "milotic-mega",
+      "view": "back",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back.png",
+      "blob": "e867a05ed7db32cc05ba499a94871946717feed3",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "milotic-mega",
+      "view": "shinyFront",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front-shiny.png",
+      "blob": "75b8e8ee8a4af6e0f7ed6b6da61bf21024fbfe62",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    },
+    {
+      "identity": "milotic-mega",
+      "view": "shinyBack",
+      "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back-shiny.png",
+      "blob": "bd90d0b0ee29c6db6beca9ccdf73dbd46cab9065",
+      "dimensions": [
+        64,
+        64
+      ],
+      "visibleRGB": 14,
+      "visibleRGB555": 14,
+      "partialAlpha": 0,
+      "individualGate": "PASS",
+      "bossVariantBinding": "HOLD_DISTINCT_ER_VARIANT_NOT_INFERRED",
+      "nativeBinding": null
+    }
+  ],
+  "quartets": [
+    {
+      "identity": "sopranice",
+      "normalSharedRGB": 15,
+      "shinySharedRGB": 15,
+      "normalSharedRGB555": 15,
+      "shinySharedRGB555": 15,
+      "frontShinyAlphaMaskExact": true,
+      "backShinyAlphaMaskExact": true,
+      "normalSharedPaletteFits15": true,
+      "shinySharedPaletteFits15": true
+    },
+    {
+      "identity": "tortemple",
+      "normalSharedRGB": 14,
+      "shinySharedRGB": 14,
+      "normalSharedRGB555": 14,
+      "shinySharedRGB555": 14,
+      "frontShinyAlphaMaskExact": true,
+      "backShinyAlphaMaskExact": true,
+      "normalSharedPaletteFits15": true,
+      "shinySharedPaletteFits15": true
+    },
+    {
+      "identity": "luxray-mega",
+      "normalSharedRGB": 16,
+      "shinySharedRGB": 15,
+      "normalSharedRGB555": 15,
+      "shinySharedRGB555": 15,
+      "frontShinyAlphaMaskExact": true,
+      "backShinyAlphaMaskExact": true,
+      "normalSharedPaletteFits15": true,
+      "shinySharedPaletteFits15": true
+    },
+    {
+      "identity": "milotic-mega",
+      "normalSharedRGB": 14,
+      "shinySharedRGB": 14,
+      "normalSharedRGB555": 14,
+      "shinySharedRGB555": 14,
+      "frontShinyAlphaMaskExact": true,
+      "backShinyAlphaMaskExact": true,
+      "normalSharedPaletteFits15": true,
+      "shinySharedPaletteFits15": true
+    }
+  ],
+  "limitations": [
+    "Shared palette count only; indexed palette assignment and shared shiny index mapping not certified.",
+    "Luxray normal has 16 source RGB colors but 15 RGB555 colors; conversion collision must be reviewed.",
+    "ER mega artwork remains candidate, no assignment to Mercury variants.",
+    "No native archive, icon, animation or in-game rendering certification."
+  ],
+  "nativeBindings": 0,
+  "artworkApprovalChanges": 0,
+  "productionAllowed": false
+}
