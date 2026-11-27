@@ -1,0 +1,239 @@
+{
+  "schema": "mercury-boss-r5-artwork-resource-evidence-v1",
+  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "status": "HOLD_EXACT_DS_RESOURCE_BINDING",
+  "sources": [
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/FORM_RESOURCE_EVIDENCE_R3.json",
+      "blob": "547c6bb82a184d8fcf141a87f59eca01510e98ce"
+    }
+  ],
+  "historicalResourceHolds": {
+    "exactStage20R4": "HOLD_BINARY_ARCHIVE_NOT_FOUND",
+    "historicalArchiveSearchLead": [
+      "Pokemon_Mercury_Redux_STAGE20_YANMEGA_HIPPOWDON_TECHNICAL_GBA_CONVERSION_2026-09-13.zip",
+      "Pokemon_Mercury_Redux_CUSTOM_MEGA_GRAPHICS_MASTER_SOURCE_STAGE23_2026-09-13.zip"
+    ],
+    "stage23Reference": "Pokemon_Mercury_Redux_MEGA_INTEGRATION_MASTER_STAGE23_2026-09-13.xlsx (Library retrieval identifies Stage20 R4 authority and prior 74/74 technical validation; actual ZIP not retrieved or verified in R3)",
+    "gyro": "Old GBA species graphics pointer uses regular Gyarados. Exact accepted Gyarevelry artwork remains unlinked.",
+    "delta": "All three planned Delta Flygon family art records remain unapproved.",
+    "luxrayMilotic": "16 total PNG files verified across four quartets; Luxray and Milotic historical donor quartets held as candidates, not definitive boss resources."
+  },
+  "formArtwork": [
+    {
+      "artworkKey": "luxray-mega|pixelsha256:00e029c21c67686933e457e143eb7beeeb8601471efc3767781f6ee88937a367",
+      "identity": "luxray-mega",
+      "decision": "approve",
+      "source": "Elite_Redux_Bulk",
+      "views": {
+        "front": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front.png",
+          "gitBlob": "68e23081013ccb845eff93052ce7277734b95935"
+        },
+        "back": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back.png",
+          "gitBlob": "0c3aa7610a2d493de57d0bbc094b86d4db5d23df"
+        },
+        "shinyFront": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/front-shiny.png",
+          "gitBlob": "30a5f2b0c242ab8c2e90e84248ab26edaceec6f3"
+        },
+        "shinyBack": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/back-shiny.png",
+          "gitBlob": "137c253955f646ab5ced3c220bbbd4b172a48b29"
+        }
+      },
+      "classification": "AWAITING_PIXEL_ANALYSIS",
+      "actualOfflineArchiveSha256": null,
+      "priorReadiness": {
+        "classification": "NO_EXACT_FULL_TECHNICAL_JOIN",
+        "latestReleaseStatus": "AWAITING_PIXEL_ANALYSIS",
+        "verifiedBatch": null,
+        "technicalMatch": null
+      },
+      "recovery": null,
+      "newVerification": null,
+      "generatedIconCandidate": {
+        "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/luxray_mega/icon-generated.png",
+        "git_blob_sha": "42671f8bd1a185717cba6a39da44e2de759a3729"
+      },
+      "iconCompatibility": [],
+      "approvedIconBinding": false,
+      "productionIds": null,
+      "gameIntegrationAllowed": false
+    },
+    {
+      "artworkKey": "milotic-mega|pixelsha256:117ecc179e64373ef43422f188716b5b310cfca8f9ed9c2ca20c1ac7cf384f64",
+      "identity": "milotic-mega",
+      "decision": "approve",
+      "source": "Elite_Redux_Bulk",
+      "views": {
+        "front": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front.png",
+          "gitBlob": "15b17a89c807912ccd2c016cc1a199732cd8bd49"
+        },
+        "back": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back.png",
+          "gitBlob": "e867a05ed7db32cc05ba499a94871946717feed3"
+        },
+        "shinyFront": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/front-shiny.png",
+          "gitBlob": "75b8e8ee8a4af6e0f7ed6b6da61bf21024fbfe62"
+        },
+        "shinyBack": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/back-shiny.png",
+          "gitBlob": "bd90d0b0ee29c6db6beca9ccdf73dbd46cab9065"
+        }
+      },
+      "classification": "AWAITING_PIXEL_ANALYSIS",
+      "actualOfflineArchiveSha256": null,
+      "priorReadiness": {
+        "classification": "NO_EXACT_FULL_TECHNICAL_JOIN",
+        "latestReleaseStatus": "AWAITING_PIXEL_ANALYSIS",
+        "verifiedBatch": null,
+        "technicalMatch": null
+      },
+      "recovery": null,
+      "newVerification": null,
+      "generatedIconCandidate": {
+        "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/milotic_mega/icon-generated.png",
+        "git_blob_sha": "22c581d71b574c3f3dc06eec458caca0e6187b93"
+      },
+      "iconCompatibility": [],
+      "approvedIconBinding": false,
+      "productionIds": null,
+      "gameIntegrationAllowed": false
+    },
+    {
+      "artworkKey": "sopranice|pixelsha256:c578d734ba88113861e321d45628a9c9390c1375f0d1fc2839e0ab9c09b1f3c5",
+      "identity": "sopranice",
+      "decision": "approve",
+      "source": "Elite_Redux_Bulk",
+      "views": {
+        "front": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front.png",
+          "gitBlob": "2311eb47db7a6592a3a4b92c515a722d60983407"
+        },
+        "back": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back.png",
+          "gitBlob": "2245475e8fa57f9a302915f1a2e0a9027de0a202"
+        },
+        "shinyFront": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/front-shiny.png",
+          "gitBlob": "2fd51f0dbdf087a6833872206454c5224438465d"
+        },
+        "shinyBack": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/back-shiny.png",
+          "gitBlob": "31866e4f62d625709b3357e42160cbce54f50472"
+        }
+      },
+      "classification": "AWAITING_PIXEL_ANALYSIS",
+      "actualOfflineArchiveSha256": null,
+      "priorReadiness": {
+        "classification": "NO_EXACT_FULL_TECHNICAL_JOIN",
+        "latestReleaseStatus": "AWAITING_PIXEL_ANALYSIS",
+        "verifiedBatch": null,
+        "technicalMatch": null
+      },
+      "recovery": null,
+      "newVerification": null,
+      "generatedIconCandidate": {
+        "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/sopranice/icon-generated.png",
+        "git_blob_sha": "ce22a6d7180ed66c5085bb7f98f8114848858987"
+      },
+      "iconCompatibility": [],
+      "approvedIconBinding": false,
+      "productionIds": null,
+      "gameIntegrationAllowed": false
+    },
+    {
+      "artworkKey": "tortemple|pixelsha256:42aec8b06d3dd1bda10f11f5a3e65c0bfd92b374899173e07625940a8c9afe67",
+      "identity": "tortemple",
+      "decision": "approve",
+      "source": "Elite_Redux_Bulk",
+      "views": {
+        "front": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front.png",
+          "gitBlob": "f975b3f887ed195b39388870a998abf7470e67d4"
+        },
+        "back": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back.png",
+          "gitBlob": "a3f37c65a58f8b6cfc74da90b0624f1d099c0a3e"
+        },
+        "shinyFront": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/front-shiny.png",
+          "gitBlob": "a8e9c292194b6b62aee75cba29eaa24fe829e417"
+        },
+        "shinyBack": {
+          "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/back-shiny.png",
+          "gitBlob": "d51236efd737b6674fde71baa9511285b8940be4"
+        }
+      },
+      "classification": "AWAITING_PIXEL_ANALYSIS",
+      "actualOfflineArchiveSha256": null,
+      "priorReadiness": {
+        "classification": "NO_EXACT_FULL_TECHNICAL_JOIN",
+        "latestReleaseStatus": "AWAITING_PIXEL_ANALYSIS",
+        "verifiedBatch": null,
+        "technicalMatch": null
+      },
+      "recovery": null,
+      "newVerification": null,
+      "generatedIconCandidate": {
+        "path": "DS_CUSTOM_LIBRARY/converted/All_Mercury_GBA_Queue/tortemple/icon-generated.png",
+        "git_blob_sha": "dc7d5ce2f507422f484bc8e9c596b130a6a0fad3"
+      },
+      "iconCompatibility": [],
+      "approvedIconBinding": false,
+      "productionIds": null,
+      "gameIntegrationAllowed": false
+    }
+  ],
+  "additionalInspection": {
+    "repository": "lionsprideemb-tech/Sprites",
+    "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+    "rosterBlob": "61d36e9bdbadc762088a6be3a6aae6cd3401a094",
+    "usabilityBlob": "94b3a58b8d51d4c579001c6ffc1914d1b5a10c10",
+    "verifiedRows": [
+      [
+        "R0210",
+        "Mega Magmortar",
+        "HOLD_ACCEPTED_ART_UNLINKED"
+      ],
+      [
+        "R0310",
+        "Mega Yanmega",
+        "HOLD_ACCEPTED_ART_UNLINKED"
+      ],
+      [
+        "R0517",
+        "Mega Milotic",
+        "HOLD_ACCEPTED_ART_UNLINKED"
+      ],
+      [
+        "R0648",
+        "Mega Hippowdon",
+        "HOLD_REVIEW_ID_MAPPING"
+      ],
+      [
+        "R0983",
+        "Gyarevelry",
+        "HOLD_ACCEPTED_ART_UNLINKED"
+      ],
+      [
+        "R1028",
+        "Sopranice",
+        "HISTORICAL_MEMBER_EXACT_ACCEPTED_ART"
+      ],
+      [
+        "R1034",
+        "Tortemple",
+        "HISTORICAL_MEMBER_EXACT_ACCEPTED_ART"
+      ]
+    ]
+  },
+  "policy": "Exact Stage20 archive bytes not recovered; no inferred approvals, alternate artwork or DS native acceptance.",
+  "productionAllowed": false
+}

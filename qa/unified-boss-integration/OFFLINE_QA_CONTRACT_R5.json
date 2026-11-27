@@ -1,0 +1,51 @@
+{
+  "schema": "mercury-boss-r5-offline-qa-contract-v1",
+  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "status": "CONTRACT_ONLY_NATIVE_NOT_RUN",
+  "checks": [
+    {
+      "id": "R5-Q01",
+      "gate": "SOURCE",
+      "assertion": "4 verified archives and gitlink; isolated 53-stage replay",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q02",
+      "gate": "BINDINGS",
+      "assertion": "204 exact species/form/ability/item routes; 33 Mega transformations; no placeholder",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q03",
+      "gate": "MOVES",
+      "assertion": "816 exact move acquisition routes, player access, custom effects and flags",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q04",
+      "gate": "STATS",
+      "assertion": "204 natures and IV/EV values, 15/25/31, 0/256/508, Mega continuity and early Gym balance",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q05",
+      "gate": "FIELDS",
+      "assertion": "Gym durations unchanged; league 2/6/no time expiration; Molten Floor initial exempt; Fallen Guardians only associated field; fair AI",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q06",
+      "gate": "RESOURCES",
+      "assertion": "exact approved archive bytes, palettes, animation and icons; no Delta promotion",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "R5-Q07",
+      "gate": "RUNTIME",
+      "assertion": "39 encounters, innate ON/OFF, suppression, generated actions, save/replay, UI and emulator",
+      "status": "NOT_RUN"
+    }
+  ],
+  "structuralChecks": "Manifest construction verified 204 slots, 816 moves, 33 Mega usages and evidence classifications. No native build or emulator run.",
+  "productionAllowed": false
+}

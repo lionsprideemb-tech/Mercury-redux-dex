@@ -1,0 +1,746 @@
+{
+  "schema": "mercury-boss-r5-move-evidence-v1",
+  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "counts": {
+    "encounters": 39,
+    "slots": 204,
+    "moves": 816,
+    "priorList": 742,
+    "priorArrays": 10,
+    "newArrays": 0,
+    "designOnly": 5,
+    "remaining": 59,
+    "historicalListOrArrayMatches": 752,
+    "withoutHistoricalListOrArrayMatch": 64,
+    "megaUsages": 33,
+    "abilityReferences": 876,
+    "exactRegistryTokenReferences": 796,
+    "unresolvedAbilityReferences": 80,
+    "unresolvedAbilityNames": [
+      "Self-Sufficient",
+      "Chloroplast",
+      "Venomous Bloom",
+      "Combat Specialist",
+      "Toxic Technique",
+      "Venomous Reflex",
+      "Predator's Edge",
+      "Countercurrent",
+      "Power Leak",
+      "Surge Relay",
+      "Dragon's Maw",
+      "Anchored Bastion",
+      "Frostmaw",
+      "Glacierbreaker",
+      "Precise Fist",
+      "Voltage Hunter",
+      "Shocking Jaws",
+      "Sonic Predator",
+      "Quicksand (Mega only)",
+      "Dust Wings",
+      "Hunter's Horn",
+      "Incendiary Artillery (Mega only)",
+      "Thermal Overload",
+      "Festivities",
+      "Fey Flight",
+      "Resonant Bell (Mega only)",
+      "Amplifier",
+      "Beautiful Music",
+      "Divine Elegance"
+    ],
+    "nativeBindings": 0,
+    "sourceArchives": 0,
+    "replayStages": 0,
+    "replayTotal": 53
+  },
+  "sourcePins": [
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/MASTER_R4_OWNER_APPROVED.json",
+      "blob": "41009eeb91124fcae5328de083d197513d83c8a3"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/ENCOUNTERS_R4_OWNER_APPROVED.json",
+      "blob": "694441aacee0d4642fbf1f9acb917bb9a0a04183"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/GBA_MIGRATION_EVIDENCE_R3.json",
+      "blob": "6f27c0297aec5a540f317ec0ff9ae272fcb2ee5d"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/CUSTOM_LEARNSET_EVIDENCE_R3.json",
+      "blob": "9b1584d30d78122d03f45189f0250e3a9418b617"
+    },
+    {
+      "repository": "lionsprideemb-tech/mercury-redux-dex",
+      "commit": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+      "path": "qa/unified-boss-integration/FORM_RESOURCE_EVIDENCE_R3.json",
+      "blob": "547c6bb82a184d8fcf141a87f59eca01510e98ce"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RELEASE9_NATIVE_NAMESPACE_REPLAY.json",
+      "blob": "d902d6ec26a43695a716f045dc880f5c1a3bd978"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RESUME_RELEASE11.json",
+      "blob": "e34112f5079b10fd78e5defc0839d7d1c954e1cc"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+      "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/data/pokemon/level_up_learnsets/gen_9.h",
+      "blob": "0bdfbe1eb3ec73da436b6080b8a1f5349325729d"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sinnoh-gba",
+      "commit": "ff2640c12f6353706c4b3ad8f891e92ac52818fb",
+      "path": "game/src/data/pokemon/species_info/gen_4_families.h",
+      "blob": "90419d6bade9b48f4394efdcee38da689dcee0bf"
+    }
+  ],
+  "records": [
+    {
+      "boss": "Roark",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "move": "Salt Cure",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Roark",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Nacli",
+      "move": "Salt Cure",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Roserade",
+      "move": "Sludge",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 1,
+      "species": "Turtwig",
+      "move": "Rock Tomb",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Roserade",
+      "move": "Sludge",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 1,
+      "species": "Grotle",
+      "move": "Rock Tomb",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Gardenia",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Hisuian Voltorb",
+      "move": "Shock Wave",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Haunter",
+      "move": "Sludge",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Gastrodon",
+      "move": "Flip Turn",
+      "status": "EXPLICIT_LEARNSET_DESIGN_AUTHORITY_ONLY",
+      "evidence": [
+        {
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+            "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+          },
+          "scope": "Species addition approved with player access; exact acquisition pending; final Trainer team preserved in R4."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Ludicolo",
+      "move": "U-turn",
+      "status": "EXPLICIT_LEARNSET_DESIGN_AUTHORITY_ONLY",
+      "evidence": [
+        {
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+            "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+          },
+          "scope": "Species addition approved with player access; exact acquisition pending; final Trainer team preserved in R4."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Gastrodon",
+      "move": "Flip Turn",
+      "status": "EXPLICIT_LEARNSET_DESIGN_AUTHORITY_ONLY",
+      "evidence": [
+        {
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+            "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+          },
+          "scope": "Species addition approved with player access; exact acquisition pending; final Trainer team preserved in R4."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Floatzel",
+      "move": "Drain Punch",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Ludicolo",
+      "move": "U-turn",
+      "status": "EXPLICIT_LEARNSET_DESIGN_AUTHORITY_ONLY",
+      "evidence": [
+        {
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+            "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+          },
+          "scope": "Species addition approved with player access; exact acquisition pending; final Trainer team preserved in R4."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gastrodon",
+      "move": "Flip Turn",
+      "status": "EXPLICIT_LEARNSET_DESIGN_AUTHORITY_ONLY",
+      "evidence": [
+        {
+          "source": {
+            "repository": "lionsprideemb-tech/platinum-modern-ds",
+            "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+            "path": "qa/gym-design/CRASHER_WAKE_PIVOT_LEARNSETS_APPROVED_20261125.json",
+            "blob": "3b8759de9c2fa1dcf02f2bc5a2e6be3a67f9adc5"
+          },
+          "scope": "Species addition approved with player access; exact acquisition pending; final Trainer team preserved in R4."
+        }
+      ]
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Basculegion Male",
+      "move": "Shadow Claw",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Floatzel",
+      "move": "Drain Punch",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Hisuian Avalugg",
+      "move": "Jagged Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "move": "Jagged Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Hisuian Avalugg",
+      "move": "Jagged Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Rotom-Wash",
+      "move": "Hydro Pump",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Dragon Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Boomburst",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Dragon Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Boomburst",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Dragon Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Mega Yanmega",
+      "move": "Boomburst",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 1,
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 2,
+      "species": "Whiscash",
+      "move": "Yawn",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Delta Flygon",
+      "move": "First Impression",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Delta Flygon",
+      "move": "Leech Life",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Delta Flygon",
+      "move": "Earthquake",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Delta Flygon",
+      "move": "Body Slam",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Flash Cannon",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Plasma Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Scatter Blast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Flash Cannon",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Plasma Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Scatter Blast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 3,
+      "species": "Rotom-Heat",
+      "move": "Overheat",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gyarevelry",
+      "move": "Clanging Scales",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Gyarevelry",
+      "move": "Moonlight",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Flash Cannon",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Plasma Pulse",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Magmortar -> Mega Magmortar",
+      "move": "Scatter Blast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 2,
+      "species": "Espeon",
+      "move": "Aura Sphere",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Moonblast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Calm Mind",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Draconic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Tectonic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 4,
+      "species": "Lucario",
+      "move": "High Jump Kick",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Moonblast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Calm Mind",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Draconic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Tectonic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 4,
+      "species": "Lucario",
+      "move": "High Jump Kick",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Moonblast",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "species": "Mega Milotic X",
+      "move": "Calm Mind",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Draconic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "species": "Garchomp",
+      "move": "Tectonic Fangs",
+      "status": "HOLD_NO_EXACT_LIST_OR_ARRAY_MATCH",
+      "evidence": []
+    }
+  ],
+  "policy": "Generation 9 GBA arrays searched only where exact Generation 4 family header pointer was recovered. Historical matches do not prove DS legality, active build macro or player availability. All unmatched records retained."
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "mercury-boss-r5-native-handoff-v1",
+  "parent": "baf79b69f3e8253be8f461fc80808b9ee891f200",
+  "status": "BLOCKED",
+  "sourcePins": [
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RESUME_RELEASE11.json",
+      "blob": "e34112f5079b10fd78e5defc0839d7d1c954e1cc"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RELEASE9_NATIVE_NAMESPACE_REPLAY.json",
+      "blob": "d902d6ec26a43695a716f045dc880f5c1a3bd978"
+    }
+  ],
+  "nativeBranch": {
+    "repository": "lionsprideemb-tech/platinum-modern-ds",
+    "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+    "checkpoint": {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RESUME_RELEASE11.json",
+      "blob": "e34112f5079b10fd78e5defc0839d7d1c954e1cc"
+    },
+    "sourceLockBlob": "4f1a77335fa51d3aa247ce3c88fec91e945ca7a9",
+    "replayPlanBlob": "a68c40c72b59d64bbb370504de505150137d944a",
+    "namespaceBlob": "d902d6ec26a43695a716f045dc880f5c1a3bd978",
+    "totals": {
+      "source_manifests": 4,
+      "blob_entries": 62257,
+      "full_archives": 0,
+      "replay_stages": 0,
+      "replay_total": 53,
+      "native_certified": false
+    },
+    "tests": {
+      "status": "PASS on real local Git-generated fixture and small shell/registry fixtures; not full project execution",
+      "checks": [
+        "independent extracted tree rehash with gitlink",
+        "tampered binary rejected",
+        "executable mode change rejected",
+        "symlink rejected",
+        "wrong blob rejected and correct blob accepted",
+        "failed stage stops subsequent stage and logs failure",
+        "valid registry accepted",
+        "missing required token rejected",
+        "duplicate declaration rejected",
+        "non-isolated network environment rejected"
+      ],
+      "limitations": "CLI end-to-end with all four actual archives not tested. Submodule contents not recovered. The loopback-only preflight is intentionally conservative and does not independently certify full sandbox isolation."
+    }
+  },
+  "requirements": [
+    "Acquire four exact pinned archives and gitlink contents; verify source trees and offline isolation.",
+    "Execute all 53 ordered replay stages; stop on conflict and preserve logs. Apply guarded context-owned innate provider only on combined verified source.",
+    "Reconcile generated actions/reactive queues, added type sentinel, multi-hit, Enraged, migration, Predator's Edge, Nerve Agent and Deep Pockets without losing existing behavior.",
+    "Resolve exact species/form, abilities, moves and items, all 33 Mega routes and DS resources; no GBA numeric IDs.",
+    "Verify all 204 nature and training spreads, field activation/durations, Fallen Guardians, AI and balance."
+  ],
+  "historicalDesignHolds": [
+    {
+      "subject": "Mega Magmortar full stats",
+      "sourceBlob": "617d090bdceed9a53059bbebcce57f0ef82602b3",
+      "status": "75/105/82/165/105/108 candidate not final; Stage21 art pending."
+    },
+    {
+      "subject": "Tortemple evolution",
+      "status": "32 vs 45 unresolved."
+    },
+    {
+      "subject": "Gyarevelry",
+      "sourceBlob": "bbb1135d8b63410d7f74bd26b5bbd759419a5f7c",
+      "status": "Accepted art unlinked; Clanging Scales and Moonlight exact access unresolved."
+    },
+    {
+      "subject": "Delta family",
+      "sourceBlob": "b1018007bedd6e05666756ad201104c19f43b96f",
+      "status": "Gameplay preserved, artwork unapproved; no native route inferred."
+    }
+  ],
+  "nativeQAStatus": "NOT_RUN",
+  "productionAllowed": false
+}
