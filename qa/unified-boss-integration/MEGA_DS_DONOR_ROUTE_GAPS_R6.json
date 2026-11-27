@@ -1,0 +1,380 @@
+{
+  "schema": "mercury-r6-mega-donor-route-gap-v1",
+  "parent": "b1a074248c0949790aad70ab4efb2f84b8f7b76b",
+  "source": {
+    "repository": "BluRosie/hg-engine",
+    "commit": "5157c501dc0e6f88ef1654ab121352a5cc9ed7de",
+    "path": "src/battle/mega.c",
+    "blob": "e0bf2ff549eac923b75e7cd992c852e43b980441"
+  },
+  "authorityBlobs": [
+    "547c6bb82a184d8fcf141a87f59eca01510e98ce",
+    "5e761e38bd081ebd8212daddb358da71f3b35e9a",
+    "94ac9e16eedd3caee83122d490773612cd749df6"
+  ],
+  "donorTableRows": 91,
+  "checks": {
+    "rowCount33": true,
+    "all11Distinct": true,
+    "exactParserCoverage": true,
+    "eligibilityChecks": true,
+    "itemPairCheck": true,
+    "formReturn": true,
+    "cynthiaX": true
+  },
+  "rows": [
+    {
+      "boss": "Fantina",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Mismagius",
+      "stoneDisplay": "Mismagiusite",
+      "donorBaseTokenSearch": "SPECIES_MISMAGIUS",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Mismagius",
+      "stoneDisplay": "Mismagiusite",
+      "donorBaseTokenSearch": "SPECIES_MISMAGIUS",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Fantina",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Mismagius",
+      "stoneDisplay": "Mismagiusite",
+      "donorBaseTokenSearch": "SPECIES_MISMAGIUS",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Toxicroak",
+      "stoneDisplay": "Toxicroakite",
+      "donorBaseTokenSearch": "SPECIES_TOXICROAK",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Toxicroak",
+      "stoneDisplay": "Toxicroakite",
+      "donorBaseTokenSearch": "SPECIES_TOXICROAK",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Maylene",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Toxicroak",
+      "stoneDisplay": "Toxicroakite",
+      "donorBaseTokenSearch": "SPECIES_TOXICROAK",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Floatzel",
+      "stoneDisplay": "Floatzelite",
+      "donorBaseTokenSearch": "SPECIES_FLOATZEL",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Floatzel",
+      "stoneDisplay": "Floatzelite",
+      "donorBaseTokenSearch": "SPECIES_FLOATZEL",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Crasher Wake",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Floatzel",
+      "stoneDisplay": "Floatzelite",
+      "donorBaseTokenSearch": "SPECIES_FLOATZEL",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Byron",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Bastiodon",
+      "stoneDisplay": "Bastiodonite",
+      "donorBaseTokenSearch": "SPECIES_BASTIODON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Byron",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Bastiodon",
+      "stoneDisplay": "Bastiodonite",
+      "donorBaseTokenSearch": "SPECIES_BASTIODON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Byron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Bastiodon",
+      "stoneDisplay": "Bastiodonite",
+      "donorBaseTokenSearch": "SPECIES_BASTIODON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Candice",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Mamoswine",
+      "stoneDisplay": "Mamoswinite",
+      "donorBaseTokenSearch": "SPECIES_MAMOSWINE",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Candice",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Mamoswine",
+      "stoneDisplay": "Mamoswinite",
+      "donorBaseTokenSearch": "SPECIES_MAMOSWINE",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Candice",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Mamoswine",
+      "stoneDisplay": "Mamoswinite",
+      "donorBaseTokenSearch": "SPECIES_MAMOSWINE",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Trainer",
+      "slot": 4,
+      "target": "Mega Luxray",
+      "stoneDisplay": "Luxray Mega Stone (symbolic)",
+      "donorBaseTokenSearch": "SPECIES_LUXRAY",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Luxray",
+      "stoneDisplay": "Luxray Mega Stone (symbolic)",
+      "donorBaseTokenSearch": "SPECIES_LUXRAY",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Volkner",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Luxray",
+      "stoneDisplay": "Luxray Mega Stone (symbolic)",
+      "donorBaseTokenSearch": "SPECIES_LUXRAY",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Trainer",
+      "slot": 6,
+      "target": "Mega Yanmega",
+      "stoneDisplay": "Yanmeganite",
+      "donorBaseTokenSearch": "SPECIES_YANMEGA",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "target": "Mega Yanmega",
+      "stoneDisplay": "Yanmeganite",
+      "donorBaseTokenSearch": "SPECIES_YANMEGA",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Aaron",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Yanmega",
+      "stoneDisplay": "Yanmeganite",
+      "donorBaseTokenSearch": "SPECIES_YANMEGA",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Trainer",
+      "slot": 6,
+      "target": "Mega Hippowdon",
+      "stoneDisplay": "Hippowdonite",
+      "donorBaseTokenSearch": "SPECIES_HIPPOWDON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "target": "Mega Hippowdon",
+      "stoneDisplay": "Hippowdonite",
+      "donorBaseTokenSearch": "SPECIES_HIPPOWDON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Bertha",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Hippowdon",
+      "stoneDisplay": "Hippowdonite",
+      "donorBaseTokenSearch": "SPECIES_HIPPOWDON",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Flint",
+      "tier": "Trainer",
+      "slot": 6,
+      "target": "Mega Magmortar",
+      "stoneDisplay": "Magmortarite",
+      "donorBaseTokenSearch": "SPECIES_MAGMORTAR",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Flint",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "target": "Mega Magmortar",
+      "stoneDisplay": "Magmortarite",
+      "donorBaseTokenSearch": "SPECIES_MAGMORTAR",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Flint",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Magmortar",
+      "stoneDisplay": "Magmortarite",
+      "donorBaseTokenSearch": "SPECIES_MAGMORTAR",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Lucian",
+      "tier": "Trainer",
+      "slot": 6,
+      "target": "Mega Bronzong",
+      "stoneDisplay": "Bronzongite",
+      "donorBaseTokenSearch": "SPECIES_BRONZONG",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Lucian",
+      "tier": "Ace Trainer",
+      "slot": 6,
+      "target": "Mega Bronzong",
+      "stoneDisplay": "Bronzongite",
+      "donorBaseTokenSearch": "SPECIES_BRONZONG",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Lucian",
+      "tier": "Pro Trainer",
+      "slot": 6,
+      "target": "Mega Bronzong",
+      "stoneDisplay": "Bronzongite",
+      "donorBaseTokenSearch": "SPECIES_BRONZONG",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Trainer",
+      "slot": 5,
+      "target": "Mega Milotic X",
+      "stoneDisplay": "Miloticite X",
+      "donorBaseTokenSearch": "SPECIES_MILOTIC",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Ace Trainer",
+      "slot": 5,
+      "target": "Mega Milotic X",
+      "stoneDisplay": "Miloticite X",
+      "donorBaseTokenSearch": "SPECIES_MILOTIC",
+      "donorMatches": [],
+      "nativeBinding": null
+    },
+    {
+      "boss": "Cynthia",
+      "tier": "Pro Trainer",
+      "slot": 5,
+      "target": "Mega Milotic X",
+      "stoneDisplay": "Miloticite X",
+      "donorBaseTokenSearch": "SPECIES_MILOTIC",
+      "donorMatches": [],
+      "nativeBinding": null
+    }
+  ],
+  "extraMiloticY": {
+    "target": "Mega Milotic Y",
+    "stoneDisplay": "Miloticite Y",
+    "bossAssignment": null,
+    "nativeBinding": null
+  },
+  "implementationEvidence": {
+    "eligibility": "CheckCanMega checks existing Mega state, side marker, base form and fight action; CheckMegaData requires matching species and held item.",
+    "route": "GrabMegaTargetForm returns item-matched form, then move-table fallback, otherwise 0. Guard eligibility before fallback.",
+    "storage": "Donor MegaStruct bitfields are 12-bit species and item, 8-bit form; verify combined native widths before any allocation."
+  },
+  "qa": [
+    "Positive exact species+stone+form; wrong species, wrong stone, no stone, X/Y cross-selection, transformed/nonbase state, already used side Mega; opponent AI and simultaneous requests.",
+    "Verify post-Mega ability and innate context, stat recalculation, HP, sprite/icon palette resource and reversion/save semantics.",
+    "Reject unregistered symbolic route and all donor-specific numeric ID imports."
+  ],
+  "limitations": [
+    "Exact search of pinned hg-engine item table only, not combined Mercury source.",
+    "Absence of donor entry is not evidence of absence in historical GBA or later Mercury work.",
+    "No new routes or IDs allocated; no native execution."
+  ],
+  "nativeBindings": 0,
+  "productionAllowed": false
+}
