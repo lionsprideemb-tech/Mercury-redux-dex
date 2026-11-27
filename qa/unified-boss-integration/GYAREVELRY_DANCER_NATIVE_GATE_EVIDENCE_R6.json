@@ -1,0 +1,135 @@
+{
+  "schema": "mercury-r6-gyarevelry-dancer-source-guard-evidence-v1",
+  "parent": "7937d270d5ef7101dada8f29faf67cfafa77dd87",
+  "source": [
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "4a7560f8b6cfe7fc19ee266365428c04dbeb5f98",
+      "path": "tools/install_mr08r5_canonical_ability_dancer.py",
+      "blob": "5f3bfdd8cd731dae9e0e8241451d475d3f9417e1"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/release9_context_adapter.cjs",
+      "blob": "1f65f51cf1f375ca341962642c559d54af9b8c4a"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/release9_generated_action_guard.cjs",
+      "blob": "e3aa4fb75a105bb66e36fc746f4a732cf0dd2ed4"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/RELEASE9_NATIVE_NAMESPACE_REPLAY.json",
+      "blob": "d902d6ec26a43695a716f045dc880f5c1a3bd978"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "qa/ability-innate/release8_native_installer.cjs",
+      "blob": "768d82cc66c9b8a5dc3002ae4cecbe34cf2e55fe"
+    }
+  ],
+  "checks": {
+    "queueBuildPrimaryGate": true,
+    "queueConsumePrimaryGate": true,
+    "speedOrder": true,
+    "localRecursionGuard": true,
+    "skipPPRoute": true,
+    "contextProvider": true,
+    "bothGeneratedMarkers": true,
+    "guardDoesNotMentionDancer": true
+  },
+  "namespaceLookup": [
+    {
+      "name": "VOLTAGE_HUNTER",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "SHOCKING_JAWS",
+      "exactSpellingCandidates": [
+        "ABILITY_MR_SHOCKING_JAWS"
+      ],
+      "runtimeBinding": null
+    },
+    {
+      "name": "VENOMOUS_BLOOM",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "COMBAT_SPECIALIST",
+      "exactSpellingCandidates": [
+        "ABILITY_MR_COMBAT_SPECIALIST"
+      ],
+      "runtimeBinding": null
+    },
+    {
+      "name": "FESTIVITIES",
+      "exactSpellingCandidates": [
+        "ABILITY_MR_FESTIVITIES"
+      ],
+      "runtimeBinding": null
+    },
+    {
+      "name": "FEY_FLIGHT",
+      "exactSpellingCandidates": [
+        "ABILITY_MR_FEY_FLIGHT"
+      ],
+      "runtimeBinding": null
+    },
+    {
+      "name": "TWO_STEP",
+      "exactSpellingCandidates": [
+        "ABILITY_TWO_STEP"
+      ],
+      "runtimeBinding": null
+    },
+    {
+      "name": "QUICKSAND",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "DUST_WINGS",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "DIVINE_ELEGANCE",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "SIRENS_SONG",
+      "exactSpellingCandidates": [],
+      "runtimeBinding": null
+    },
+    {
+      "name": "DANCER",
+      "exactSpellingCandidates": [
+        "ABILITY_DANCER"
+      ],
+      "runtimeBinding": null
+    }
+  ],
+  "findings": [
+    "Pinned Dancer installer has both enqueue and dequeue direct Battler_Ability equality gates. Gyarevelry uses Dancer as an innate; both gates require effective membership verification in combined source, not only the primary getter.",
+    "Existing queue has local Dancer active flag and speed order; generated action guard explicitly covers two other marker families, but does not mention mercuryDancerActive. Dancer cross-family recursion coverage cannot be inferred.",
+    "R9 context adapter owns per-battle raw innate provider, but no combined native source has been replayed; registry spelling candidates are not runtime implementation proof.",
+    "No alias is invented for names with no exact spelling candidate."
+  ],
+  "qa": [
+    "Primary Festivities with innate Dancer enabled and disabled; verify both enqueue/dequeue, suppression and mid-queue faint/switch.",
+    "Successful eligible original sound or dance move restores 1/16 max HP once; multi-target and multi-hit do not multiply; failed moves do not heal; ordinary Dancer copy and Two Step generated Revelation Dance grant no independent Festivities healing.",
+    "Verify Dancer copy and Two Step cannot recursively start each other; preserve legal original moves and distinct move-target/PP semantics; no blanket global suppression.",
+    "Verify Mercury effective membership API and raw provider on replayed combined tree before modifying any direct gate."
+  ],
+  "nativeBindings": 0,
+  "nativeRuntimeTests": 0,
+  "productionAllowed": false
+}
