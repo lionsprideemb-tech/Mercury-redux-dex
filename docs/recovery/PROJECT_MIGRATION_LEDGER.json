@@ -380,5 +380,56 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR11": {
+    "status": "VERIFIED_HISTORICAL_PHASE2_APPROVAL_EVIDENCE_AND_PHASE3_TRANSITION_SOURCES",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 14,
+    "newOriginalBytes": 50849,
+    "newStorageRestorationMatches": 14,
+    "nativeByteArchiveDistinctOriginals": 86,
+    "nativeByteArchiveOriginalBytes": 1632401,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 98,
+    "grossArchivedOriginalBytes": 1747164,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R11 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "privateHistoricalApprovalEvidence": {
+      "directUserMessageExcerpts": 2,
+      "exactStorageReadback": true,
+      "phase2SealApprovalLocated": true,
+      "approvalDate": "2026-08-27",
+      "prePhase3EliteReduxImportRequirementLocated": true,
+      "rawConversationExportRecovered": false,
+      "exactCandidate23RomHashInUserMessage": false,
+      "scope": "Historical user-authored excerpts, separately preserved, excluded from original file/byte counts. No unrestricted Phase 3 authorization inferred."
+    },
+    "sourceOnlyRestoration": {
+      "source": "Separate computation decoded newly restored private archive records; parsed historical ledger and checked reported build identities.",
+      "restoredRecords": 14,
+      "candidate23BuildIdentityAgreementAcrossThreeRecords": true,
+      "batch3JAbilityRows": 15,
+      "batch3JUniqueIds": 15,
+      "batch3JContiguousIds": true,
+      "batch3JReportedImportedValidatedRows": 15,
+      "batch3JSourcePatchHunks": 19,
+      "batch3KSourcePatchHunks": 15,
+      "phase3ReportedAddedFiles": 5,
+      "phase3ReportedModifiedFiles": 5,
+      "scope": "Historical evidence only; no fresh compilation, patch application, ROM acquisition, runtime claim or current DS binding."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Original cumulative tar.zst archive bytes and sidecars not recovered.",
+      "Original full historical conversation exports and remaining owner approvals not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
