@@ -827,5 +827,55 @@
       "Full independent disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR19": {
+    "status": "VERIFIED_FROZEN_ROSTER_FULL_ROW_RECONSTRUCTION",
+    "publicReferencesUnchanged": 210,
+    "newDistinctWithinNativeArchive": 0,
+    "newOriginalBytes": 0,
+    "nativeByteArchiveDistinctOriginals": 182,
+    "nativeByteArchiveOriginalBytes": 17427368,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 194,
+    "grossArchivedOriginalBytes": 17542131,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R18 additions pending earlier ZIP comparison; no previously denied materialization retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "independentStorageReadInNewConversation": true,
+      "boundedReadCalls": 8,
+      "verifiedOriginalGitBlobIdentities": 19,
+      "baselineOriginalBytes": 4067828,
+      "shards": 17,
+      "gzipCrcAndSizeMatches": 17,
+      "decompressedShardBytes": 4067233,
+      "baselineRows": 1603,
+      "shardRows": 1603,
+      "uniqueBaselineIdentityKeys": 1603,
+      "uniqueShardIdentityKeys": 1603,
+      "canonicalRows": 1025,
+      "historicalAdditionRows": 578,
+      "missingRows": 0,
+      "unexpectedRows": 0,
+      "exactRecursiveRowMatches": 1603,
+      "orderMatches": 1603,
+      "fieldDiscrepancies": 0,
+      "addedFields": 0,
+      "nullHistoricalConstants": 114,
+      "uniqueNonNullHistoricalConstants": 1486,
+      "scope": "All parsed Pokemon row fields match recursively including nested arrays and objects, keyed by historical review ID or canonical identity. Historical metadata wrappers and raw serialization differ; no raw whole-file equality, original donor-ID equivalence, new approval or DS runtime claim. No new original bytes added."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowTriggersInspected": 14,
+    "holds": [
+      "Exact historical donor-ID collision authorities remain HOLD.",
+      "Complete cumulative archives and sidecars not recovered.",
+      "Remaining historical approvals and raw chats not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Full independent disaster recovery certification pending; roster subset passed.",
+      "No deletion clearance."
+    ]
   }
 }
