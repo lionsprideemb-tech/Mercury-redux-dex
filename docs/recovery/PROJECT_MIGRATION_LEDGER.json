@@ -552,5 +552,65 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR14": {
+    "status": "VERIFIED_HISTORICAL_EXTENDED_ROSTER_AND_ACQUISITION_CLOSURE_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 23,
+    "newOriginalBytes": 2191140,
+    "newStorageRestorationMatches": 23,
+    "nativeByteArchiveDistinctOriginals": 146,
+    "nativeByteArchiveOriginalBytes": 4423213,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 158,
+    "grossArchivedOriginalBytes": 4537976,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R14 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "source": "Separate computation decoded restored private archive chunks, reassembled large registry to its original Git blob identity, compared three availability registries with successive archived remainder lists and compared disputed historical identities with prior binding evidence.",
+      "batchAvailabilityOriginalFiles": 12,
+      "extendedClosureAndSupportingOriginalFiles": 11,
+      "largeRegistryOriginalBytes": 1572051,
+      "largeRegistryChunks": 88,
+      "largeRegistryExactGitBlobMatch": true,
+      "historicalLiveSourceEntries": 1616,
+      "historicalDeclaredUniqueConstants": 1616,
+      "platinumTransformationOverlayEntriesReported": 102,
+      "pendingLaterSourceBindings": 4,
+      "heldNotLive": 2,
+      "batchResolvedSpecies": [
+        24,
+        27,
+        30
+      ],
+      "uniqueResolvedSpecies": 81,
+      "missingExpectedSpecies": 0,
+      "unexpectedSpecies": 0,
+      "acquisitionChainSpeciesMismatches": 0,
+      "authoredCoverageAfterBatches": [
+        903,
+        930,
+        960
+      ],
+      "remainingFamilyComponents": 0,
+      "duplicateDonorIdGroupsStillHeld": 3,
+      "corroboratedDisputedInternalIdentities": 4,
+      "exactDisputedDonorIdValuesRecovered": 0,
+      "scope": "Historical authored source and acquisition policies only. No current DS production ID, runtime reachability, new design approval or current canonical roster change inferred."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "All three historical donor-ID collision groups remain unresolved; prior binding evidence corroborates four internal identities but leaves donor IDs blank.",
+      "Full original cumulative archives and external sidecars not recovered.",
+      "Remaining historical owner approvals and raw chat exports not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
