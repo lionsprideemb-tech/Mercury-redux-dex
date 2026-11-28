@@ -1630,6 +1630,126 @@
       "blob": "3e9180862a63d277346826e8802814caf96e0499",
       "scope": "372 earlier historical decisions; not current approval overlay",
       "evidence": "exact pinned source JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/PB02AK_BARRY_UPSTAIRS_CERTIFIED_2026-09-24.md",
+      "blob": "acd2a740696094a7b688068cbbf5a6707b27e53c",
+      "scope": "opening progression historical runtime proof",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/PB02_ROUTE202_TUTORIAL_CHECKPOINT_2026-09-25.md",
+      "blob": "bb230089bd89fe46a1bf2247cb66a1ae20efe19e",
+      "scope": "opening through catching tutorial; historical stock baseline",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/PB04_FIRST_PLAYABLE_SEAL_2026-09-25.md",
+      "blob": "c8ad3f2ee906463be69013a373a84b18edc5e867",
+      "scope": "owner-approved structural baseline; not fresh runtime QA",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/MR04_MERCURY_PLAYER_BUILD_CHECKPOINT_2026-09-26.md",
+      "blob": "e394b4d536a2b2f4589a17a86011dfee9f437473",
+      "scope": "normal boot and move learner lock",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/MR05A_HM_FREE_TRAVERSAL_CHECKPOINT_2026-09-26.md",
+      "blob": "97b3edea520e3971a1503b94ba54fd3f8f0e6557",
+      "scope": "HM-free traversal and preserved progression gates",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/MR05D_ENCOUNTER_CHECKPOINT_2026-09-26.md",
+      "blob": "7fa6a6d7eb4b35e7c40cdcd6d19376d4261a8970",
+      "scope": "encounter sweep and pre-League Regi access",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/MR05N_INSTANT_HONEY_TREES_CHECKPOINT_2026-09-26.md",
+      "blob": "fba82fad5f5162b0dfd629cc7233b68e999d2452",
+      "scope": "instant honey and encounter sweep lock",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "docs/MR10D13_ABILITY_MECHANICS_CHECKPOINT_2026-09-29.md",
+      "blob": "61dafb385f81947ff9687b95d23a280c90a9a927",
+      "scope": "historical 93 decisions and 15 redesigns checkpoint; not current implementation counts",
+      "evidence": "complete pinned historical checkpoint text fetched"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/mercury_authored_routes_201_230.json",
+      "blob": "805e2590d56f74052afdb8963d524c3f645f6e46",
+      "scope": "authored route ecology source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/legacy_sources/regi_ruins_preleague.json",
+      "blob": "c8ce1693d9d83129c850138f2347396848eecabb",
+      "scope": "historical Titan ruins source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/legacy_sources/DISTORTION_ROUTE222_SUNYSHORE_REGISTRY_2026-09-05.json",
+      "blob": "a4e1231e531df15cab914b66b168b6107adbf9cd",
+      "scope": "historical Distortion World and Sunyshore source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/legacy_sources/GREAT_MARSH_ECOLOGY_REGISTRY_2026-09-05.json",
+      "blob": "a7bd9745ab69cd8bf54d81cdd55174df9f70787d",
+      "scope": "historical six-biome Great Marsh source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/legacy_sources/ROUTE224_MARLEY_BRANCH_REGISTRY_2026-09-05.json",
+      "blob": "6520f612abc9a3bb118e3672a216039df3c0f20e",
+      "scope": "historical Marley Route 224 and Shaymin path source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/encounters/legacy_sources/sinnoh_special_legendary_areas.json",
+      "blob": "47ea3768a8367bd739d9349002a97518718fe814",
+      "scope": "historical special legendary areas source",
+      "evidence": "complete pinned JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/platinum-modern-ds",
+      "commit": "71700b1a28212fee2c6f535520e878212d83073d",
+      "path": "data/mr10d24_final14_recovery_manifest.json",
+      "blob": "c6d3803e80e6599465296a7167974dd72eed196a",
+      "scope": "historical locked ability recovery manifest",
+      "evidence": "complete pinned JSON fetched and parsed"
     }
   ],
   "historicalSpriteVotes": {

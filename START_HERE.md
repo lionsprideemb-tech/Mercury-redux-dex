@@ -1,6 +1,6 @@
 # Pokémon Mercury Redux — START HERE
 
-Master Knowledge Consolidation R2 | 2026-11-27 | recovery index, not a new design authority.
+Master Knowledge Consolidation R3 | 2026-11-27 | recovery index, not a new design authority.
 
 This branch is separate from ongoing boss Release 6. Start by verifying the live refs; do not reset any branch to these historical pins. Use [authority registry](docs/recovery/AUTHORITY_REGISTRY.json), [owner decision archive](docs/recovery/OWNER_DECISION_ARCHIVE.json), [migration ledger](docs/recovery/PROJECT_MIGRATION_LEDGER.json), and [deletion safety gate](docs/recovery/DELETION_SAFETY_GATE.json).
 
@@ -20,3 +20,6 @@ This branch is separate from ongoing boss Release 6. Start by verifying the live
 
 ## Current consolidation gate
 All old projects remain HOLD. R2 recovered eight original files (seven newly recovered), verified all eight SHA-256 checksums and an independent owner-only backup round trip. This is a partial backup only; no private archive bytes or storage links are published here. Older restricted files, the original 166-vote CSV, complete archive inventory and fresh-chat test remain unresolved. The exact normalized 166-vote JSON and later overlay are now pinned in the authority registry. Recovered excerpts are not originals. Next: recover distinct accessible original files, reconcile historical gameplay/world design and approvals against pinned authority, then run a clean recovery test. Do not repeat denied materialization requests absent new authorization.
+
+## R3 historical gameplay recovery
+See [historical gameplay source evidence](docs/recovery/HISTORICAL_GAMEPLAY_SOURCE_EVIDENCE_R3.json). Fifteen additional exact pinned source files fetched; 210 indexed references total. Historical opening and world proofs are not fresh runtime proof. Three owner-only native research workbooks copied and their exported cell/formula contents matched; XLSX bytes differed. R2 eight original checksums rechecked. Item audit and original Rowan merge remain HOLD; no project deletion clearance.

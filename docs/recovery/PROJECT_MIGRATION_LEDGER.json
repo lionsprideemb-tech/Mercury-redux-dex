@@ -80,5 +80,20 @@
     "archiveSha256Matched": true,
     "allOriginalFileChecksumsMatched": true,
     "scope": "historical originals only; no private location or contents published; full project backup remains unverified"
+  },
+  "historicalGameplayR3": {
+    "status": "PARTIAL_SOURCE_RECOVERY",
+    "newPublicSourceReferences": 15,
+    "verifiedMechanicsReviewRows": 93,
+    "previousEightOriginalChecksumsRechecked": true,
+    "privateNativeResearchCopies": 3,
+    "matchingTabs": 18,
+    "matchingNonemptyCellsAndFormulas": 60234,
+    "byteIdenticalExportBackup": false,
+    "holds": [
+      "Five new raw-source access denials",
+      "historical item audit and Rowan opening merge originals not recovered",
+      "all project deletions remain HOLD"
+    ]
   }
 }
