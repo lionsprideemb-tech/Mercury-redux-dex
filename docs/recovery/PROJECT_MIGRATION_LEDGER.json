@@ -337,5 +337,48 @@
       "Full independent fresh-chat disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR10": {
+    "status": "VERIFIED_PHASE2_CANDIDATE10_SOURCE_AND_ROLLBACK_PACKAGE",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 13,
+    "newOriginalBytes": 286428,
+    "newStorageRestorationMatches": 13,
+    "nativeByteArchiveDistinctOriginals": 72,
+    "nativeByteArchiveOriginalBytes": 1581552,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 84,
+    "grossArchivedOriginalBytes": 1696315,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R10 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "source": "Separate computation read restored private archive chunks; checked complete pinned Candidate 10 directory and rollback subdirectory against archived Git blob identities.",
+      "historicalDonorCommit": "b04bdc81d19d86ef0c384f59e9a3b32a22f3c890",
+      "donorFilePaths": 14,
+      "distinctBlobs": 13,
+      "missingBlobs": 0,
+      "identicalBeforeAfterRelinkChecksumFiles": 1,
+      "sourceModificationScripts": 3,
+      "staticValidator": 1,
+      "rollbackSources": 3,
+      "numberedHistoricalPasses": 168,
+      "completePassSequence": true,
+      "failureLines": 0,
+      "recordedHashAgreement": true,
+      "scope": "Historical reported validation, not fresh execution. Candidate 10 remains TEST CANDIDATE / NOT SEALED at the recovered checkpoint; Delta user runtime approval required. No current DS authority inferred."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Full original cumulative tar.zst archives not recovered; complete Candidate 10 pinned directory coverage does not establish complete cumulative source archive.",
+      "Historical owner approval gaps including evidence of Candidate 10 Delta acceptance remain.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
