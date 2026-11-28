@@ -190,5 +190,52 @@
       "Independent fresh-chat and full reconstruction certification pending",
       "All project deletions remain HOLD"
     ]
+  },
+  "recoveryR5": {
+    "status": "VERIFIED_ADDITIONAL_PRIVATE_BYTES_AND_SOURCE_ONLY_STRUCTURAL_RECONSTRUCTION",
+    "publicReferencesMatched": 210,
+    "protectedMasterBlobsMatched": 4,
+    "ownerDecisionPinsMatched": 29,
+    "priorReportedOriginals": 28,
+    "priorReportedOriginalBytes": 864944,
+    "newDistinctWithinNativeByteArchive": 11,
+    "newOriginalBytes": 147511,
+    "newOriginalGitBlobMatches": 11,
+    "newStorageRestorationMatches": 11,
+    "nativeByteArchiveDistinctOriginals": 27,
+    "nativeByteArchiveOriginalBytes": 897692,
+    "grossArchiveRecordsIncludingPriorZipOriginals": 39,
+    "grossArchivedOriginalBytes": 1012455,
+    "crossArchiveDeduplication": "HOLD: earlier twelve ZIP original manifests not available in current context; do not certify 39 globally unique files until cross-archive comparison",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateStorageSharingUnchanged": true,
+    "privateSourcePathsAndStorageLocationExcluded": true,
+    "reconstructed": {
+      "encounters": 39,
+      "uniqueSlots": 204,
+      "moveRecords": 204,
+      "moveAssignments": 816,
+      "trainingRecords": 204,
+      "joinMismatches": 0,
+      "ownerDecisionPins": 29,
+      "normalizedVoteRows": 166,
+      "uniqueVoteIds": 166,
+      "keep": 154,
+      "cut": 12,
+      "originalCsvSha256": "a0a00a257359449b034ac012b73676c8a24c13b05f190d96fb963bb26619718b",
+      "originalCsvRecovered": false,
+      "nativeProductionAllowed": false
+    },
+    "branchAndMainPinsMatched": 6,
+    "workflowDefinitionsInspected": 14,
+    "qaScope": "Source-only structural reconstruction from pinned original repository records in a separate computation; no native compilation, runtime, or independent fresh-chat certification.",
+    "scope": "Historical Rowan opening reference implementation, item audit validation, opening validation and regional progression handoffs; evidence only, not new owner approvals or current DS bindings.",
+    "holds": [
+      "Historical handoff ZIP locator returned no original bytes; cumulative archive recovery incomplete",
+      "Original vote CSV not recovered; checksum pinned",
+      "Older ZIP manifest deduplication not established in this session",
+      "Complete account-wide project inventory and independent fresh-chat reconstruction remain unavailable",
+      "No project deletion certified"
+    ]
   }
 }
