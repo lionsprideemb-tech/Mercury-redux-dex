@@ -877,5 +877,60 @@
       "Full independent disaster recovery certification pending; roster subset passed.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR20": {
+    "status": "VERIFIED_HISTORICAL_REAUDIT_DIRECTIVE_AND_RECOVERY_MANIFEST_ORIGINALS",
+    "publicReferencesUnchanged": 210,
+    "newDistinctWithinNativeArchive": 6,
+    "newOriginalBytes": 27112,
+    "newStorageRestorationMatches": 6,
+    "nativeByteArchiveDistinctOriginals": 188,
+    "nativeByteArchiveOriginalBytes": 17454480,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 200,
+    "grossArchivedOriginalBytes": 17569243,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R20 additions pending older ZIP comparison; previously denied materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "allExactOriginalGitBlobMatches": true,
+      "originalDirectiveLedgerRows": 10,
+      "uniqueDirectiveReviewIds": 10,
+      "heldStagingRows": 13,
+      "platinumRecoveryRows": 12,
+      "rebornBanishedRecoveryRows": 109,
+      "uniqueRebornBanishedReviewIds": 109,
+      "malformedCsvRecords": 0,
+      "originalValidationReports": 2,
+      "historicalReportedRebornPackages": 94,
+      "historicalReportedBanishedPackages": 15,
+      "historicalReportedValidationErrors": 0,
+      "historicalReportedBindingChecksPassed": 7,
+      "historicalReportedBindingChecksTotal": 7,
+      "historicalReportedCustomLearnsets": 74,
+      "historicalReportedStatOverrides": 45,
+      "scope": "Historical directive and recovery reports only; no raw user chat export, original Elite Redux donor ID authority, new approval, production ID, artwork approval or DS runtime proof inferred."
+    },
+    "archiveStorage": {
+      "gridRowsExpandedFrom": 1100,
+      "gridRowsExpandedTo": 1200,
+      "usedRows": 1104,
+      "newChunks": 7,
+      "allNativeChunkSequencesComplete": true,
+      "otherTabGridPropertiesUnchanged": true,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Exact historical donor-ID collision authorities remain HOLD; recovered files concern other source scopes.",
+      "Complete cumulative archives and sidecars not recovered.",
+      "Remaining historical approvals and raw chats not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Full independent disaster recovery certification pending; R19 roster subset passed.",
+      "No deletion clearance."
+    ]
   }
 }
