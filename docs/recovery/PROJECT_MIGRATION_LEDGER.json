@@ -612,5 +612,67 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR15": {
+    "status": "VERIFIED_HISTORICAL_NEXTDEX_SNAPSHOT_AND_RECONSTRUCTION_AUTHORITIES",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 11,
+    "newOriginalBytes": 3710448,
+    "newStorageRestorationMatches": 11,
+    "nativeByteArchiveDistinctOriginals": 157,
+    "nativeByteArchiveOriginalBytes": 8133661,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 169,
+    "grossArchivedOriginalBytes": 8248424,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R15 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "snapshotOriginalBytes": 3422262,
+      "snapshotChunks": 191,
+      "exactGitBlobMatch": true,
+      "exactHistoricalEngineExportSHA256Match": true,
+      "snapshotSHA256": "66933083a8e58a4e98bbf383515828743b15f46f4164365b0d563b0d35ae9996",
+      "speciesRows": 2211,
+      "uniqueSpeciesConstants": 2211,
+      "abilityRows": 710,
+      "uniqueAbilityConstants": 710,
+      "reportedUnresolvedStatFields": 0,
+      "sourceResolutionRecords": 1481,
+      "approvedDesignRecords": 118,
+      "rosterApprovedSourceConstants": 1372,
+      "rosterApprovedAssetRecords": 116,
+      "retiredSourceConstants": 4,
+      "criticalFileChecksumRecords": 16,
+      "physicalInputChecksumRecords": 5,
+      "historicalStaticValidationRecords": 97,
+      "batch027PatchHunks": 7,
+      "reconstructionPatchHunks": 18,
+      "corroboratedDisputedInternalIdentities": 6,
+      "exactDisputedDonorIdsRecovered": 0,
+      "duplicateDonorIdGroupsStillHeld": 3,
+      "scope": "Historical source-derived Mercury snapshot and historical report counts only; no native DS runtime claim, donor-ID equivalence, current production IDs, or approval inference."
+    },
+    "archiveStorage": {
+      "gridRowsExpandedFrom": 500,
+      "gridRowsExpandedTo": 800,
+      "usedRows": 569,
+      "onlyArchiveTabExpanded": true,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Binary historical handoff ZIP exists in pinned donor tree but text-only Git blob route cannot retrieve its bytes; no new binary archive claimed.",
+      "Full original cumulative archives and external sidecars remain incomplete; recovered checksum records are evidence, not archive bytes.",
+      "All three donor-ID collision groups remain HOLD; historical Mercury numeric identifiers are not original Elite Redux donor IDs.",
+      "Remaining historical approvals and raw chat exports not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
