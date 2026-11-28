@@ -115,5 +115,33 @@
       "Five additional historical attachment access denials; do not repeat without changed access",
       "No project deletion certified"
     ]
+  },
+  "historicalGameplayR3C": {
+    "status": "VERIFIED_INDEPENDENT_REVERSIBLE_BYTE_BACKUP",
+    "publicReferencesUnchanged": 210,
+    "priorOriginals": 12,
+    "priorOriginalBytes": 114763,
+    "outstandingDonorOriginalsBackedUp": 10,
+    "additionalDistinctHistoricalRoutingSourcesBackedUp": 2,
+    "newOriginals": 12,
+    "newOriginalBytes": 695810,
+    "originalsTotal": 24,
+    "originalBytesTotal": 810573,
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "archiveFormat": "Owner-only native storage, lossless base64 chunks with pinned original Git blob and byte lengths; all chunks read back and compared exactly, computed Git blob hashes matched before storage.",
+    "historicalRoutingMappingsInRecoveredCsv": 24,
+    "authority": "Historical donor evidence only, no new design approval or native binding.",
+    "protectedMasterBlobsMatched": 4,
+    "ownerDecisionIndex": 29,
+    "historicalSpriteVotes": 166,
+    "developmentBranchAndMainPinsMatched": 3,
+    "workflowDefinitionsInspected": 14,
+    "holds": [
+      "Original cumulative archives and complete inventory not recovered",
+      "Five historical attachment access denials; do not repeat absent changed access",
+      "Original 166-vote CSV not independently recovered",
+      "Fresh-chat disaster recovery certification pending",
+      "Project deletion remains HOLD"
+    ]
   }
 }
