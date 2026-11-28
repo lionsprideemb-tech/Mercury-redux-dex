@@ -143,5 +143,52 @@
       "Fresh-chat disaster recovery certification pending",
       "Project deletion remains HOLD"
     ]
+  },
+  "recoveryR4": {
+    "status": "VERIFIED_ADDITIONAL_PRIVATE_ORIGINALS_AND_STORAGE_RESTORE",
+    "publicReferencesUnchanged": 210,
+    "priorOriginals": 24,
+    "priorOriginalBytes": 810573,
+    "newDistinctOriginals": 4,
+    "newOriginalBytes": 54371,
+    "originalsTotal": 28,
+    "originalBytesTotal": 864944,
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "restoration": {
+      "nativeArchiveOriginals": 16,
+      "nativeArchiveBytes": 750181,
+      "computedGitBlobMatches": 16,
+      "zipOriginals": 12,
+      "zipOriginalBytes": 114763,
+      "zipSha256Matches": 12,
+      "allOriginalsRestoredAndChecked": 28
+    },
+    "newScope": "Historical roster source-binding manifests and world availability handoffs; evidence only, no production bindings or approvals.",
+    "ownerDecisionIndex": 29,
+    "normalizedHistoricalVotes": {
+      "count": 166,
+      "keep": 154,
+      "cut": 12,
+      "originalCsvRecovered": false
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowDefinitionsInspected": 14,
+    "inventory": {
+      "historicalDonorTreeEntries": 41806,
+      "donorTreeTruncated": false,
+      "completeCrossProjectInventory": false,
+      "cumulativeArchiveFragmentLocated": true,
+      "cumulativeArchivesRecovered": false
+    },
+    "freshContextRecoveryTest": "PARTIAL_STORAGE_ONLY_RESTORE_NOT_INDEPENDENT_FRESH_CHAT_CERTIFICATION",
+    "holds": [
+      "Original cumulative archives not recovered; fragment locator only",
+      "Original vote CSV not found in current scoped searches; normalized authority preserved",
+      "Previously denied historical attachments not retried",
+      "Complete account-wide historical inventory unavailable",
+      "Independent fresh-chat and full reconstruction certification pending",
+      "All project deletions remain HOLD"
+    ]
   }
 }
