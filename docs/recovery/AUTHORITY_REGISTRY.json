@@ -1758,6 +1758,33 @@
     "cut": 12,
     "sourceBlob": "61c5e53c6ec81b74d192cd62a4c52c970cea15ce",
     "overlayBlob": "89f328b4471f1531520305e54f63efdbc6251a50",
-    "originalCsvRawRecovered": false
+    "originalCsvRawRecovered": true,
+    "originalCsvRecoveryR8": {
+      "status": "EXACT_SHA256_RECONSTRUCTION_VERIFIED_PRIVATE_STORAGE_RESTORE",
+      "filename": "mercury_master_sprite_decisions_2026-10-23.csv",
+      "sha256": "a0a00a257359449b034ac012b73676c8a24c13b05f190d96fb963bb26619718b",
+      "bytes": 53114,
+      "computedGitBlob": "8f5a034246e0e792cd8633746daee93107d2a17e",
+      "sourceRepository": "lionsprideemb-tech/Sprites",
+      "normalizedVoteCommit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "normalizedVoteBlob": "61c5e53c6ec81b74d192cd62a4c52c970cea15ce",
+      "exporterCommit": "3c55f31f2430bbbcc09d084796785fa3a974186b",
+      "datasetVersions": [
+        {
+          "commit": "dd955a071f8bb633ac8db586d668ee159aa74f52",
+          "blob": "3699d14d1117100377e89ecdda698a0be76ec092"
+        },
+        {
+          "commit": "02b90360097d9f0b8fd0b679b3e49c42deccce20",
+          "blob": "4af4e78b664750fd4d6750c0759166275cbfacf8"
+        }
+      ],
+      "matchingIdsInOriginalOrder": 166,
+      "metadataConflicts": 0,
+      "keep": 154,
+      "cut": 12,
+      "exactStorageReadback": true,
+      "method": "Join normalized votes to historical type1/type2 by ID; serialize original 13 columns, quote all fields, CRLF including trailing CRLF, UTF-8. Both datasets independently reproduced pinned original SHA-256. No new art approval."
+    }
   }
 }
