@@ -481,5 +481,76 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR13": {
+    "status": "VERIFIED_HISTORICAL_POKEDEX_BATCH27_30_AND_AVAILABILITY_CLOSURE_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 25,
+    "newOriginalBytes": 138194,
+    "newStorageRestorationMatches": 25,
+    "nativeByteArchiveDistinctOriginals": 123,
+    "nativeByteArchiveOriginalBytes": 2232073,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 135,
+    "grossArchivedOriginalBytes": 2346836,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R13 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "source": "Separate computation decoded restored private records and parsed historical CSV/JSON; no historical validator executed.",
+      "batch27to30OriginalFiles": 17,
+      "availabilityClosureOriginalFiles": 8,
+      "batchRows": [
+        15,
+        15,
+        16,
+        16
+      ],
+      "uniqueInternalConstants": 62,
+      "uniqueDonorSourceIds": 59,
+      "duplicateDonorIdGroups": 3,
+      "duplicateDonorIdDisposition": "HOLD for source identity reconciliation; exact conflicting identities preserved privately in source originals; no silent correction.",
+      "invalidBST": 0,
+      "batch030CsvJsonFieldMismatches": 0,
+      "sourcePatchHunks": [
+        4,
+        8,
+        2
+      ],
+      "familyComponentCounts": [
+        164,
+        95,
+        77,
+        53,
+        30,
+        0
+      ],
+      "missingSpeciesCounts": [
+        250,
+        99,
+        81,
+        57,
+        30,
+        0
+      ],
+      "declaredFamilyCountsMatch": true,
+      "newSpeciesInLaterRemainders": 0,
+      "authoredCoverageStart": 879,
+      "authoredCoverageEnd": 960,
+      "coverageScope": "Historical 960 canonical roster only; runtime map/script binding and emulator validation explicitly deferred. No change to current DS 1025 canonical scope."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Three historical donor ID collision groups require reconciliation before reuse.",
+      "Full cumulative archives and sidecars not recovered.",
+      "Remaining owner approvals and raw chat exports not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
