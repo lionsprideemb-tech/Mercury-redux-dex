@@ -733,5 +733,49 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR17": {
+    "status": "VERIFIED_HISTORICAL_GENERATION_SCRIPT_AND_VALIDATION_SOURCE_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 5,
+    "newOriginalBytes": 80728,
+    "newStorageRestorationMatches": 5,
+    "nativeByteArchiveDistinctOriginals": 164,
+    "nativeByteArchiveOriginalBytes": 16574788,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 176,
+    "grossArchivedOriginalBytes": 16689551,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R17 additions pending older ZIP comparison; previously denied materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "generationScripts": 4,
+      "validationCsvRecords": 243,
+      "allExactOriginalGitBlobMatches": true,
+      "restoredSha256Calculated": 5,
+      "historicalRetirementFilterExplicit": true,
+      "historicalRetirementFilterChecksExpectedCountAndSet": true,
+      "validationCsvHasExplicitOriginalDonorIdColumn": false,
+      "duplicateDonorIdGroupsStillHeld": 3,
+      "scope": "Static source inspection only, no generation scripts executed, original donor ID equivalence, new approval or DS retirement inferred."
+    },
+    "archiveStorage": {
+      "gridRows": 1100,
+      "usedRows": 1041,
+      "newChunks": 7,
+      "otherTabsUnchanged": true,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "workflowTriggersInspected": 14,
+    "holds": [
+      "Original donor identity authorities and all three donor-ID collision groups remain HOLD.",
+      "Complete cumulative archive bytes and sidecars not recovered; no binary retries.",
+      "Raw historical chats and remaining owner approvals not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
