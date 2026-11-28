@@ -289,5 +289,53 @@
       "Full independent fresh-chat disaster recovery certification pending",
       "No project deletion certified"
     ]
+  },
+  "recoveryR9": {
+    "status": "VERIFIED_HISTORICAL_ENGINE_SOURCE_AND_BINDING_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 4,
+    "newOriginalBytes": 250245,
+    "newStorageRestorationMatches": 4,
+    "nativeByteArchiveDistinctOriginals": 59,
+    "nativeByteArchiveOriginalBytes": 1295124,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 71,
+    "grossArchivedOriginalBytes": 1409887,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R9 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "source": "Read newly restored private chunks in separate computation, without donor retrieval; decode original files and compare patch paths with accompanying historical changed-file manifest, parse both CSVs.",
+      "changedFiles": 17,
+      "oldPatchPaths": 17,
+      "newPatchPaths": 17,
+      "missingOrUnexpectedPaths": 0,
+      "patchHunks": 110,
+      "abilityRows": 1043,
+      "uniqueAbilityIds": 1043,
+      "speciesBindingRows": 193,
+      "uniqueBindingReviewIds": 193,
+      "malformedRows": 0,
+      "scope": "Historical GBA evidence only; no patch application, native runtime claim or new owner approval."
+    },
+    "inventory": {
+      "currentConversationVisibleFiles": 3,
+      "currentConversationProjectBackedFiles": 0,
+      "enumerationCompleteForCurrentConversation": true,
+      "completeNamedProjectInventory": false,
+      "accountWideProjectEnumerationAvailable": false
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Complete original cumulative archives not recovered; recovered merge patch is a component only.",
+      "Historical owner approval gaps remain.",
+      "Complete named-project inventory unavailable.",
+      "Full independent fresh-chat disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
