@@ -431,5 +431,55 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR12": {
+    "status": "VERIFIED_HISTORICAL_ROSTER_APPROVAL_BINDING_RECONCILIATION_AND_BATCH_LEDGERS",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 12,
+    "newOriginalBytes": 461478,
+    "newStorageRestorationMatches": 12,
+    "nativeByteArchiveDistinctOriginals": 98,
+    "nativeByteArchiveOriginalBytes": 2093879,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 110,
+    "grossArchivedOriginalBytes": 2208642,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R12 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "source": "Separate computation decoded restored archive records including previously archived historical approval ledger; parsed CSV and JSON and compared historical identities and decision fields.",
+      "newRestoredRecords": 12,
+      "approvalLedgerRows": 1053,
+      "uniqueApprovalReviewIds": 1053,
+      "bindingRows": 576,
+      "uniqueBindingReviewIds": 576,
+      "matchedApprovalReviewIds": 576,
+      "missingApprovalReviewIds": 0,
+      "decisionMismatches": 0,
+      "bindingDecisionCounts": {
+        "KEEP": 566,
+        "LOCKED KEEP": 10
+      },
+      "speciesMigrationRows": 1572,
+      "inactivePolicyRows": 70,
+      "malformedRowsInFiveNewCsvs": 0,
+      "batch3JIdentityAgreementAcrossThreeLedgers": true,
+      "batch3JRows": 15,
+      "batch3KRows": 7,
+      "batch3KContiguousIds": true,
+      "scope": "Historical GBA evidence only. No new owner approvals, production IDs, source patch application, fresh runtime or native DS implementation inferred."
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Full cumulative archive bytes and external sidecars not recovered.",
+      "Raw historical chat exports and remaining owner approvals not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
