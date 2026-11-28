@@ -1598,6 +1598,46 @@
       "blob": "822ed450fba8517f3c6bf8efb0c945b667dad311",
       "scope": "historical mechanics review",
       "evidence": "repository tree or directory entry verified; content not universally revalidated"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "review/user-iphone-decisions-2026-10-23.json",
+      "blob": "61c5e53c6ec81b74d192cd62a4c52c970cea15ce",
+      "scope": "166 exact normalized archived votes; 154 keep / 12 cut; not the original CSV",
+      "evidence": "exact pinned source JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "review/final-artwork-approval-overlay-2026-10-24.json",
+      "blob": "89f328b4471f1531520305e54f63efdbc6251a50",
+      "scope": "four later decisions and four confirmations; preserve original 166",
+      "evidence": "exact pinned source JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "review/recovered-user-export-decisions-2026-10-23.json",
+      "blob": "99a8335db6be68412399e17bffc7b234710b60ce",
+      "scope": "earlier normalized export rows; no implicit approval",
+      "evidence": "exact pinned source JSON fetched and parsed"
+    },
+    {
+      "repository": "lionsprideemb-tech/Sprites",
+      "commit": "4df838e5104b07618f05956a5e12b965daa54692",
+      "path": "DS_CUSTOM_LIBRARY/DS_READY_MASTER/user_sprite_decisions_2026-10-01.json",
+      "blob": "3e9180862a63d277346826e8802814caf96e0499",
+      "scope": "372 earlier historical decisions; not current approval overlay",
+      "evidence": "exact pinned source JSON fetched and parsed"
     }
-  ]
+  ],
+  "historicalSpriteVotes": {
+    "count": 166,
+    "keep": 154,
+    "cut": 12,
+    "sourceBlob": "61c5e53c6ec81b74d192cd62a4c52c970cea15ce",
+    "overlayBlob": "89f328b4471f1531520305e54f63efdbc6251a50",
+    "originalCsvRawRecovered": false
+  }
 }

@@ -71,5 +71,14 @@
   ],
   "privateBackupVerified": false,
   "freshChatRecoveryTest": false,
-  "certifiedProjects": []
+  "certifiedProjects": [],
+  "partialPrivateBackup": {
+    "status": "VERIFIED_INDEPENDENT_OWNER_ONLY_DRIVE_ROUNDTRIP",
+    "files": 8,
+    "newlyRecovered": 7,
+    "originalBytes": 110196,
+    "archiveSha256Matched": true,
+    "allOriginalFileChecksumsMatched": true,
+    "scope": "historical originals only; no private location or contents published; full project backup remains unverified"
+  }
 }

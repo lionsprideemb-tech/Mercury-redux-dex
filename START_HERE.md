@@ -1,6 +1,6 @@
 # Pokémon Mercury Redux — START HERE
 
-Master Knowledge Consolidation R1 | 2026-11-27 | recovery index, not a new design authority.
+Master Knowledge Consolidation R2 | 2026-11-27 | recovery index, not a new design authority.
 
 This branch is separate from ongoing boss Release 6. Start by verifying the live refs; do not reset any branch to these historical pins. Use [authority registry](docs/recovery/AUTHORITY_REGISTRY.json), [owner decision archive](docs/recovery/OWNER_DECISION_ARCHIVE.json), [migration ledger](docs/recovery/PROJECT_MIGRATION_LEDGER.json), and [deletion safety gate](docs/recovery/DELETION_SAFETY_GATE.json).
 
@@ -19,4 +19,4 @@ This branch is separate from ongoing boss Release 6. Start by verifying the live
 5. Report actual commits and verification, outstanding holds, and a compact continuation button. Update this index with verified pointers when appropriate, not duplicated authority payloads.
 
 ## Current consolidation gate
-All old projects remain HOLD. One original handoff recovered locally; three older handoff raw-byte retrievals denied. No verified independent backup or fresh-chat test yet. Recovered excerpts are not originals.
+All old projects remain HOLD. R2 recovered eight original files (seven newly recovered), verified all eight SHA-256 checksums and an independent owner-only backup round trip. This is a partial backup only; no private archive bytes or storage links are published here. Older restricted files, the original 166-vote CSV, complete archive inventory and fresh-chat test remain unresolved. The exact normalized 166-vote JSON and later overlay are now pinned in the authority registry. Recovered excerpts are not originals. Next: recover distinct accessible original files, reconcile historical gameplay/world design and approvals against pinned authority, then run a clean recovery test. Do not repeat denied materialization requests absent new authorization.
