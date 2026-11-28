@@ -23,3 +23,6 @@ All old projects remain HOLD. R2 recovered eight original files (seven newly rec
 
 ## R3 historical gameplay recovery
 See [historical gameplay source evidence](docs/recovery/HISTORICAL_GAMEPLAY_SOURCE_EVIDENCE_R3.json). Fifteen additional exact pinned source files fetched; 210 indexed references total. Historical opening and world proofs are not fresh runtime proof. Three owner-only native research workbooks copied and their exported cell/formula contents matched; XLSX bytes differed. R2 eight original checksums rechecked. Item audit and original Rowan merge remain HOLD; no project deletion clearance.
+
+## R3 continuation — private historical recovery
+Additional original historical evidence recovered through an authorized read-only donor source. Four new originals independently backed up and checksum-verified after private storage round trip; twelve original files now backed up in total, plus three native research workbook copies. Ten additional fetched source records are indexed in the private manifest, not independently backed up. The 210 public references and all active development authorities remain unchanged. No private source names, paths, archive contents or storage links are published. Historical evidence does not supersede current DS authority. Deletion remains HOLD.

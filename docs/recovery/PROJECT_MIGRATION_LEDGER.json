@@ -95,5 +95,25 @@
       "historical item audit and Rowan opening merge originals not recovered",
       "all project deletions remain HOLD"
     ]
+  },
+  "historicalGameplayR3B": {
+    "status": "PARTIAL_PRIVATE_SOURCE_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "privateSourceRecordsRecovered": 14,
+    "independentPrivateOriginalsAdded": 4,
+    "independentPrivateOriginalBytesAdded": 4567,
+    "originalsTotal": 12,
+    "originalBytesTotal": 114763,
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateArchiveRoundTripVerified": true,
+    "allNewGitBlobAndSha256ChecksMatched": true,
+    "privateSourcePathsAndStorageLocationExcluded": true,
+    "authority": "Historical donor evidence only; current native DS and approved owner overlays retain precedence.",
+    "holds": [
+      "Ten fetched private source records not independently backed up",
+      "Original historical cumulative archives and complete archive inventory not recovered",
+      "Five additional historical attachment access denials; do not repeat without changed access",
+      "No project deletion certified"
+    ]
   }
 }
