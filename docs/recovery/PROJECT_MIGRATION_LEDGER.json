@@ -674,5 +674,64 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR16": {
+    "status": "VERIFIED_HISTORICAL_APPROVED_BASELINE_AND_PLAYER_SNAPSHOTS",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 2,
+    "newOriginalBytes": 8360399,
+    "newStorageRestorationMatches": 2,
+    "nativeByteArchiveDistinctOriginals": 159,
+    "nativeByteArchiveOriginalBytes": 16494060,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 171,
+    "grossArchivedOriginalBytes": 16608823,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R16 additions pending earlier ZIP comparison; denied ZIP materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "baselineOriginalBytes": 4067828,
+      "baselineChunks": 226,
+      "baselineRows": 1603,
+      "baselineReportedCanonical": 1025,
+      "baselineReportedApprovedAdditions": 578,
+      "baselineReportedSourceBound": 1485,
+      "baselineReportedApprovedDesignRecords": 118,
+      "baselineReportedMissingCanonicalStats": 18,
+      "playerOriginalBytes": 4292571,
+      "playerChunks": 239,
+      "playerRows": 1599,
+      "playerAbilityRows": 710,
+      "playerReportedSourceBound": 1481,
+      "playerReportedApprovedDesignRecords": 118,
+      "playerReportedRetiredEntries": 4,
+      "bothExactGitBlobMatches": true,
+      "baselinePlayerReviewIdSetDifference": 4,
+      "playerOnlyReviewIds": 0,
+      "baselineAndPlayerNullReviewIdRows": 1025,
+      "scope": "Historical source/report evidence only; four fewer player rows and four fewer non-null review IDs; no inferred current DS retirement, donor-ID equivalence, new approval or runtime claim."
+    },
+    "archiveStorage": {
+      "gridRowsExpandedFrom": 800,
+      "gridRowsExpandedTo": 1100,
+      "usedRows": 1034,
+      "onlyArchiveTabExpanded": true,
+      "allNativeChunkSequencesComplete": true,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "workflowTriggersInspected": 14,
+    "holds": [
+      "Three historical donor-ID collision groups remain HOLD; exact original donor authority not recovered.",
+      "Original cumulative archives and external sidecars incomplete; no binary retrieval retried.",
+      "Remaining historical approvals and raw chat exports not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Independent full disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
