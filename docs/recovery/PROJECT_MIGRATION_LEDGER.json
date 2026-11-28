@@ -777,5 +777,55 @@
       "Independent full disaster recovery certification pending.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR18": {
+    "status": "VERIFIED_FROZEN_APPROVAL_SOURCE_SHARD_RECOVERY",
+    "publicReferencesUnchanged": 210,
+    "originalCsvRecoveryPreserved": true,
+    "newDistinctWithinNativeArchive": 18,
+    "newOriginalBytes": 852580,
+    "newStorageRestorationMatches": 18,
+    "nativeByteArchiveDistinctOriginals": 182,
+    "nativeByteArchiveOriginalBytes": 17427368,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 194,
+    "grossArchivedOriginalBytes": 17542131,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7-R18 additions pending earlier ZIP comparison; denied materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "sourceOnlyRestoration": {
+      "historicalFrozenSourceCommit": "6452501eca2159b28706ef99795d3da68c414b31",
+      "indexFiles": 1,
+      "shards": 17,
+      "missingShards": 0,
+      "unexpectedShards": 0,
+      "gzipHeadersMatched": 17,
+      "allExactOriginalGitBlobMatches": true,
+      "indexReportedEntries": 1603,
+      "indexReportedCanonical": 1025,
+      "indexReportedApprovedAdditions": 578,
+      "indexReportedSourceBound": 1485,
+      "indexReportedApprovedPending": 118,
+      "indexReportedMissingCanonicalStats": 18,
+      "scope": "Independent storage-only readback, byte length and computed Git SHA-1 identity for each original, index-to-shard membership and gzip header check. No gzip decompression or row-level reconstruction performed; index counts are historical report values, not new approvals or DS runtime proof."
+    },
+    "archiveStorage": {
+      "gridRows": 1100,
+      "usedRows": 1097,
+      "newChunks": 56,
+      "gridExpansionRequired": false,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowTriggersInspected": 14,
+    "holds": [
+      "Exact historical donor-ID collision authorities for 1581, 1751 and 1761 remain HOLD.",
+      "Complete cumulative archives and sidecars not recovered.",
+      "Remaining historical owner approvals and raw chats not recovered.",
+      "Complete named-project inventory unavailable.",
+      "Full independent disaster recovery certification pending.",
+      "No deletion clearance."
+    ]
   }
 }
