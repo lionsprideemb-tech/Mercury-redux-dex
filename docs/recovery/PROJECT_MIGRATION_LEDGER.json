@@ -932,5 +932,56 @@
       "Full independent disaster recovery certification pending; R19 roster subset passed.",
       "No deletion clearance."
     ]
+  },
+  "recoveryR21": {
+    "status": "VERIFIED_HISTORICAL_BINDING_SNAPSHOT_ORIGINALS",
+    "publicReferencesUnchanged": 210,
+    "newDistinctWithinNativeArchive": 3,
+    "newOriginalBytes": 710493,
+    "newStorageRestorationMatches": 3,
+    "nativeByteArchiveDistinctOriginals": 191,
+    "nativeByteArchiveOriginalBytes": 18164973,
+    "olderZipOriginals": 12,
+    "grossArchiveRecords": 203,
+    "grossArchivedOriginalBytes": 18279736,
+    "lastGloballyDeduplicatedOriginals": 55,
+    "crossArchiveDeduplication": "R7–R21 additions pending older ZIP comparison; denied materialization not retried.",
+    "privateNativeWorkbookCopiesPreserved": 3,
+    "privateSharingUnchanged": true,
+    "sourceOnlyRestoration": {
+      "originalGitBlobMatches": 3,
+      "originalByteLengthMatches": 3,
+      "reviewRecordsPerSnapshot": 576,
+      "totalHistoricalRecords": 1728,
+      "uniqueReviewIdsPerSnapshot": 576,
+      "malformedCsvRecords": 0,
+      "identitiesMissingBetweenSnapshots": 0,
+      "changedRecordsPairwiseInArchiveOrder": [
+        10,
+        86
+      ],
+      "identicalHeaders": true,
+      "exactDisputedDonorIdsFound": 0,
+      "scope": "Historical binding snapshots only; no donor-ID equivalence, raw owner chat approval, production IDs or current runtime proof inferred."
+    },
+    "archiveStorage": {
+      "gridRows": 1200,
+      "usedRows": 1145,
+      "newChunks": 41,
+      "allNativeChunkSequencesComplete": true,
+      "allNewCellsLiteral": true,
+      "allTabGridPropertiesUnchanged": true,
+      "privateStorageVisualRenderNotPerformed": true
+    },
+    "branchAndMainPinsMatched": 6,
+    "protectedMasterBlobsMatched": 4,
+    "workflowBlobIdentitiesUnchanged": 14,
+    "holds": [
+      "Exact donor-ID authorities 1581, 1751 and 1761 remain HOLD.",
+      "Complete cumulative archives and sidecars not recovered.",
+      "Remaining raw historical approvals/chats and complete named-project inventory unavailable.",
+      "Full independent disaster recovery certification and cross-archive deduplication pending.",
+      "No deletion clearance."
+    ]
   }
 }
